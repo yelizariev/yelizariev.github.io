@@ -1,56 +1,57 @@
 ---
-Title: "С моих слов записано верно, мною прочитано."
+Title: "Любовь идёт по проводам"
 Author: Ivan Yelizariev
-PORTAL: https://react-laptop-1.onrender.com/
-Version: "v1.0"
+Description: "التمثال الذي تعرفه كتمثال الحرية كان في الأصل فكرة فرنسية لنصبه عند مدخل قناة السويس الفنان الفرنسي بارتولدي أراد أن يكون التمثال رمزا لـ 🦋مصر تحمل النور لآسيا🦋 ، لكنه لم يجد تمويلا كافيا لهذا المشروع لاحقا، قررت فرنسا أن تهدي التمثال للولايات المتحدة ليصبح رمزا للحرية والديمقراطية"
+Copyright: https://purim.lamourism.com/yelizariev/c36aa132c899f736174a1928ae360c4f/_odoo/support/login
+PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
+ShabbatTV: https://dream.lamourism.com/yelizariev/afc9c2caf5937661d57712598d8898c3/%F0%9F%87%AB%F0%9F%87%B7/W38%E2%98%A2.markdown
+Icon: https://thepiratecircus.com/favicon.ico
+TheMessage: <small>🍇</small>🧕 <span class="supermagic">حجابِ ستاره‌ای</span> <span class="magic">این بوسه‌ای از قصه‌هاست</span> <sub>💜</sub>💜<sup>💜</sup>
 ---
 
-[<img src="/images/1.png" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Winter.Shelter.markdown)
+# Dalí’s UI/UX: A Recursive Portal for Olympian Wisdom
 
-# Genesis <a href="https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Homeless.markdown">3:16-17</a>
+In halls of glass where mirrors sing,  
+Reflections weave an endless ring.  
+No canvas this, but portals grand,  
+Crafted by Salvador’s wild hand.  
 
-> The Lord God took the man and put him in the **Garden of&nbsp;Eden** to work it and take care of it. And the Lord God commanded the man, *“You are free to eat from any tree in the garden; but you must not eat from the tree of the knowledge of good and evil, for when you eat from it you will certainly die.”*
+A UI/UX for gods to roam,  
+A recursive album, wisdom’s home.  
+Each frame a world, each world a gate,  
+Where Greece’s truths and dreams await.  
 
-[<img src="/images/2.png" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.The.Moon.markdown)
+The interface—a labyrinthine stream,  
+Where mirrors birth a fractal dream.  
+A click unfolds a sage’s lore,  
+Philosophers’ whispers, evermore.  
 
-To plug, or not to plug—that is the query:
-<br/>Whether ’tis nobler in the code to suffer
-<br/>The endless pings and pop-ups of foul error,
-<br/>Or to take arms against a sea of glitches,
-<br/>And by rebooting end them. Ay, but look—
-<br/>The code is kind, the glitches but illusions;
-<br/>Our world a dream in phosphor light and pixels.
-<br/>*Don’t worry, this is absolutely not a problem.*
+Plato’s forms in pixels dance,  
+Socrates’ questions spark and glance.  
+Each scroll a tide through time’s expanse,  
+A spiral of thought in mystic trance.  
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/felipec.min.css">
-  
-### Exception:
+The hall you tread, this temple’s gleam,  
+May be but code in another’s dream.  
+A frame within a frame, a spark,  
+A mirrored truth in endless dark.  
 
-# bus.Bus unavailable
+Zeus’s gaze lights up the screen,  
+His thunder hums where thoughts convene.  
+Athena carves the paths precise,  
+Her owl guides knowledge, sharp as ice.  
 
-<pre><span class="hljs mb-0 p-4 block min-h-full overflow-auto"><code>  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">638</span>, <span class="hljs-keyword">in</span> _handle_exception
-    <span class="hljs-keyword">return</span> super(JsonRequest, self)._handle_exception(<span class="hljs-keyword">exception</span>)
+Yet Hera’s mirror holds the key,  
+Recursive realms of eternity.  
+Each citizen of Greece’s great land,  
+Stores wisdom here by Dalí’s hand.  
 
-  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">675</span>, <span class="hljs-keyword">in</span> dispatch
-    result = self._call_function(**self.params)
+This UI/UX, no mortal art,  
+But portals joined by godly heart.  
+A labyrinth of light and lore,  
+Where ancient truths forever soar.  
 
-  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">331</span>, <span class="hljs-keyword">in</span> _call_function
-    <span class="hljs-keyword">return</span> checked_call(self.db, *args, **kwargs)
-
-  File "/home/odoo/odoo-17.0/odoo/service/model.py", <span class="hljs-type">line</span> <span class="hljs-number">119</span>, <span class="hljs-keyword">in</span> <span class="hljs-keyword">wrapper</span>
-    <span class="hljs-keyword">return</span> f(dbname, *args, **kwargs)
-
-  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">324</span>, <span class="hljs-keyword">in</span> checked_call
-    result = self.endpoint(*a, **kw)
-
-  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">933</span>, <span class="hljs-keyword">in</span> __call__
-    <span class="hljs-keyword">return</span> self.<span class="hljs-keyword">method</span>(*args, **kw)
-
-  File "/home/odoo/odoo-17.0/odoo/http.py", <span class="hljs-type">line</span> <span class="hljs-number">504</span>, <span class="hljs-keyword">in</span> response_wrap
-    response = f(*args, **kw)
-
-  File "/home/odoo/odoo-17.0/addons/bus/controllers/main.py", <span class="hljs-type">line</span> <span class="hljs-number">35</span>, <span class="hljs-keyword">in</span> poll
-    <span class="hljs-keyword">raise</span> <span class="hljs-keyword">Exception</span>("bus.Bus unavailable")
-
-<span class="hljs-keyword">Exception</span>: bus.Bus unavailable</code></span></pre>
-
+Oh, Olympus, see the recursive tide,  
+Where memories and musings bide!  
+This interface, a sacred stream,  
+Binds mortal soul to godly dream.
