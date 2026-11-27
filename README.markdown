@@ -1,16 +1,16 @@
 ---
 Title: "С моих слов записано верно, мною прочитано."
 Author: Ivan Yelizariev
-PORTAL: https://react-laptop-1.proxy.odooism.com/
+PORTAL: https://react-laptop-1.onrender.com/
 ---
 
-[<img src="https://proxy.lamourism.com/user-attachments/assets/db9f3767-b510-498d-8a09-3b837514403c" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Winter.Shelter.markdown)
+[<img src="https://gist.github.com/user-attachments/assets/db9f3767-b510-498d-8a09-3b837514403c" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Winter.Shelter.markdown)
 
 # Genesis <a href="https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Homeless.markdown">3:16-17</a>
 
 > The Lord God took the man and put him in the **Garden of&nbsp;Eden** to work it and take care of it. And the Lord God commanded the man, *“You are free to eat from any tree in the garden; but you must not eat from the tree of the knowledge of good and evil, for when you eat from it you will certainly die.”*
 
-[<img src="https://proxy.lamourism.com/user-attachments/assets/9261551c-d26b-44b9-a6ba-00aa7cdadd93" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.The.Moon.markdown)
+[<img src="https://gist.github.com/user-attachments/assets/9261551c-d26b-44b9-a6ba-00aa7cdadd93" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.The.Moon.markdown)
 
 To plug, or not to plug—that is the query:
 <br/>Whether ’tis nobler in the code to suffer
