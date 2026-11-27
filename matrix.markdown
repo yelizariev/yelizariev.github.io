@@ -4,7 +4,7 @@ Author: Ivan Yelizariev
 PORTAL: https://react-laptop-1.onrender.com/
 ---
 
-![](./images/11.png)
+[![](./images/11.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
 
 > For centuries, humanity stared into the dark like a stubborn animal refusing to
 > accept the limits of its cage.
@@ -322,7 +322,7 @@ Then a nod at the screen.
 
 “From the outside.”
 
-![](./images/13.png)
+[![](./images/13.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
 
 > “To be, or not to be…”
 >
@@ -810,7 +810,7 @@ Precise.
 
 “Alright,” he said. “Let’s talk business.”
 
-![](./images/17.png)
+[![](./images/17.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
 
 # Chemical DNA
 
