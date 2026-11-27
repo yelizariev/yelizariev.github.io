@@ -1,0 +1,38 @@
+name: Download proxy assets
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "proxy-sources.txt"
+      - "scripts/download_proxy.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Download proxy assets
+        run: python scripts/download_proxy.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add proxy/
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update proxy assets"
+            git push
+          fi
