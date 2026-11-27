@@ -1,0 +1,4 @@
+python-frontmatter
+markdown
+beautifulsoup4
+python-liquid
