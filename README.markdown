@@ -2,6 +2,7 @@
 Title: "С моих слов записано верно, мною прочитано."
 Author: Ivan Yelizariev
 PORTAL: https://react-laptop-1.onrender.com/
+Version: "v1.0"
 ---
 
 [<img src="/images/1.png" style="border-radius:50%; width:90%;"/>](https://nasa.mydream42.com/yelizariev/5539e813d5dbff744264c7dbec623787/❌❌❌/W09.Winter.Shelter.markdown)
