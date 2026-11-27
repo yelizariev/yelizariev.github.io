@@ -103,7 +103,7 @@ def compile_markdown_to_html(markdown_content: str, eval_context: dict) -> str:
     for a in soup.find_all("a", href=True):
         original_url = a["href"]
         escaped_url = urllib.parse.quote(original_url, safe="")
-        a["href"] = f"https://python.lamourism.com/?debug={escaped_url}"
+        a["href"] = f"https://yelizariev.github.io/?debug={escaped_url}"
 
     # VooDoo Magic: wrap lone images and remove empty paragraphs
     for p in soup.find_all("p"):
