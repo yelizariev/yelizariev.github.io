@@ -11,7 +11,7 @@ TheMessage: <small>🍇</small>🧕 <span class="supermagic">حجابِ ستار
 
 # **The Street Magician’s Dream**  
 
-[![](https://gist.github.com/user-attachments/assets/ecc78d89-ebbc-4473-9aee-c5c73b1eb8a6)](https://yelizariev.github.io/)
+[![](./images/0.png)](https://yelizariev.github.io/)
 
 *Step close, dear friend, and lend an ear,*  
 *The future’s whispers dance right here.*  
