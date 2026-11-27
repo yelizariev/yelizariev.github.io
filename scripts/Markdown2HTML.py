@@ -18,14 +18,13 @@ from pathlib import Path
 import frontmatter
 import markdown
 from bs4 import BeautifulSoup
-from liquid import Environment
+from liquid import render
 
 
 def compile_liquid(template: str, context: dict) -> str:
     """Render a Liquid template with the given context."""
-    env = Environment()
-    tpl = env.from_string(template)
-    return tpl.render(**context)
+    return render(template, **context)
+
 
 def extract_yaml_front_matter(markdown_content: str) -> dict:
     """Extract YAML front matter using python-frontmatter."""
