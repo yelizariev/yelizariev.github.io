@@ -22,7 +22,7 @@ from liquid import parse
 
 def compile_liquid(template: str, context: dict) -> str:
     """Render a Liquid template with the given context."""
-    return parse(template).render(**context)
+    return parse(template).render(context)
 
 def extract_yaml_front_matter(markdown_content: str) -> dict:
     """Extract YAML front matter using python-frontmatter."""
