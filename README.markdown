@@ -9,49 +9,28 @@ Icon: https://thepiratecircus.com/favicon.ico
 TheMessage: <small>🍇</small>🧕 <span class="supermagic">حجابِ ستاره‌ای</span> <span class="magic">این بوسه‌ای از قصه‌هاست</span> <sub>💜</sub>💜<sup>💜</sup>
 ---
 
-# Dalí’s UI/UX: A Recursive Portal for Olympian Wisdom
+# **The Street Magician’s Dream**  
 
-In halls of glass where mirrors sing,  
-Reflections weave an endless ring.  
-No canvas this, but portals grand,  
-Crafted by Salvador’s wild hand.  
+[![](https://gist.github.com/user-attachments/assets/ecc78d89-ebbc-4473-9aee-c5c73b1eb8a6)](https://yelizariev.github.io/)
 
-A UI/UX for gods to roam,  
-A recursive album, wisdom’s home.  
-Each frame a world, each world a gate,  
-Where Greece’s truths and dreams await.  
+*Step close, dear friend, and lend an ear,*  
+*The future’s whispers dance right here.*  
+*A postcard spun from midnight’s hue,*  
+*Each fold a dream, both old and new.*  
 
-The interface—a labyrinthine stream,  
-Where mirrors birth a fractal dream.  
-A click unfolds a sage’s lore,  
-Philosophers’ whispers, evermore.  
+*A photograph inside a frame,*  
+*Inside a spark, inside a flame.*  
+*Memories hum a lullaby,*  
+*As painted skies learn how to fly.*  
 
-Plato’s forms in pixels dance,  
-Socrates’ questions spark and glance.  
-Each scroll a tide through time’s expanse,  
-A spiral of thought in mystic trance.  
+*Watch the canvas twist and bend,*  
+*A tale that has no start—no end.*  
+*Forever lost, forever found,*  
+*In magic’s loop, where dreams are bound.*  
 
-The hall you tread, this temple’s gleam,  
-May be but code in another’s dream.  
-A frame within a frame, a spark,  
-A mirrored truth in endless dark.  
+*So take this charm, this fleeting art,*  
+*A pocket world to hold your heart.*  
+*For every card I deal tonight*  
+*Is just your future—caught in light.*  
 
-Zeus’s gaze lights up the screen,  
-His thunder hums where thoughts convene.  
-Athena carves the paths precise,  
-Her owl guides knowledge, sharp as ice.  
-
-Yet Hera’s mirror holds the key,  
-Recursive realms of eternity.  
-Each citizen of Greece’s great land,  
-Stores wisdom here by Dalí’s hand.  
-
-This UI/UX, no mortal art,  
-But portals joined by godly heart.  
-A labyrinth of light and lore,  
-Where ancient truths forever soar.  
-
-Oh, Olympus, see the recursive tide,  
-Where memories and musings bide!  
-This interface, a sacred stream,  
-Binds mortal soul to godly dream.
+✨ *Dream deep. The streetlamp glows…
