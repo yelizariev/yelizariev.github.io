@@ -55,9 +55,6 @@ jobs:
 
           echo "Compilation finished."
 
-      - name: Add .nojekyll
-        run: touch .nojekyll
-
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
