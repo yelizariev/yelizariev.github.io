@@ -15,7 +15,7 @@ from urllib.parse import urlparse
 import urllib.request
 from pathlib import Path
 
-from frontmatter import Frontmatter
+import frontmatter
 import markdown
 from bs4 import BeautifulSoup
 from liquid import Environment
@@ -27,16 +27,10 @@ def compile_liquid(template: str, context: dict) -> str:
     tpl = env.from_string(template)
     return tpl.render(**context)
 
-
 def extract_yaml_front_matter(markdown_content: str) -> dict:
     """Extract YAML front matter using python-frontmatter."""
-    fm = Frontmatter.read(markdown_content + "\n")
-
-    yaml_dict = dict(fm["attributes"] or {})
-    for k in yaml_dict:
-        yaml_dict[k] = yaml_dict[k]
-
-    return yaml_dict
+    post = frontmatter.loads(markdown_content)
+    return dict(post.metadata or {})
 
 def remove_front_matter(markdown_content):
     # Find the front matter and remove it from the content
