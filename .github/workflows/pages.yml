@@ -36,25 +36,28 @@ jobs:
         run: |
           echo "Looking for .markdown files..."
 
-          # Сначала компилируем все обычные .markdown → .html
+          # Компилируем все .markdown → .html
+          # README.markdown в любой папке становится index.html
           find . -type f -name "*.markdown" \
             -not -path "./.git/*" \
-            -not -path "./.github/*" \
-            -not -name "README.markdown" | while read -r mdfile; do
+            -not -path "./.github/*" | while read -r mdfile; do
             
-            htmlfile="${mdfile%.markdown}.html"
-            echo "→ Compiling: $mdfile  →  $htmlfile"
+            dir=$(dirname "$mdfile")
+            base=$(basename "$mdfile")
+            
+            if [ "$base" = "README.markdown" ]; then
+              htmlfile="$dir/index.html"
+              echo "→ Compiling: $mdfile  →  $htmlfile  (README → index)"
+            else
+              htmlfile="${mdfile%.markdown}.html"
+              echo "→ Compiling: $mdfile  →  $htmlfile"
+            fi
+            
             python scripts/Markdown2HTML.py "$mdfile" "$htmlfile"
           done
 
-          # README.markdown имеет приоритет и всегда становится index.html
-          if [ -f "README.markdown" ]; then
-            echo "→ Compiling: README.markdown  →  index.html  (priority)"
-            python scripts/Markdown2HTML.py "README.markdown" "index.html"
-          fi
-
           echo "Compilation finished."
-
+          
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
