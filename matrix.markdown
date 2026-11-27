@@ -4,6 +4,6 @@ Author: Ivan Yelizariev
 PORTAL: https://react-laptop-1.onrender.com/
 ---
 
-<h1>TITLE</h1>
-
-TODO 
+![](./images/3.png)
+![](./images/5.png)
+![](./images/7.png)
