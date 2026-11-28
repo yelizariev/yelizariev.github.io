@@ -1,0 +1,192 @@
+@font-face {
+  font-family: "hack";
+  src: url("https://bucha.lamourism.com/assets/webfonts/hack-regular-subset.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+@font-face {
+  font-family: "hack";
+  src: url("https://bucha.lamourism.com/assets/webfonts/hack-italic-subset.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: "hack", monospace;
+  font-size: 16px;
+  font-weight: 400;
+  background-color: var(--oc-gray-9);
+  color: var(--oc-green-9);
+}
+
+main {
+    margin-top:0.3em;
+    margin-left:0.3em;
+    overflow-x:hidden;
+}
+
+@media (min-width: 576px) {
+  main {
+    font-size: 18px;
+    width: 90%;
+  }
+}
+
+@media (min-width: 768px) {
+  main {
+    font-size: 20px;
+    width: 80%;
+  }
+}
+
+h1{
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  font-style: italic;
+}
+
+a:hover,
+a:active {
+  color: var(--oc-green-5);
+}
+
+
+.error,
+.key,
+.value {
+  color: var(--oc-green-4);
+}
+
+
+.comment {
+    color: #2989AB;
+}
+
+a.nomagic {
+    font-style: normal;
+    text-decoration:none;
+}
+
+img {
+    width: 100%;
+}
+
+.vor {
+    text-decoration-style: double;
+}
+.musor {
+    text-decoration-style: wavy;
+}
+.rtl {
+    text-align: right;
+}
+.revolution {
+    font-weight: bold;
+    background: -webkit-linear-gradient(45deg, #9e26dd, #fe6c03);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.MagicREVOLUTION {
+    font-weight: bold;
+    background: -webkit-linear-gradient(45deg, #fe6c03, #9e26dd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.white {
+    color: white;
+}
+.red {
+    color: red;
+}
+
+#matrix {
+    margin-left: 2rem;
+}
+
+.content {
+    margin-bottom: 3rem;
+}
+
+ .TheHolyFIRE {
+     display: inline-block;
+     cursor: grab;
+     position: relative;
+     bottom: 0.3em;
+     animation: scaleFire 8s linear infinite; /* Apply the animation */
+ }
+
+ @font-face {
+     font-family: 'Cyrillic Old Face';
+     src: URL('https://odoomagic.com/Hitler/cyrillicoldface.ttf') format('truetype');
+ }
+ .CyrillicMAGIC {
+     font-family: "Cyrillic Old Face", Ubuntu, "times new roman", times, roman, serif;
+ }
+ .ThePirateCIRCUS {
+     display: inline-block;
+     animation: moveUpDown 2s infinite;
+ }
+ .AmunRA {
+     display: inline-block;
+     cursor: grab;
+     position: relative;
+     animation: rotateSun 8s linear infinite; /* Apply rotation animation */
+ }
+
+ .CCCP {
+     display: inline-block;
+     cursor: grab;
+     position: relative;
+     animation: scaleMap 8s linear infinite; /* Apply rotation animation */
+ }
+
+ @keyframes moveUpDown {
+     0% {
+         transform: rotate(180deg) translateY(-3px);
+     }
+     50% {
+         transform: rotate(180deg) translateY(10px);
+     }
+     100% {
+         transform: rotate(180deg) translateY(0);
+     }
+ }
+
+ @keyframes rotateSun {
+     from {
+         transform: rotate(0deg);
+     }
+     to {
+         transform: rotate(360deg);
+     }
+ }
+ @keyframes scaleFire {
+     0% {
+         transform: scale(1); /* Original size */
+     }
+     50% {
+         transform: scale(1.5); /* Scale up */
+     }
+     100% {
+         transform: scale(1); /* Back to original size */
+     }
+ }
+
+ @keyframes scaleMap {
+     0% {
+         transform: scaleX(-0.69) scaleY(-0.69);
+     }
+     50% {
+         transform: scaleX(-0.888) scaleY(-1.13);
+     }
+     100% {
+         transform: scaleX(-0.69) scaleY(-0.69);
+     }
+ }
