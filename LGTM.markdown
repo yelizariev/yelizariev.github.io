@@ -444,13 +444,15 @@ pizdy.»*”
 
 Lavrov paused.
 
-Behind him, the two men continued their culinary proceedings. One picked up a
-blini, added smoked salmon and a little sour cream, and folded it. The other
-poured a dark amber drink into his companion's glass, then selected a small
-pastry from a box. Their plates were gradually filling with combinations that no
-restaurant would have thought to put on the same menu.
+The effect on the two men beside him was immediate. One stopped halfway through
+folding a blini with smoked salmon. The other looked up from his plate. Neither
+appeared to have been following the conversation until that moment.
 
 *“Dat’ pizdy,”* Lavrov repeated.
+
+The two men exchanged a glance. One put down his unfinished blini and reached
+for the vodka bottle. His companion moved the wine glasses aside and found two
+shot glasses.
 
 “Yes, Your Excellency.”
 
@@ -480,9 +482,10 @@ Lavrov nodded gravely.
 
 “Then it is a very generous clinic.”
 
-One of the men beside him passed a sandwich to the other. The recipient took a
-bite, then reached across the table for a glass of wine. His companion poured it
-without looking up.
+The two men appeared to appreciate the remark. They raised their shot glasses
+towards one another, drank, and helped themselves to pickled mushrooms. One
+began refilling the glasses while the other pushed the cognac bottle closer to
+the centre of the table.
 
 Hegseth lowered his head.
 
@@ -507,9 +510,15 @@ The Boss laughed openly.
 advertising. In Russian, the difference between a promise of punishment and an
 offer of a gift can be rather difficult to explain to foreign investors.”
 
-The man on Lavrov's left poured another drink. His companion accepted it, took a
-sip, and returned to his sandwich. Then he reached for the cognac bottle and
-poured some into the other man's glass.
+The culinary activity beside the Emperor had noticeably slowed. The sushi
+remained untouched, the khachapuri was growing cold, and an elaborate sandwich
+lay unfinished on a plate.
+
+The two men were now concentrating on the bottles.
+
+The man on Lavrov's left poured another round of vodka. His companion
+reciprocated with cognac. They drank, exchanged a few quiet words in Russian,
+and reached for the smoked sturgeon.
 
 Rubio stared at the screen.
 
@@ -527,8 +536,8 @@ The Boss was still smiling.
 good food.”
 
 One of the men lifted a small plate towards his companion. On it lay a piece of
-shashlik, a slice of cheese, and what appeared to be a piece of sushi. The other
-inspected the combination, nodded approvingly, and took it.
+shashlik, a slice of cheese, and a pickled cucumber. The other took the
+cucumber, leaving the rest, and reached for his glass.
 
 Lavrov turned slightly towards them.
 
@@ -560,9 +569,9 @@ Lavrov reached for his glass.
 
 “But first, perhaps, a toast.”
 
-Behind him, both men immediately lifted their glasses. One had wine; the other
-had something clear. They exchanged a brief glance, drank, and returned to the
-table.
+The two men immediately abandoned what they were doing. One reached for the
+vodka, the other for the cognac. They filled each other's glasses with the
+practised efficiency they had previously devoted to preparing sandwiches.
 
 “To communication,” said the Emperor.
 
@@ -570,5 +579,6 @@ table.
 
 On the American side, everyone raised a glass of water.
 
-On the Russian side, the two unidentified men put their glasses down and resumed
-their work.
+On the Russian side, the two unidentified men emptied their glasses and resumed
+their work. The nature of that work, however, had changed considerably since the
+beginning of the call.
