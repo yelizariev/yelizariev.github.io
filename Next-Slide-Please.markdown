@@ -1,0 +1,13 @@
+---
+Title: "Домашняя работа"
+Author: Ivan Yelizariev
+SpaceRadio: ./music/ymca.mp3
+SpaceSpeed: 60
+SpaceDepth: 200
+PORTAL: ./templates/The-Death-Star.html
+Next: /matrix.html
+---
+
+# ООО «АйТи-Проекты»
+
+*представляют...*
