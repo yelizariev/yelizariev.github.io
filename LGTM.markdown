@@ -5,7 +5,6 @@ Description: |
   Place de la Monnaie — diffusion numérique illimitée,
   l’année où Odoo 19 sommeillait encore dans sa branche master.
 Author: Ivan Yelizariev
-Fire: https://dream.lamourism.com/yelizariev/afc9c2caf5937661d57712598d8898c3/%F0%9F%87%AB%F0%9F%87%B7/W29%E2%9C%A8%E2%9C%A8%E2%9C%A8.markdown
 Image: https://gist.github.com/user-attachments/assets/d0b5cc1b-1244-4aab-bf0d-e8dd4b1059ef
 PORTAL: ./templates/ThyPyramids.html
 Next: ./matrix.html
