@@ -255,7 +255,7 @@ clinic has expanded its services.”
 
 <p align="center">
 
-    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/7.fixed.fixed.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/antonylesuisse/reposts"><img style="width:70%; border-radius: 3%;" src="/images/7.fixed.fixed.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
 
 </p>
 
@@ -436,7 +436,7 @@ On the screen, Lavrov was still speaking.
 
 <p align="center">
 
-    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/19.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/fpodoo/reposts"><img style="width:70%; border-radius: 3%;" src="/images/19.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
 
 </p>
 
@@ -517,7 +517,7 @@ population. There would be demand.”
 
 <p align="center">
 
-    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/23.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/yelizariev/reposts"><img style="width:70%; border-radius: 3%;" src="/images/23.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
 
 </p>
 
