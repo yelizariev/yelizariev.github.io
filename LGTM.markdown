@@ -255,7 +255,7 @@ clinic has expanded its services.”
 
 <p align="center">
 
-    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:50%; border-radius: 3%;" src="/images/7.fixed.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/7.fixed.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
 
 </p>
 
