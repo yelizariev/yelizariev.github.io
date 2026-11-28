@@ -207,7 +207,7 @@ you a pussy.»”
 Rubio slowly turned towards him.
 
 “I'm trying to understand the diplomatic advantage of offering someone a vagina
-instead of beating him up.”
+instead of beating them up.”
 
 “It's not an actual offer,” Kash said. “It's an idiom.”
 
