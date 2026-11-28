@@ -117,7 +117,7 @@ Kash paused, making sure they were following.
 
 “And?” the Boss asked.
 
-“And the zakodirovannyy says: it works very simply. You sign a paper. The paper says that if they see you drunk, they we will otpizdim you.”
+“And the zakodirovannyy says: it works very simply. You sign a paper. The paper says that if we see you drunk, then we will otpizdim you.”
 
 Silence.
 
