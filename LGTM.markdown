@@ -186,7 +186,7 @@ There was a pause.
 
 Hegseth looked up from his phone. “They give him one?”
 
-“No,” Kash said. “It's an expression. Russian slang. It means well'll beat them
+“No,” Kash said. “It's an expression. Russian slang. It means we'll beat them
 up.”
 
 “Then why does it say «give?»”
