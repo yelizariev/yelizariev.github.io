@@ -87,14 +87,14 @@ Hegseth finally looked up from his phone. “Walk us through it.”
 
 Kash set the mouse down and rubbed his palms together.
 
-“Three guys meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy.”
+“Three guys meet in a bar. An FSB agent, a KGB agent, and a *zakodirovannyy.”*
 
 He pronounced the last word carefully, the stress landing where a Russian
 speaker would put it.
 
-The Boss repeated it, testing the syllables. “Za-ko-di-ro-van-nyy.”
+The Boss repeated it, testing the syllables. *“Za-ko-di-ro-van-nyy.”*
 
-“Exactly,” Kash said. “That’s the first one you say. Po-ruski. Don’t translate
+“Exactly,” Kash said. “That’s the first one you say. *Po-ruski.* Don’t translate
 it. If you translate it, the whole thing dies.”
 
 Rubio pushed off the desk. “And what does it mean, for the rest of us?”
@@ -110,7 +110,7 @@ discussing a recovering alcoholic.”
 “It’s a classic setup,” Kash insisted. “FSB, KGB, and the civilian who got
 coded. Everyone in Moscow knows the beat.”
 
-The Boss nodded slowly. “All right. Zakodirovannyy. Next.”
+The Boss nodded slowly. “All right. *Zakodirovannyy.* Next.”
 
 Kash continued. “They sit down. The FSB guy—let’s call him the senior one, the
 one who still smokes in places where you’re not supposed to—he pours first. He
@@ -121,13 +121,13 @@ kind who will dismantle you with dialectics and then apologize for the tone.”
 
 Rubio almost smiled. “I think we know the model.”
 
-“Right,” Kash said. “So FSB pours for KGB. And the zakodirovannyy says—second
-word, Boss—‘Ya zakodirovalsya.’ Past tense. Reflexive. He coded himself. Or got
-himself coded. The declension matters. If you say ‘zakodirovannyy’ again instead
-of ‘zakodirovalsya,’ it just sounds like you’re repeating the noun. It has to be
+“Right,” Kash said. “So FSB pours for KGB. And the *zakodirovannyy* says—second
+word, Boss—*‘Ya zakodirovalsya.’* Past tense. Reflexive. He coded himself. Or got
+himself coded. The declension matters. If you say *‘Zakodirovannyy’* again instead
+of *‘Zakodirovalsya,’* it just sounds like you’re repeating the noun. It has to be
 the verb. He did the thing to himself.”
 
-The Boss tried it. “Ya zakodirovalsya.”
+The Boss tried it. *“Ya Zakodirovalsya.”*
 
 “Good,” Kash said. “Keep the stress on the ‘ro.’ Russians will correct you in
 their heads if you get it wrong, and then they’re not listening to the rest of
@@ -138,11 +138,11 @@ or are we just teaching the President Russian verb forms?”
 
 Kash held up a hand. “Main plan. After he says he’s coded, the FSB and the KGB
 keep pouring. One glass, then another. They’re testing him. And the
-zakodirovannyy tries to keep the mood light. He says something about the vibe.
+*Zakodirovannyy* tries to keep the mood light. He says something about the vibe.
 ‘I’m just trying to keep the good vibe here.’ We can argue later whether Moscow
 understands ‘vibe’ or whether we should swap it for ‘nastroenie.’ But in the
 main version he uses the English word. Then the FSB guy’s tone changes. He gets
-cold. The old Chekist cold. And the zakodirovannyy explains himself.”
+cold. The old Chekist cold. And the *Zakodirovannyy* explains himself.”
 
 Kash paused, making sure they were following.
 
@@ -154,7 +154,7 @@ works.”
 
 “And?” the Boss asked.
 
-“And the zakodirovannyy says: it works very simply. You sign a paper. The paper
+“And the *Zakodirovannyy* says: it works very simply. You sign a paper. The paper
 says that if we see you drunk, then we will otpizdim you.”
 
 Silence.
@@ -170,7 +170,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-‘otpizdim,’ the zakodirovannyy says we will ‘dat’ pizdy.’”
+‘otpizdim,’ the *Zakodirovannyy* says we will *‘dat’ pizdy.’”*
 
 The Boss tilted his head. “And that's softer?”
 
@@ -227,7 +227,7 @@ Rubio closed his eyes for a moment.
 “We are not going to tell the Emperor that a Ukrainian clinic offers
 complimentary pussies.”
 
-“Then we stick to the Russian,” Kash said. “Dat’ pizdy. No translation.”
+“Then we stick to the Russian,” Kash said. *“Dat’ pizdy.* No translation.”
 
 The Boss nodded.
 
@@ -245,7 +245,7 @@ The Boss smiled.
 
 Kash picked up the mouse again.
 
-“Main plan: otpizdim. Plan B: dat’ pizdy. And if neither works, we say the
+“Main plan: *otpizdim.* Plan B: *dat’ pizdy.* And if neither works, we say the
 clinic has expanded its services.”
 
 “Good,” said the Boss. “Now let's call the Emperor.”
@@ -369,7 +369,7 @@ paper. The paper says that if we ever see you drunk, we will—”
 
 He glanced at the Boss.
 
-“—otpizdim.”
+*“—otpizdim.”*
 
 For the first time, Lavrov's expression changed. Not much. Just enough to show
 that the word had arrived exactly where it was supposed to.
@@ -416,8 +416,8 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if we ever see him drunk, they we ‘dat’
-pizdy.’”
+“The clinic tells the patient that if we ever see him drunk, they we *‘dat’
+pizdy.’”*
 
 Lavrov paused.
 
@@ -426,7 +426,7 @@ a sandwich. The other poured a little more amber liquid into a glass. Their
 hands moved with the calm efficiency of people who had performed the same
 operation many times.
 
-“Dat’ pizdy,” Lavrov repeated.
+*“Dat’ pizdy,”* Lavrov repeated.
 
 “Yes, Your Excellency.”
 
