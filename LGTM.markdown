@@ -155,14 +155,14 @@ works.”
 “And?” the Boss asked.
 
 “And the *Zakodirovannyy* says: it works very simply. You sign a paper. The paper
-says that if we see you drunk, then we will otpizdim you.”
+says that if we see you drunk, then we will *otpizdim* you.”
 
 Silence.
 
 Rubio removed his hands from his pockets. “You’re going to have him say that
 word to Lavrov.”
 
-“Translit only,” Kash said. “Otpizdim. Don’t explain it. The Emperor will know
+“Translit only,” Kash said. *“Otpizdim.* Don’t explain it. The Emperor will know
 exactly what it means. It’s the punchline. The whole joke rests on the idea that
 the Ukrainian clinic’s method is just a signed threat of physical correction.
 Very practical. Very post-Soviet.”
@@ -170,7 +170,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-‘otpizdim,’ the *Zakodirovannyy* says we will *‘dat’ pizdy.’”*
+*‘otpizdim,’* the *Zakodirovannyy* says we will *‘dat’ pizdy.’”*
 
 The Boss tilted his head. “And that's softer?”
 
