@@ -87,7 +87,7 @@ Hegseth finally looked up from his phone. “Walk us through it.”
 
 Kash set the mouse down and rubbed his palms together.
 
-“Three guys meet in a bar. An FSB agent, a KGB agent, and a *zakodirovannyy.”*
+“Three guys meet in a bar. An FSB agent, a KGB agent, and a *Zakodirovannyy.”*
 
 He pronounced the last word carefully, the stress landing where a Russian
 speaker would put it.
@@ -121,8 +121,8 @@ kind who will dismantle you with dialectics and then apologize for the tone.”
 
 Rubio almost smiled. “I think we know the model.”
 
-“Right,” Kash said. “So FSB pours for KGB. And the *zakodirovannyy* says—second
-word, Boss—*‘Ya zakodirovalsya.’* Past tense. Reflexive. He coded himself. Or got
+“Right,” Kash said. “So FSB pours for KGB. And the *Zakodirovannyy* says—second
+word, Boss—*‘Ya Zakodirovalsya.’* Past tense. Reflexive. He coded himself. Or got
 himself coded. The declension matters. If you say *‘Zakodirovannyy’* again instead
 of *‘Zakodirovalsya,’* it just sounds like you’re repeating the noun. It has to be
 the verb. He did the thing to himself.”
@@ -358,14 +358,14 @@ particular order or preference.
 
 Kash began.
 
-“Three men meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy.”
+“Three men meet in a bar. An FSB agent, a KGB agent, and a Zakodirovannyy.”
 
 Lavrov nodded.
 
 “Ah. A familiar company.”
 
 “The FSB agent pours the first glass for the KGB agent,” Kash continued. “The
-KGB man accepts. Then the third man says: ‘Ya zakodirovalsya.’”
+KGB man accepts. Then the third man says: ‘Ya Zakodirovalsya.’”
 
 Lavrov smiled faintly.
 
@@ -377,7 +377,7 @@ first man took a bite, then poured a little cognac into the second man's glass.
 
 Kash continued.
 
-“The FSB man asks him why. The zakodirovannyy says he has a friend in Kyiv. His
+“The FSB man asks him why. The Zakodirovannyy says he has a friend in Kyiv. His
 friend opened a clinic. They specialize in coding people against alcohol.”
 
 Lavrov's expression remained unchanged.
