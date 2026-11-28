@@ -24,7 +24,7 @@ Next: /matrix.html
 
 ![](./images/huy3.png)
 
-[![](./images/antony.lesuisse.org.gif)](https://github.com/yelizariev/yelizariev.github.io/blob/master/Next-Slide-Please.markdown)
+[![](./images/antony.lesuisse.org.gif)](./LGTM.html)
 
 ![](./images/Bibi.jpg)
 

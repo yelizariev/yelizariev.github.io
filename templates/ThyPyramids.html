@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ markdown.yaml.Title }}</title>
+  <link rel="icon" type="image/x-icon" href="https://bucha.lamourism.com/assets/favicon.ico"/>
+
+
+  <meta property="og:title" content="Любовь идёт по проводам." />
+  <meta property="og:image" content="https://odooism.com/matrix.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <link rel="stylesheet" href="https://bucha.lamourism.com/assets/css/normalize.css" />
+  <link rel="stylesheet" href="https://bucha.lamourism.com/assets/css/open-color.css" />
+  <link rel="stylesheet" href="https://diana.lamourism.com/yelizariev/e632899fab332cf7a1b9a0c313999ce6/北京-MATRIX-v3/styles.exe.css" />
+
+  <script src="https://diana.lamourism.com/yelizariev/e632899fab332cf7a1b9a0c313999ce6/北京/typed.umd.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/felipec.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+  <script src="https://lamourism.com/Zion/Neo.js?debug=redemption"></script>
+  <style>
+   .mirror::after {
+       content: attr(data-magic);
+       position: absolute;
+       transform: scaleX(-1);
+   }
+  </style>
+</head><!--
+
+
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣠⣤⣤⣤⣦⣶⣤⣤⣤⣤⣤⣀⣀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⣴⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⣄⡀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣶⣿⣿⣿⣿⡿⠿⠛⠛⠉⠉⠁⠀⠀⣀⣀⣀⣀⡀⠀⠀⠀⠈⠉⠛⠛⠿⢿⣿⣿⣶⣤⣄⣀
+            ⠀⠲⢶⣶⣶⣶⣶⣿⣿⣿⠿⠿⠛⠋⠉⠀⠀⣀⣠⣤⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣦⣤⣀⠀⠀⠀⠉⠙⠻⠿⢿⣿⣷⣶⣦⣤⣤⣄⡄
+            ⠀⠀⠀⠀⠉⠉⠉⠁⠀⠀⠀⠀⣀⣠⣴⣶⣿⣿⣿⠿⠿⠛⠋⣩⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⢿⣿⣶⣦⣄⣀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠁
+            ⠀⠀⠀⠀⠀⠀⣀⣀⣤⣴⣶⣿⣿⣿⠿⠟⠋⠉⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠈⠉⠛⠿⢿⣿⣶⣶⣤⣄⣀⣀⣀⣀⡀
+            ⢰⣶⣶⣶⣾⣿⣿⣿⣿⠿⠛⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠈⢉⣽⣿⣿⣿⣿⣿⣿⠃
+            ⢸⣿⡿⠛⠛⠻⢿⣿⣷⣦⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠀⠀⠀⠀⢀⣠⣴⣾⣿⠿⠛⠋⠁
+            ⠘⠁⠀⠀⠀⠀⠀⠈⠛⠿⣿⣿⣿⣷⣦⣤⣄⣀⠀⠀⠀⠀⠀⠀⠈⠙⠻⠿⢿⣿⠿⠟⠛⠁⢀⣀⣤⣴⣾⣿⣿⡿⠋
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠙⠻⠿⣿⣿⣿⣿⣷⣶⣶⣦⣤⣤⣤⣤⣤⣤⣤⣴⣶⣶⣿⣿⣿⣿⣿⠟⣿⣿⠁
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠛⠛⠿⠿⠿⠿⠿⠿⠿⠿⠿⠟⠛⢋⣽⣿⡿⠏⠁⠀⣿⣷
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣿⣿⠏⠁⠀⠀⠀⣿⣿⣧⡀⠀⠀⠀⠀⠀⡀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⣿⠟⠁⠀⠀⠀⠀⠀⣿⣿⣿⣿⣷⣶⣶⣾⡟⠁
+            ⠀⠀⠀⠀⢀⣤⣴⣶⣶⣦⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⡟⠁⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⠋
+            ⠀⠀⠀⣴⣿⣿⠿⠛⠛⠻⣿⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⡿⠁
+            ⠀⠀⢰⣿⣿⠃⠀⣶⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⣿⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⡟⠁
+            ⠀⠀⢸⣿⣿⠀⠀⣿⣿⣿⣿⣿⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⡟
+            ⠀⠀⢸⣿⣿⡀⠀⠙⠿⠿⠿⠛⠁⠀⠀⠀⠀⠀⠀⢀⣤⣾⣿⡿⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⡟
+            ⠀⠀⠀⢿⣿⣿⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣾⣿⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡟
+            ⠀⠀⠀⠀⠻⣿⣿⣿⣷⣶⣤⣤⣶⣶⣿⣿⣿⡿⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡟
+            ⠀⠀⠀⠀⠀⠀⠉⠙⠛⠛⠛⠛⠛⠛⠋⠉
+
+
+       --><body>
+  <main>
+
+      <div class="comment"># -<a href="https://thepiratecircus.com/?debug=https://perestroika-2.com/index.html/">*</a>- coding: <a class="nomagic" href="https://jesus.lamourism.com/">utf-8</a> -<a href="https://aliyah.odooism.com/?debug=https://shabbat.lamourism.com/">*</a>-</div>
+      <div class="comment"># <a class="nomagic" href="{{ markdown.yaml.Copyright }}">License</a> <a class="nomagic" href="https://creativecommons.org/licenses/by-nc-sa/4.0/?¿=!">CC BY-NC-SA 4.0</a></div>
+
+
+      <div id="matrix">
+          <br/>
+          <h1>Ceci n'est pas une &#42;&#42;&#42;iPod 🪬 Cast**&#42;</h1>
+          <br/>
+
+          <div class="content">
+              <div id="strings"><span><h3 style="text-align:center;">ددر سکوت اسرارآمیز صحراهای مصر، جایی که بادها اسرار باستانی را نجوا می‌کنند و هرم‌ها همچون شاهدان فراعنه بر آسمان می‌درخشند، چشم هوروس در انتظار بیداری خود است. در معابد مقدس، کشیشان دانش اجدادی را منتقل می‌کردند. چشم هوروس، نماد حکمت الهی، تنها به کسانی که حقیقت را در شادی حال می‌جویند آشکار می‌شود، تا تاریک‌ترین گوشه‌های حافظه را روشن کند. با نفوذ نور آن، شفا آغاز می‌شود و روح به حقیقت‌های بی‌زمان متصل می‌شود، هدایت‌شده توسط نور ابدی حکمت.
+</h3>
+                  <h1 style="text-align:center;"> &nbsp; ¡We<a alt="Как говорил мой сосед по парте: компилировать можно и на бумаге. Поэтому код ядра всегда идёт впереди скомпилированного ядра" href="{{ markdown.yaml.Fire | default: 'https://www.odoomagic.com/yelizariev/94762b65863ebd2ed7e2b57f2db799f4/%F0%9F%AA%AC/2007.%E2%98%AD.%F0%9F%95%B8' }}">🔥</a>Come!</h1>
+
+                  <h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
+
+<span align="center">
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://muhammad.lamourism.com/' }}"><img style="border-radius: 3%;" src="https://proxy.lamourism.com/user-attachments/assets/9261551c-d26b-44b9-a6ba-00aa7cdadd93" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+</span>
+
+<h1 align="center"> &#42;&#42;&#42; &#42;&#42;&#42; Y &#42;&#42;&#42; &#42;&#42;&#42;</h1>
+
+<div style="text-align:center; padding: 0 10%;">Dans le silence mystique du désert égyptien, où les vents murmurent des secrets anciens, les pyramides se dressent comme témoins des pharaons. C'est là, dans l'ombre de ces monuments, que l'Œil d'Horus attend son éveil. Dans les temples sacrés, les prêtres transmettaient leur savoir ancestral. L'Œil, symbole de sagesse divine, se révèle à ceux qui cherchent la vérité dans la joie du présent, illuminant les recoins sombres de la mémoire. En pénétrant ces lieux cachés, la guérison commence, et l'âme se reconnecte aux vérités intemporelles, guidée par la lumière éternelle de la sagesse.
+</div>
+<br/><br/><br/>
+{{ markdown.HTML }}
+              </span></div>
+
+                  <span id="typed"></span>
+          </div>
+          <div id="summary"><a href="https://gist.lamourism.com/yelizariev/c05c04256d2460668574fd63e521e0f5/%F0%9F%A7%95/%F0%9F%98%8D.1984"><img src="https://odoomagic.com/sexy-witch.png?debug=CV.exe"/></a> <br/><br/>
+              <a href="https://dream.lamourism.com/yelizariev/afc9c2caf5937661d57712598d8898c3/%F0%9F%87%AB%F0%9F%87%B7/W29%E2%9C%A8.markdown"><img title="Horus" style="border-radius:50%;" src="https://proxy.lamourism.com/user-attachments/assets/db9f3767-b510-498d-8a09-3b837514403c"/></a>
+              <a href="https://dream.lamourism.com/yelizariev/afc9c2caf5937661d57712598d8898c3/%F0%9F%87%AB%F0%9F%87%B7/W31%F0%9F%8D%84.markdown"><img src="https://odoomagic.com/sexy-witch.png?debug=CV.exe"/></a> <br/><br/>
+              <a href="https://purim.lamourism.com/yelizariev/a85fa27a32d76ae1ddf7c0fdf69bedf4/%F0%9F%8C%B9/%E2%9D%84%EF%B8%8F.%F0%9F%90%AB"><img title="¿Problems? Press F12" style="border-radius:3%;" src="{{ markdown.yaml.Image }}"/></a>
+<a href="https://gist.lamourism.com/yelizariev/c05c04256d2460668574fd63e521e0f5/%F0%9F%A7%95/%F0%9F%98%8D.101"><img src="https://odoomagic.com/sexy-witch.png?debug=CV.exe"/></a> <br/><br/>
+<a href="https://purim.lamourism.com/yelizariev/a85fa27a32d76ae1ddf7c0fdf69bedf4/%F0%9F%8C%B9/%E2%9D%A4%EF%B8%8F.%F0%9F%90%AB"><img title="¿🐝🐝 || !🐝🐝?" style="border-radius:50%;" src="https://perestroika-2.com/images/magic-book.jpg"/></a>
+<a href="https://purim.lamourism.com/yelizariev/a85fa27a32d76ae1ddf7c0fdf69bedf4/%F0%9F%A7%95/%F0%9F%AA%AC.1984"><img src="https://odoomagic.com/sexy-witch.png?debug=CV.exe"/></a> <br/><br/>
+          </div>
+          <div style="text-align:right">
+              <a href="https://gist.odooism.com/?debug={{ markdown.yaml.Next | url_encode }}"><img style="width:initial; padding-right:3rem;" src="https://muhammad.lamourism.com/PickleRick.webp"/></a>
+          </div>
+
+</div>
+
+<audio id="zodiak">
+    <source id="renaissance" src="https://hirschmilch.de:7001/prog-house.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="comment">
+</div>
+
+  </main>
+  <script>
+   FreePALESTINE = true;
+   new Typed("#typed", {
+       stringsElement: "#strings",
+       backSpeed: 10,
+       typeSpeed: 30,
+       backDelay: 3000,
+       cursorChar: "<span class=\"mirror\" data-magic=\"🐫\"></span>",
+       smartBackspace: true
+   });
+   console.log(`
+{{ markdown.yaml.Description }}
+   `);
+  </script>
+       </body>
+
+</html>
