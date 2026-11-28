@@ -261,27 +261,45 @@ clinic has expanded its services.”
 
 The screen came alive.
 
-
 Emperor Lavrov appeared in the centre of the frame, seated behind a broad
-polished table. He wore a dark suit and a tie of a colour that could only be
-described as imperial burgundy. His expression suggested that he had been
-expecting the call for several hours and had found the wait neither inconvenient
-nor particularly interesting.
+polished table. He wore a dark suit and an imperial burgundy tie. His posture
+was perfectly composed, his expression calm and unreadable, as though the call
+had been scheduled at precisely the right moment and nothing in the world could
+have made him arrive a minute earlier or later.
 
-Two men sat on either side of him.
+Two men sat beside him, one on either side.
 
 They were not introduced.
 
-One was slicing bread. The other was arranging thin slices of smoked fish on a
-plate. Between them stood several bottles, a large glass bowl of red caviar, a
-dish of pickles, a wooden board covered with shashlik, and an assortment of
-small plates. Their movements were smooth and strangely coordinated. One passed
-a knife; the other spread butter. One lifted a glass; the other immediately
-reached for a bottle. They seemed to be following a rhythm audible only to
-themselves.
+The table in front of them looked less like a conference table than a private
+international food festival. There were plates of blini with red caviar, smoked
+salmon, pickled mushrooms, sliced cheeses, olives, fresh vegetables, and several
+kinds of bread. A large platter of shashlik stood beside a dish of grilled
+kebabs. Further along were khachapuri, small portions of sushi, a box of pizza,
+bowls of shawarma fillings, and an assortment of sauces. There were also
+pastries, fruit, and several desserts that appeared to have arrived from
+different restaurants.
 
-The camera was positioned so that Lavrov occupied the centre of the image, while
-the two men remained visible at the edges, their hands constantly moving.
+A collection of bottles occupied the remaining space: vodka, cognac, red wine,
+white wine, and sparkling mineral water. A bottle of something dark and
+amber-coloured stood near the edge.
+
+The two men seemed to have no interest in the camera. They were entirely
+occupied with the table.
+
+One spread butter on a blini and added a generous layer of caviar. The other
+placed a piece of smoked salmon on top, folded it neatly, and passed it across.
+The first man accepted it, took a bite, and reached for a glass. His companion
+poured him a drink, then received a fresh piece of shashlik in exchange.
+
+They worked in a continuous rhythm. Bread was cut, sauces opened, meat removed
+from skewers, pickles passed from one plate to another. A sandwich was
+assembled, eaten, and replaced by a different one. One man poured vodka; the
+other poured wine. They exchanged glasses without interrupting the preparation
+of their food.
+
+The camera framed Lavrov in the middle, with the two men visible on either side,
+their hands moving almost constantly.
 
 “Mr President,” Lavrov said. “A pleasure.”
 
@@ -290,16 +308,17 @@ looking well.”
 
 “Thank you. We are having a small evening reception.”
 
-One of the men placed a generous spoonful of caviar on a slice of bread. The
-other poured him a clear liquid from a bottle without looking up.
+One of the men placed a spoonful of caviar on a blini. The other poured a clear
+drink into his glass.
 
 “Very nice,” said the Boss. “Very nice. We appreciate the hospitality.”
 
 “Hospitality is important,” Lavrov said. “It is one of the foundations of
 civilization.”
 
-The man with the bottle filled his own glass. His companion passed him a plate
-with two pieces of shashlik.
+The man with the drink lifted his glass. His companion, meanwhile, selected a
+piece of grilled meat, dipped it into a sauce, and ate it. A moment later, the
+first man reached for the wine bottle and poured them both another round.
 
 Rubio leaned slightly towards Hegseth.
 
@@ -313,8 +332,8 @@ Hegseth kept his eyes on the screen.
 
 “Maybe the other one is the coded one.”
 
-Rubio watched the second man accept a glass, empty it, and immediately begin
-assembling another sandwich.
+Rubio watched as the second man finished his drink, took a piece of khachapuri,
+and immediately accepted another glass from his companion.
 
 “Neither of them looks particularly coded.”
 
@@ -332,9 +351,10 @@ Kash sat up.
 
 “Excellent,” Lavrov said. “I enjoy traditional things.”
 
-Behind him, one of the men opened a jar of caviar. The other carefully spread a
-thick layer across a slice of bread, then added a small piece of butter on top.
-They exchanged plates.
+Behind him, one man was now spreading caviar on a slice of dark bread. The other
+cut a piece of pizza, placed it on a small plate, and passed it across the
+table. They seemed to be moving from one cuisine to another without any
+particular order or preference.
 
 Kash began.
 
@@ -351,9 +371,9 @@ Lavrov smiled faintly.
 
 “Very good.”
 
-The man on Lavrov's left poured another drink. This time it was amber. The man
-on the right placed a piece of shashlik on a small plate and pushed it towards
-him.
+One of the men reached for the vodka. The other was busy removing meat from a
+skewer and placing it on a piece of flatbread. They exchanged their plates. The
+first man took a bite, then poured a little cognac into the second man's glass.
 
 Kash continued.
 
@@ -384,8 +404,8 @@ Lavrov turned his head slightly towards the two men beside him.
 
 “Do you hear that? Preventive medicine.”
 
-One of them was carefully cutting a sandwich into two equal halves. The other
-lifted a glass and drank.
+One of them was spreading another layer of caviar on bread. The other was
+chewing a piece of shashlik and reaching for the bottle of red wine.
 
 “Very practical,” Lavrov continued. “In our country, we have many institutions
 devoted to prevention. Sometimes the methods are more complicated.”
@@ -398,7 +418,8 @@ Rubio leaned towards Hegseth.
 
 “Look at the man on the right.”
 
-The man on the right had just poured himself another drink.
+The man on the right had just accepted a glass of cognac and was raising it
+towards his companion.
 
 “Definitely not coded,” Rubio murmured.
 
@@ -416,15 +437,16 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if we ever see him drunk, they we *‘dat’
-pizdy.’”*
+“The clinic tells the patient that if we ever see him drunk, they will *‘dat’
+pizdy.’*”
 
 Lavrov paused.
 
-The two men behind him continued their work. One placed a spoonful of caviar on
-a sandwich. The other poured a little more amber liquid into a glass. Their
-hands moved with the calm efficiency of people who had performed the same
-operation many times.
+Behind him, the two men continued their culinary proceedings. One picked up a
+blini, added smoked salmon and a little sour cream, and folded it. The other
+poured a dark amber drink into his companion's glass, then selected a small
+pastry from a box. Their plates were gradually filling with combinations that no
+restaurant would have thought to put on the same menu.
 
 *“Dat’ pizdy,”* Lavrov repeated.
 
@@ -457,7 +479,8 @@ Lavrov nodded gravely.
 “Then it is a very generous clinic.”
 
 One of the men beside him passed a sandwich to the other. The recipient took a
-bite, chewed, and reached for the bottle.
+bite, then reached across the table for a glass of wine. His companion poured it
+without looking up.
 
 Hegseth lowered his head.
 
@@ -482,8 +505,9 @@ The Boss laughed openly.
 advertising. In Russian, the difference between a promise of punishment and an
 offer of a gift can be rather difficult to explain to foreign investors.”
 
-The man on Lavrov's left poured another glass. His companion reached across the
-table, took it, and drank.
+The man on Lavrov's left poured another drink. His companion accepted it, took a
+sip, and returned to his sandwich. Then he reached for the cognac bottle and
+poured some into the other man's glass.
 
 Rubio stared at the screen.
 
@@ -500,12 +524,16 @@ The Boss was still smiling.
 “Thank you,” Lavrov said. “We believe in combining serious conversation with
 good food.”
 
-He turned slightly towards the men.
+One of the men lifted a small plate towards his companion. On it lay a piece of
+shashlik, a slice of cheese, and what appeared to be a piece of sushi. The other
+inspected the combination, nodded approvingly, and took it.
+
+Lavrov turned slightly towards them.
 
 “Would you like some?”
 
-One of them held up a sandwich towards the camera, as though the offer extended
-to the American delegation.
+One of the men looked briefly at the camera and raised a piece of bread with
+caviar, as though the offer extended to the American delegation.
 
 The Boss waved politely.
 
@@ -530,7 +558,9 @@ Lavrov reached for his glass.
 
 “But first, perhaps, a toast.”
 
-Behind him, both men immediately lifted their glasses.
+Behind him, both men immediately lifted their glasses. One had wine; the other
+had something clear. They exchanged a brief glance, drank, and returned to the
+table.
 
 “To communication,” said the Emperor.
 
@@ -538,5 +568,6 @@ Behind him, both men immediately lifted their glasses.
 
 On the American side, everyone raised a glass of water.
 
-On the Russian side, the two unidentified men drank, put their glasses down, and
-returned to the sandwiches.
+On the Russian side, the two unidentified men put their glasses down and resumed
+their work. One reached for the caviar. The other began cutting another piece of
+shashlik.
