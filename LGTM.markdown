@@ -170,7 +170,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-*‘otpizdim,’* the *Zakodirovannyy* says we will *«dat’ pizdy.»”*
+*«otpizdim,»* the *«Zakodirovannyy»* says we will *«dat’ pizdy.»”*
 
 The Boss tilted his head. “And that's softer?”
 
