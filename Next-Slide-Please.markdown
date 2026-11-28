@@ -15,3 +15,9 @@ Next: /matrix.html
 <p align="center"><em>представляют</em></p>
 
 
+![](./images/huy1.jpg)
+
+![](./images/huy1.png)
+
+![](./images/huy2.png)
+
