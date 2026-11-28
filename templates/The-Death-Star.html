@@ -327,7 +327,7 @@
  };
  function next() {
      {% assign escaped_param = markdown.yaml.Next | url_encode %}
-     {% assign callback = "https://next.lamourism.com/?debug=" | append: escaped_param %}
+     {% assign callback = "https://yelizariev.github.io/?debug=" | append: escaped_param %}
      const callback = "{{ callback }}";
      window.location.href = callback;
  }
