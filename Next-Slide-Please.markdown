@@ -1,5 +1,5 @@
 ---
-Title: "Домашняя работа"
+Title: "Домашняя работа #LGTM"
 Author: Ivan Yelizariev
 SpaceRadio: ./music/ymca.mp3
 SpaceSpeed: 60
