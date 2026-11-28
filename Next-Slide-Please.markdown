@@ -2,8 +2,8 @@
 Title: "Домашняя работа #LGTM"
 Author: Ivan Yelizariev
 SpaceRadio: ./music/ymca.mp3
-SpaceSpeed: 60
-SpaceDepth: 200
+SpaceSpeed: 90
+SpaceDepth: 900
 PORTAL: ./templates/The-Death-Star.html
 Next: /matrix.html
 ---
