@@ -5,7 +5,7 @@ SpaceRadio: ./music/ymca.mp3
 SpaceSpeed: 180
 SpaceDepth: 600
 PORTAL: ./templates/The-Death-Star.html
-Next: /matrix.html
+Next: /LGTM.html
 ---
 
 ## «АйТи-Проекты»
