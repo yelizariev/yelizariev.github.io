@@ -128,7 +128,7 @@ cold. The old Chekist cold. And the zakodirovannyy explains himself.”
 
 Kash paused, making sure they were following.
 
-“He says he has a friend in Kyiv. The friend opened a firm. They do coding from
+“He says he has a friend in Kyiv. The friend opened a company. They do coding from
 alcohol. Professional service. FSB and KGB both look skeptical. The KGB agent
 says something about how bourgeois commercial solutions cannot override material
 conditions of the organism. The FSB agent just asks if it actually works.”
