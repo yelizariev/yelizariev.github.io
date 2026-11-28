@@ -245,7 +245,7 @@ The Boss smiled.
 
 Kash picked up the mouse again.
 
-“Main plan: *otpizdim.* Plan B: *dat’ pizdy.* And if neither works, we say the
+“Main plan: *«otpizdim.»* Plan B: *«dat’ pizdy.»* And if neither works, we say the
 clinic has expanded its services.”
 
 “Good,” said the Boss. “Now let's call the Emperor.”
