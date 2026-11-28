@@ -170,7 +170,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-*‘otpizdim,’* the *Zakodirovannyy* says we will *‘dat’ pizdy.’”*
+*‘otpizdim,’* the *Zakodirovannyy* says we will *«dat’ pizdy.»”*
 
 The Boss tilted his head. “And that's softer?”
 
@@ -227,7 +227,7 @@ Rubio closed his eyes for a moment.
 “We are not going to tell the Emperor that a Ukrainian clinic offers
 complimentary pussies.”
 
-“Then we stick to the Russian,” Kash said. *“Dat’ pizdy.* No translation.”
+“Then we stick to the Russian,” Kash said. *“«Dat’ pizdy.»* No translation.”
 
 The Boss nodded.
 
