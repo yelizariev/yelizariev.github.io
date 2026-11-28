@@ -150,47 +150,74 @@ Very practical. Very post-Soviet.”
 
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
-Kash nodded. “If the room in Moscow goes quiet the wrong way—if someone on their
-side looks offended instead of amused—we have the soft version ready. Same
-setup, same pouring, same friend in Kyiv. Only the last word changes. Instead of
-otpizdim, he says they will ‘dat’ pizdy.’ Dat’ pizdy. Still translit. Still not
-translated. But it’s… different. Less direct. More figurative. Give a pussy,
-roughly. Still vulgar, but the edge is softer. Some people laugh at that one
-when they won’t laugh at the first.”
+Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of ‘otpizdim,’ the zakodirovannyy says we will ‘dat’ pizdy.’”
 
-The Boss repeated both endings under his breath. “Otpizdim. Dat’ pizdy.”
+The Boss tilted his head. “And that's softer?”
 
-Rubio spoke carefully. “We are proposing that the President of the United States
-open a call with the Russian foreign minister by telling a joke whose punchline
-is either ‘we will beat you’ or ‘we will give you a pussy,’ delivered in
-untranslated Russian slang, after first establishing that one of the characters
-is a coded alcoholic whose treatment was administered by a Ukrainian commercial
-enterprise.”
+“That's what we tell him,” Kash said.
 
-Kash spread his hands. “It shows we understand how their humor works. It shows
-we’re not reading from a State Department script. And if he laughs—even a
-little—we own the next ten minutes of the call.”
+Rubio looked puzzled. “Wait. What does that actually mean?”
 
-The Boss looked at the folder, then at the three men.
+Kash hesitated.
 
-“Which version do I start with?”
+“Literally? ‘Give a pussy.’”
 
-“Main plan,” Kash said. “Otpizdim. If his face does the wrong thing, you pivot
-on the next sentence. ‘Or, as some of the clinics prefer to phrase it…’ and you
-drop dat’ pizdy. Either way, you never translate.”
+There was a pause.
 
-Hegseth checked the time again. “Nine minutes. We should practice the
-declensions once more.”
+Hegseth looked up from his phone. “They give him one?”
 
-The Boss sat back. The warm voice was still there, but something operational had
-entered it.
+“No,” Kash said. “It's an expression. Russian slang. It means they'll beat him up.”
 
-“All right,” he said. “Tell me the joke the way I’ll tell it. From the
-beginning. And when I hit the words, correct me if the stress is wrong.”
+“Then why does it say ‘give’?”
 
-Kash smiled, picked up the mouse again out of habit, and began.
+“Because that's how the expression works.”
 
-“They meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy…”
+The Boss considered this for a moment.
 
-Outside, the light continued to fade against the curtains. Inside, the four of
-them went over the untranslatable words one last time before the call.
+“So the first version is ‘we will beat you up,’ and the second is ‘we will give you a pussy.’”
+
+“Exactly.”
+
+“And the second is supposed to be more diplomatic?”
+
+“More figurative,” Kash corrected. “Less direct.”
+
+Rubio slowly turned towards him.
+
+“I'm trying to understand the diplomatic advantage of offering someone a vagina instead of beating him up.”
+
+“It's not an actual offer,” Kash said. “It's an idiom.”
+
+Hegseth finally laughed. “Could we say, ‘Our Ukrainian friends are prepared to provide you with a complimentary pussy’?”
+
+“No,” Kash replied immediately. “Absolutely not. That sounds like a different programme.”
+
+The Boss raised a finger.
+
+“Wait. I like that. ‘Complimentary.’ It sounds official. Like a government service.”
+
+Rubio closed his eyes for a moment.
+
+“We are not going to tell the Emperor that a Ukrainian clinic offers complimentary pussies.”
+
+“Then we stick to the Russian,” Kash said. “Dat’ pizdy. No translation.”
+
+The Boss nodded.
+
+“Fine. But if he asks what it means?”
+
+Kash looked at Rubio.
+
+Rubio looked at Hegseth.
+
+Hegseth looked at the ceiling.
+
+The Boss smiled.
+
+“Tell him it is a cultural expression. We respect cultural expressions.”
+
+Kash picked up the mouse again.
+
+“Main plan: otpizdim. Plan B: dat’ pizdy. And if neither works, we say the clinic has expanded its services.”
+
+“Good,” said the Boss. “Now let's call the Emperor.”
