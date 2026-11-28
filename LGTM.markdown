@@ -127,7 +127,7 @@ Rubio removed his hands from his pockets. “You’re going to have him say that
 
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
-Kash nodded. “If the room in Moscow goes quiet the wrong way—if someone on their side looks offended instead of amused—we have the softer version ready. Same setup, same pouring, same friend in Kyiv. Only the last phrase changes. Instead of ‘otpizdim,’ he says they will ‘dat’ pizdy.’ Still translit. Still not translated. It means they’ll beat you up, but it sounds more like an expression than a formal promise. Some people laugh at that one when they won’t laugh at the first.”
+Kash nodded. “If the room in Moscow goes quiet the wrong way—if someone on their side looks offended instead of amused—we have the softer version ready. Same setup, same pouring, same friend in Kyiv. Only the last phrase changes. Instead of ‘otpizdim,’ zakodirovannyy says we will ‘dat’ pizdy.’ Still translit. Still not translated. It means they’ll beat you up, but it sounds more like an expression than a formal promise. Some people laugh at that one when they won’t laugh at the first.”
 
 The Boss repeated both endings under his breath. “Otpizdim. Dat’ pizdy.”
 
