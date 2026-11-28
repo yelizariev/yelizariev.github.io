@@ -156,7 +156,7 @@ works.”
 “And?” the Boss asked.
 
 “And the zakodirovannyy says: it works very simply. You sign a paper. The paper
-says that if they see you drunk, they will otpizdim you.”
+says that if we see you drunk, then we will otpizdim you.”
 
 Silence.
 
@@ -171,7 +171,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-‘otpizdim,’ the zakodirovannyy says they will ‘dat’ pizdy.’”
+‘otpizdim,’ the zakodirovannyy says we will ‘dat’ pizdy.’”
 
 The Boss tilted his head. “And that's softer?”
 
@@ -356,7 +356,7 @@ Lavrov's expression remained unchanged.
 “An interesting business.”
 
 “Very interesting,” Kash said. “The clinic has a very simple method. You sign a
-paper. The paper says that if they ever see you drunk, they will—”
+paper. The paper says that if we ever see you drunk, we will—”
 
 He glanced at the Boss.
 
@@ -407,7 +407,7 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if they ever see him drunk, they will ‘dat’
+“The clinic tells the patient that if we ever see him drunk, they we ‘dat’
 pizdy.’”
 
 Lavrov paused.
