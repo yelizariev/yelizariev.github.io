@@ -23,3 +23,19 @@ Next: /matrix.html
 
 ![](./images/huy3.png)
 
+![](./images/antony.lesuisse.org.gif)
+
+![](./images/Bibi.jpg)
+
+![](./images/camels.jpg)
+
+![](./images/durov.jpg)
+
+![](./images/jerusalem.jpg)
+
+![](./images/pope.jpg)
+
+![](./images/baby.jpg)
+
+![](./images/discord.jpg)
+
