@@ -104,7 +104,7 @@ old Soviet one, or the newer clinic version. You sign papers, they put something
 in your head or under your skin, and after that you can’t drink. Or you can, but
 the system punishes you.”
 
-Hegseth frowned. “We’re opening a call with the Russian foreign minister by
+Hegseth frowned. “We’re opening a call with the Russian Emperor by
 discussing a recovering alcoholic.”
 
 “It’s a classic setup,” Kash insisted. “FSB, KGB, and the civilian who got
