@@ -250,7 +250,17 @@ clinic has expanded its services.”
 
 “Good,” said the Boss. “Now let's call the Emperor.”
 
+
+                  <h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
+
+<span align="center">
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="border-radius: 3%;" src="/images/7.fixed.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+</span>
+
+<h1 align="center"> &#42;&#42;&#42; &#42;&#42;&#42; Y &#42;&#42;&#42; &#42;&#42;&#42;</h1>
+
 The screen came alive.
+
 
 Emperor Lavrov appeared in the centre of the frame, seated behind a broad
 polished table. He wore a dark suit and a tie of a colour that could only be
