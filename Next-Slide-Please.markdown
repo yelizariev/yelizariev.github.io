@@ -19,6 +19,8 @@ Next: /matrix.html
 
 ![](./images/huy1.jpg)
 
+![](./images/huy2.jpg)
+
 ![](./images/huy2.png)
 
 ![](./images/huy3.png)
