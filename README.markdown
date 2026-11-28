@@ -33,4 +33,4 @@ TheMessage: <small>🍇</small>🧕 <span class="supermagic">حجابِ ستار
 *For every card I deal tonight*  
 *Is just your future—caught in light.*  
 
-✨ *Dream deep. The streetlamp glows…
+✨ **Dream deep. The streetlamp glows…**
