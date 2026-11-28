@@ -4,7 +4,7 @@ Author: Ivan Yelizariev
 PORTAL: https://react-laptop-1.onrender.com/
 ---
 
-[![](./images/11.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
+[![](./images/11.png)](https://medium.com/@yelizariev/the-chekists-dream-8b0f20adf1a5)
 
 > For centuries, humanity stared into the dark like a stubborn animal refusing to
 > accept the limits of its cage.
@@ -322,7 +322,7 @@ Then a nod at the screen.
 
 “From the outside.”
 
-[![](./images/13.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
+[![](./images/13.png)](https://medium.com/@yelizariev/the-chekists-dream-8b0f20adf1a5)
 
 > “To be, or not to be…”
 >
@@ -810,7 +810,7 @@ Precise.
 
 “Alright,” he said. “Let’s talk business.”
 
-[![](./images/17.png)](https://github.com/yelizariev/yelizariev.github.io/blob/master/matrix.markdown)
+[![](./images/17.png)](https://medium.com/@yelizariev/the-chekists-dream-8b0f20adf1a5)
 
 # Chemical DNA
 
