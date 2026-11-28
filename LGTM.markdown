@@ -571,5 +571,4 @@ table.
 On the American side, everyone raised a glass of water.
 
 On the Russian side, the two unidentified men put their glasses down and resumed
-their work. One reached for the caviar. The other began cutting another piece of
-shashlik.
+their work.
