@@ -14,7 +14,7 @@ Next: /matrix.html
 
 ![](./images/huy1.png)
 
-<p align="center"><em>представляют</em></p>
+<p align="center"><em>представляют...</em></p>
 
 ![](./images/huy1.jpg)
 
