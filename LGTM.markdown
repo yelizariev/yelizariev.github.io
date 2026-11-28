@@ -439,7 +439,7 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if we ever see him drunk, they will *«dat’
+“The clinic tells the patient that if we ever see you drunk, we will *«dat’
 pizdy.»*”
 
 Lavrov paused.
