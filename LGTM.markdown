@@ -1,9 +1,9 @@
 ---
-Title: пиу-пиу 
+Title: Servez-vous, je vous en prie.
 Description: |
-  Publié semaine 31 à Bruxelles,
+  Publié semaine 28 à Bruxelles,
   Place de la Monnaie — diffusion numérique illimitée,
-  l’année où Odoo 19 sommeillait encore dans sa branche master.
+  l’année où Odoo 21 sommeillait encore dans sa branche master.
 Author: Ivan Yelizariev
 Image: https://gist.github.com/user-attachments/assets/d0b5cc1b-1244-4aab-bf0d-e8dd4b1059ef
 PORTAL: ./templates/ThyPyramids.html
