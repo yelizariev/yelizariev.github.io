@@ -122,14 +122,14 @@ kind who will dismantle you with dialectics and then apologize for the tone.”
 Rubio almost smiled. “I think we know the model.”
 
 “Right,” Kash said. “So FSB pours for KGB. And the *Zakodirovannyy* says—second
-word, Boss—*‘Ya Zakodirovalsya.’* Past tense. Reflexive. He coded himself. Or got
-himself coded. The declension matters. If you say *‘Zakodirovannyy’* again instead
-of *‘Zakodirovalsya,’* it just sounds like you’re repeating the noun. It has to be
+word, Boss—*«Ya Zakodirovalsya.»* Past tense. Reflexive. He coded himself. Or got
+himself coded. The declension matters. If you say *«Zakodirovannyy»* again instead
+of *«Zakodirovalsya,»* it just sounds like you’re repeating the noun. It has to be
 the verb. He did the thing to himself.”
 
 The Boss tried it. *“Ya Zakodirovalsya.”*
 
-“Good,” Kash said. “Keep the stress on the ‘ro.’ Russians will correct you in
+“Good,” Kash said. “Keep the stress on the «ro.» Russians will correct you in
 their heads if you get it wrong, and then they’re not listening to the rest of
 the joke.”
 
@@ -139,8 +139,8 @@ or are we just teaching the President Russian verb forms?”
 Kash held up a hand. “Main plan. After he says he’s coded, the FSB and the KGB
 keep pouring. One glass, then another. They’re testing him. And the
 *Zakodirovannyy* tries to keep the mood light. He says something about the vibe.
-‘I’m just trying to keep the good vibe here.’ We can argue later whether Moscow
-understands ‘vibe’ or whether we should swap it for ‘nastroenie.’ But in the
+«I’m just trying to keep the good vibe here.» We can argue later whether Moscow
+understands «vibe» or whether we should swap it for «nastroenie.» But in the
 main version he uses the English word. Then the FSB guy’s tone changes. He gets
 cold. The old Chekist cold. And the *Zakodirovannyy* explains himself.”
 
@@ -180,7 +180,7 @@ Rubio looked puzzled. “Wait. What does that actually mean?”
 
 Kash hesitated.
 
-“Literally? ‘Give a pussy.’”
+“Literally? «Give a pussy.»”
 
 There was a pause.
 
@@ -189,14 +189,14 @@ Hegseth looked up from his phone. “They give him one?”
 “No,” Kash said. “It's an expression. Russian slang. It means they'll beat him
 up.”
 
-“Then why does it say ‘give’?”
+“Then why does it say «give?»”
 
 “Because that's how the expression works.”
 
 The Boss considered this for a moment.
 
-“So the first version is ‘we will beat you up,’ and the second is ‘we will give
-you a pussy.’”
+“So the first version is «we will beat you up,» and the second is «we will give
+you a pussy.»”
 
 “Exactly.”
 
@@ -211,15 +211,15 @@ instead of beating him up.”
 
 “It's not an actual offer,” Kash said. “It's an idiom.”
 
-Hegseth finally laughed. “Could we say, ‘Our Ukrainian friends are prepared to
-provide you with a complimentary pussy’?”
+Hegseth finally laughed. “Could we say, «Our Ukrainian friends are prepared to
+provide you with a complimentary pussy»?”
 
 “No,” Kash replied immediately. “Absolutely not. That sounds like a different
 programme.”
 
 The Boss raised a finger.
 
-“Wait. I like that. ‘Complimentary.’ It sounds official. Like a government
+“Wait. I like that. «Complimentary.» It sounds official. Like a government
 service.”
 
 Rubio closed his eyes for a moment.
@@ -367,7 +367,7 @@ Lavrov nodded.
 “Ah. A familiar company.”
 
 “The FSB agent pours the first glass for the KGB agent,” Kash continued. “The
-KGB man accepts. Then the third man says: ‘Ya Zakodirovalsya.’”
+KGB man accepts. Then the third man says: «Ya Zakodirovalsya.»”
 
 Lavrov smiled faintly.
 
@@ -439,8 +439,8 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if we ever see him drunk, they will *‘dat’
-pizdy.’*”
+“The clinic tells the patient that if we ever see him drunk, they will *«dat’
+pizdy.»*”
 
 Lavrov paused.
 
