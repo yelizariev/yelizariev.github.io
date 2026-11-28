@@ -11,7 +11,6 @@ PORTAL: ./templates/ThyPyramids.html
 Next: ./matrix.html
 ---
 
-
 # DREAM.*.txt
 
 The sons of Moses crossed the sand,
@@ -59,17 +58,27 @@ The sons of Moses crossed the sand,
 
 <h1>Dre<small>a</small><sub>M</sub><b>W</b><sub>42</sub><span style="font-size:80%">.txt</span></h1>
 
-The Oval Office held the particular quiet that precedes a scheduled call. The curtains were half-drawn against the late light. On the Resolute Desk lay a single folder, unmarked except for a yellow sticky note that read, in Hegseth’s block capitals, *LAVROV — 21:40*.
 
-Kash Patel stood with the mouse still in his right hand, as if the previous calibration session had never quite ended. Marco Rubio leaned against the edge of the desk, hands in his pockets. Pete Hegseth remained near the French doors, phone already half-drawn, ready to record whatever needed recording.
+The Oval Office held the particular quiet that precedes a scheduled call. The
+curtains were half-drawn against the late light. On the Resolute Desk lay a
+single folder, unmarked except for a yellow sticky note that read, in Hegseth’s
+block capitals, *LAVROV — 21:40*.
 
-The Boss sat behind the desk, fingers steepled. His voice, when it came, was the same warm baritone that had invited them in earlier.
+Kash Patel stood with the mouse still in his right hand, as if the previous
+calibration session had never quite ended. Marco Rubio leaned against the edge
+of the desk, hands in his pockets. Pete Hegseth remained near the French doors,
+phone already half-drawn, ready to record whatever needed recording.
+
+The Boss sat behind the desk, fingers steepled. His voice, when it came, was the
+same warm baritone that had invited them in earlier.
 
 “So,” he said. “We’re calling the Emperor. What’s the opening?”
 
-Kash grinned, the expression of a man who had already clicked the irreversible button once that day and liked the result.
+Kash grinned, the expression of a man who had already clicked the irreversible
+button once that day and liked the result.
 
-“Joke,” he said. “A small one. Russian-style. Gets him talking before we get to the real numbers.”
+“Joke,” he said. “A small one. Russian-style. Gets him talking before we get to
+the real numbers.”
 
 Rubio’s eyebrows lifted a fraction. “We’re telling Emperor Lavrov a joke.”
 
@@ -81,234 +90,444 @@ Kash set the mouse down and rubbed his palms together.
 
 “Three guys meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy.”
 
-He pronounced the last word carefully, the stress landing where a Russian speaker would put it.
+He pronounced the last word carefully, the stress landing where a Russian
+speaker would put it.
 
 The Boss repeated it, testing the syllables. “Za-ko-di-ro-van-nyy.”
 
-“Exactly,” Kash said. “That’s the first one you say. Po-ruski. Don’t translate it. If you translate it, the whole thing dies.”
+“Exactly,” Kash said. “That’s the first one you say. Po-ruski. Don’t translate
+it. If you translate it, the whole thing dies.”
 
 Rubio pushed off the desk. “And what does it mean, for the rest of us?”
 
-“Coded,” Kash said. “Against alcohol. Like he went through the treatment. The old Soviet one, or the newer clinic version. You sign papers, they put something in your head or under your skin, and after that you can’t drink. Or you can, but the system punishes you.”
+“Coded,” Kash said. “Against alcohol. Like he went through the treatment. The
+old Soviet one, or the newer clinic version. You sign papers, they put something
+in your head or under your skin, and after that you can’t drink. Or you can, but
+the system punishes you.”
 
-Hegseth frowned. “We’re opening a call with the Emperor by discussing a recovering alcoholic.”
+Hegseth frowned. “We’re opening a call with the Russian foreign minister by
+discussing a recovering alcoholic.”
 
-“It’s a classic setup,” Kash insisted. “FSB, KGB, and the civilian who got coded. Everyone in Moscow knows the beat.”
+“It’s a classic setup,” Kash insisted. “FSB, KGB, and the civilian who got
+coded. Everyone in Moscow knows the beat.”
 
 The Boss nodded slowly. “All right. Zakodirovannyy. Next.”
 
-Kash continued. “They sit down. The FSB guy—let’s call him the senior one, the one who still smokes in places where you’re not supposed to—he pours first. He pours for the KGB agent. The KGB agent is… different. He’s the Party type. Old-school suit, the kind they used to cut at Bolshevichka. He’s got Lenin volumes stacked in his head even when he’s drinking. Smooth. Almost polite. The kind who will dismantle you with dialectics and then apologize for the tone.”
+Kash continued. “They sit down. The FSB guy—let’s call him the senior one, the
+one who still smokes in places where you’re not supposed to—he pours first. He
+pours for the KGB agent. The KGB agent is… different. He’s the Party type.
+Old-school suit, the kind they used to cut at Bolshevichka. He’s got Lenin
+volumes stacked in his head even when he’s drinking. Smooth. Almost polite. The
+kind who will dismantle you with dialectics and then apologize for the tone.”
 
 Rubio almost smiled. “I think we know the model.”
 
-“Right,” Kash said. “So FSB pours for KGB. And the zakodirovannyy says—second word, Boss—‘Ya zakodirovalsya.’ Past tense. Reflexive. He coded himself. Or got himself coded. The declension matters. If you say ‘zakodirovannyy’ again instead of ‘zakodirovalsya,’ it just sounds like you’re repeating the noun. It has to be the verb. He did the thing to himself.”
+“Right,” Kash said. “So FSB pours for KGB. And the zakodirovannyy says—second
+word, Boss—‘Ya zakodirovalsya.’ Past tense. Reflexive. He coded himself. Or got
+himself coded. The declension matters. If you say ‘zakodirovannyy’ again instead
+of ‘zakodirovalsya,’ it just sounds like you’re repeating the noun. It has to be
+the verb. He did the thing to himself.”
 
 The Boss tried it. “Ya zakodirovalsya.”
 
-“Good,” Kash said. “Keep the stress on the ‘ro.’ Russians will correct you in their heads if you get it wrong, and then they’re not listening to the rest of the joke.”
+“Good,” Kash said. “Keep the stress on the ‘ro.’ Russians will correct you in
+their heads if you get it wrong, and then they’re not listening to the rest of
+the joke.”
 
-Hegseth checked his watch. “We’ve got twelve minutes. Is there a point to this, or are we just teaching the President Russian verb forms?”
+Hegseth checked his watch. “We’ve got twelve minutes. Is there a point to this,
+or are we just teaching the President Russian verb forms?”
 
-Kash held up a hand. “Main plan. After he says he’s coded, the FSB and the KGB keep pouring. One glass, then another. They’re testing him. And the zakodirovannyy tries to keep the mood light. He says something about the vibe. ‘I’m just trying to keep the good vibe here.’ We can argue later whether Moscow understands ‘vibe’ or whether we should swap it for ‘nastroenie.’ But in the main version he uses the English word. Then the FSB guy’s tone changes. He gets cold. The old Chekist cold. And the zakodirovannyy explains himself.”
+Kash held up a hand. “Main plan. After he says he’s coded, the FSB and the KGB
+keep pouring. One glass, then another. They’re testing him. And the
+zakodirovannyy tries to keep the mood light. He says something about the vibe.
+‘I’m just trying to keep the good vibe here.’ We can argue later whether Moscow
+understands ‘vibe’ or whether we should swap it for ‘nastroenie.’ But in the
+main version he uses the English word. Then the FSB guy’s tone changes. He gets
+cold. The old Chekist cold. And the zakodirovannyy explains himself.”
 
 Kash paused, making sure they were following.
 
-“He says he has a friend in Kyiv. The friend opened a firm. They do coding from alcohol. Professional service. FSB and KGB both look skeptical. The KGB agent says something about how bourgeois commercial solutions cannot override material conditions of the organism. The FSB agent just asks if it actually works.”
+“He says he has a friend in Kyiv. The friend opened a company. They do coding
+from alcohol. Professional service. FSB and KGB both look skeptical. The KGB
+agent says something about how bourgeois commercial solutions cannot override
+material conditions of the organism. The FSB agent just asks if it actually
+works.”
 
 “And?” the Boss asked.
 
-“And the zakodirovannyy says: it works very simply. You sign a paper. The paper says that if we see you drunk, then we will otpizdim you.”
+“And the zakodirovannyy says: it works very simply. You sign a paper. The paper
+says that if they see you drunk, they will otpizdim you.”
 
 Silence.
 
-Rubio removed his hands from his pockets. “You’re going to have him say that word to Lavrov.”
+Rubio removed his hands from his pockets. “You’re going to have him say that
+word to Lavrov.”
 
-“Translit only,” Kash said. “Otpizdim. Don’t explain it. The Emperor will know exactly what it means. It’s the punchline. The whole joke rests on the idea that the Ukrainian clinic’s method is just a signed threat of physical correction. Very practical. Very post-Soviet.”
+“Translit only,” Kash said. “Otpizdim. Don’t explain it. The Emperor will know
+exactly what it means. It’s the punchline. The whole joke rests on the idea that
+the Ukrainian clinic’s method is just a signed threat of physical correction.
+Very practical. Very post-Soviet.”
 
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
-Kash nodded. “If the room in Moscow goes quiet the wrong way—if someone on their side looks offended instead of amused—we have the softer version ready. Same setup, same pouring, same friend in Kyiv. Only the last phrase changes. Instead of ‘otpizdim,’ zakodirovannyy says we will ‘dat’ pizdy.’ Still translit. Still not translated. It means they’ll beat you up, but it sounds more like an expression than a formal promise. Some people laugh at that one when they won’t laugh at the first.”
+Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
+‘otpizdim,’ the zakodirovannyy says they will ‘dat’ pizdy.’”
 
-The Boss repeated both endings under his breath. “Otpizdim. Dat’ pizdy.”
+The Boss tilted his head. “And that's softer?”
 
-Rubio spoke carefully. “We are proposing that the President of the United States open a call with the Emperor of FSB-Russia by telling a joke whose punchline is either ‘we will beat you up’ or ‘we will beat you up,’ delivered in untranslated Russian slang, after first establishing that one of the characters is a coded alcoholic whose treatment was administered by a Ukrainian commercial enterprise.”
+“That's what we tell him,” Kash said.
 
-Kash spread his hands. “It shows we understand how their humor works. It shows we’re not reading from a State Department script. And if he laughs—even a little—we own the next ten minutes of the call.”
+Rubio looked puzzled. “Wait. What does that actually mean?”
 
-The Boss looked at the folder, then at the three men.
+Kash hesitated.
 
-“Which version do I start with?”
+“Literally? ‘Give a pussy.’”
 
-“Main plan,” Kash said. “Otpizdim. If his face does the wrong thing, you pivot on the next sentence. ‘Or, as some of the clinics prefer to phrase it…’ and you drop ‘dat’ pizdy.’ Either way, you never translate.”
+There was a pause.
 
-Hegseth checked the time again. “Nine minutes. We should practice the declensions once more.”
+Hegseth looked up from his phone. “They give him one?”
 
-The Boss sat back. The warm voice was still there, but something operational had entered it.
+“No,” Kash said. “It's an expression. Russian slang. It means they'll beat him
+up.”
 
-“All right,” he said. “Tell me the joke the way I’ll tell it. From the beginning. And when I hit the words, correct me if the stress is wrong.”
+“Then why does it say ‘give’?”
 
-Kash smiled, picked up the mouse again out of habit, and began.
+“Because that's how the expression works.”
 
-“They meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy…”
+The Boss considered this for a moment.
 
-Outside, the light continued to fade against the curtains. Inside, the four of them went over the untranslatable words one last time before the call.
+“So the first version is ‘we will beat you up,’ and the second is ‘we will give
+you a pussy.’”
 
-At 21:40, the secure video connection opened.
+“Exactly.”
 
-The Emperor appeared on the main screen, seated behind a broad desk in a room whose dark wooden walls and heavy curtains suggested that the interior decorator had been instructed to combine a presidential office with the private study of a nineteenth-century railway magnate.
+“And the second is supposed to be more diplomatic?”
 
-Emperor Lavrov wore a dark suit and a small black-and-gold insignia on his lapel. He looked directly into the camera with the composed expression of a man who had already read the briefing and was now waiting to discover what the other side thought it had to add.
+“More figurative,” Kash corrected. “Less direct.”
 
-Beside him sat another man.
+Rubio slowly turned towards him.
 
-The second participant was not wearing a suit. He had a relaxed posture, a slightly flushed face and a glass that he moved away from the camera when he noticed that the connection had been established. A bottle stood somewhere just beyond the visible edge of the frame. He seemed perfectly comfortable with the arrangement.
+“I'm trying to understand the diplomatic advantage of offering someone a vagina
+instead of beating him up.”
 
-The Boss leaned forward.
+“It's not an actual offer,” Kash said. “It's an idiom.”
 
-“Your Majesty. Good evening. It’s a pleasure to speak with you.”
+Hegseth finally laughed. “Could we say, ‘Our Ukrainian friends are prepared to
+provide you with a complimentary pussy’?”
 
-“Good evening,” Emperor Lavrov replied. “I hope the connection is working properly.”
+“No,” Kash replied immediately. “Absolutely not. That sounds like a different
+programme.”
 
-“It is. Very clear.”
+The Boss raised a finger.
 
-Rubio, standing just outside the camera's field of view, glanced at Hegseth. Hegseth glanced at Kash.
+“Wait. I like that. ‘Complimentary.’ It sounds official. Like a government
+service.”
 
-The second man on the Russian screen reached for his glass again.
+Rubio closed his eyes for a moment.
 
-Rubio leaned a little closer to Hegseth and whispered, “That one definitely didn't get coded.”
+“We are not going to tell the Emperor that a Ukrainian clinic offers
+complimentary pussies.”
 
-Hegseth lowered his eyes to his phone, concealing a smile.
+“Then we stick to the Russian,” Kash said. “Dat’ pizdy. No translation.”
 
-“Not even remotely,” he whispered back.
+The Boss nodded.
 
-Kash, who had spent the afternoon explaining the precise distinction between a noun and a reflexive verb, looked briefly as though he had just discovered an unexpected practical demonstration of his material.
+“Fine. But if he asks what it means?”
 
-On the screen, the Emperor turned slightly towards his companion.
+Kash looked at Rubio.
 
-“Would you like to say hello?”
+Rubio looked at Hegseth.
 
-The man raised his glass.
+Hegseth looked at the ceiling.
 
-“Good evening, gentlemen.”
+The Boss smiled.
 
-“Good evening,” the Boss replied.
+“Tell him it is a cultural expression. We respect cultural expressions.”
 
-The man took a sip. Rubio's expression did not change, but his eyebrows moved just enough for Hegseth to notice.
+Kash picked up the mouse again.
 
-“Who is joining us today?” the Boss asked.
+“Main plan: otpizdim. Plan B: dat’ pizdy. And if neither works, we say the
+clinic has expanded its services.”
 
-Emperor Lavrov smiled faintly.
+“Good,” said the Boss. “Now let's call the Emperor.”
 
-“A friend. He has been helping me with some matters of economic cooperation. He also has a rather strong opinion about the cultural differences between our countries.”
+The screen came alive.
 
-The man nodded, as if this were an entirely reasonable description of his contribution to international relations.
+Emperor Lavrov appeared in the centre of the frame, seated behind a broad
+polished table. He wore a dark suit and a tie of a colour that could only be
+described as imperial burgundy. His expression suggested that he had been
+expecting the call for several hours and had found the wait neither inconvenient
+nor particularly interesting.
 
-“Excellent,” the Boss said. “Then perhaps we can begin with something cultural.”
+Two men sat on either side of him.
 
-Kash straightened.
+They were not introduced.
 
-The Boss looked into the camera, remembered the first line, and delivered it carefully.
+One was slicing bread. The other was arranging thin slices of smoked fish on a
+plate. Between them stood several bottles, a large glass bowl of red caviar, a
+dish of pickles, a wooden board covered with shashlik, and an assortment of
+small plates. Their movements were smooth and strangely coordinated. One passed
+a knife; the other spread butter. One lifted a glass; the other immediately
+reached for a bottle. They seemed to be following a rhythm audible only to
+themselves.
 
-“Your Majesty, I was told a Russian joke today. I hope I can pronounce it correctly.”
+The camera was positioned so that Lavrov occupied the centre of the image, while
+the two men remained visible at the edges, their hands constantly moving.
 
-“Please,” said Emperor Lavrov. “I am listening.”
+“Mr President,” Lavrov said. “A pleasure.”
+
+“Emperor Lavrov,” the Boss replied warmly. “Good to see you. Good to see you
+looking well.”
+
+“Thank you. We are having a small evening reception.”
+
+One of the men placed a generous spoonful of caviar on a slice of bread. The
+other poured him a clear liquid from a bottle without looking up.
+
+“Very nice,” said the Boss. “Very nice. We appreciate the hospitality.”
+
+“Hospitality is important,” Lavrov said. “It is one of the foundations of
+civilization.”
+
+The man with the bottle filled his own glass. His companion passed him a plate
+with two pieces of shashlik.
+
+Rubio leaned slightly towards Hegseth.
+
+“Is that the coded one?”
+
+Hegseth kept his eyes on the screen.
+
+“I don't think so.”
+
+“He's pouring for himself.”
+
+“Maybe the other one is the coded one.”
+
+Rubio watched the second man accept a glass, empty it, and immediately begin
+assembling another sandwich.
+
+“Neither of them looks particularly coded.”
+
+“Don't say that out loud,” Hegseth whispered.
+
+Lavrov continued.
+
+“I understand you have prepared a Russian joke for me.”
+
+The Boss looked at Kash.
+
+Kash sat up.
+
+“Yes, Your Excellency. A little cultural exchange. Something traditional.”
+
+“Excellent,” Lavrov said. “I enjoy traditional things.”
+
+Behind him, one of the men opened a jar of caviar. The other carefully spread a
+thick layer across a slice of bread, then added a small piece of butter on top.
+They exchanged plates.
+
+Kash began.
 
 “Three men meet in a bar. An FSB agent, a KGB agent, and a zakodirovannyy.”
 
-The Emperor's expression changed almost imperceptibly. He recognised the setup.
+Lavrov nodded.
 
-The man beside him stopped moving his glass.
+“Ah. A familiar company.”
 
-The Boss continued.
+“The FSB agent pours the first glass for the KGB agent,” Kash continued. “The
+KGB man accepts. Then the third man says: ‘Ya zakodirovalsya.’”
 
-“The FSB agent pours a drink for the KGB agent. The third man says, ‘Ya zakodirovalsya.’ He explains that he has been coded against alcohol. The other two continue drinking, and he says he is only trying to keep the good vibe.”
+Lavrov smiled faintly.
 
-Emperor Lavrov gave a small nod. The second man looked at the glass in his hand.
+“Very good.”
 
-“Then the third man explains that he has a friend in Kyiv who runs a clinic. They offer a very practical treatment. You sign a paper, and the paper says that if they ever see you drunk, they will…”
+The man on Lavrov's left poured another drink. This time it was amber. The man
+on the right placed a piece of shashlik on a small plate and pushed it towards
+him.
 
-The Boss paused.
+Kash continued.
 
-Kash's lips moved silently.
+“The FSB man asks him why. The zakodirovannyy says he has a friend in Kyiv. His
+friend opened a clinic. They specialize in coding people against alcohol.”
 
-“...otpizdim you.”
+Lavrov's expression remained unchanged.
 
-For a moment, the Russian side remained perfectly still.
+“An interesting business.”
 
-Then Emperor Lavrov laughed. Not loudly, but with genuine recognition. He leaned back and looked towards his companion.
+“Very interesting,” Kash said. “The clinic has a very simple method. You sign a
+paper. The paper says that if they ever see you drunk, they will—”
 
-The second man did not laugh immediately. He took another sip, considered the wording, and finally began to smile.
+He glanced at the Boss.
 
-“An interesting approach to medicine,” the Emperor said.
+“—otpizdim.”
 
-“Very practical,” the Boss replied.
+For the first time, Lavrov's expression changed. Not much. Just enough to show
+that the word had arrived exactly where it was supposed to.
 
-“Very Ukrainian,” the man beside Lavrov added.
+“Ah,” he said. “A very Ukrainian approach to preventive medicine.”
 
-The Emperor turned his head towards him.
+The Boss laughed.
 
-“Have you tried it?”
+“That's what we thought.”
 
-The man looked at his glass.
+Lavrov turned his head slightly towards the two men beside him.
 
-“No,” he said. “I prefer traditional methods.”
+“Do you hear that? Preventive medicine.”
 
-In the Oval Office, Rubio lowered his head.
+One of them was carefully cutting a sandwich into two equal halves. The other
+lifted a glass and drank.
 
-Hegseth leaned towards him.
+“Very practical,” Lavrov continued. “In our country, we have many institutions
+devoted to prevention. Sometimes the methods are more complicated.”
 
-“Traditional methods,” he whispered.
+Rubio leaned towards Hegseth.
 
-“Definitely not coded,” Rubio whispered back.
+“He understood the joke.”
 
-Kash was now watching the screen with the intense concentration of a man whose carefully prepared linguistic operation had unexpectedly acquired a live field test.
+“He understood the word,” Hegseth whispered.
 
-The Boss decided to continue.
+“Look at the man on the right.”
 
-“I was also given a softer version of the ending. Apparently, some clinics prefer to say ‘dat’ pizdy.’”
+The man on the right had just poured himself another drink.
 
-The Emperor laughed again.
+“Definitely not coded,” Rubio murmured.
 
-The man beside him raised his glass slightly.
+Hegseth pressed his lips together.
 
-“That is not softer,” he said. “That is just a different way of explaining the same medical procedure.”
+On the screen, Lavrov was still speaking.
 
-Rubio pressed his lips together. Hegseth turned away from the screen under the pretence of checking a notification.
+“Please continue, Mr Kash.”
 
-Emperor Lavrov seemed satisfied.
+Kash looked briefly at the President, then returned to the camera.
 
-“You see,” he said, “this is why we should have more cultural exchanges. Sometimes a joke explains a country better than a diplomatic paper.”
+“There is also a second version. A more figurative one.”
 
-“I agree,” the Boss said. “And I hope we can move from cultural exchange to economic cooperation.”
+Lavrov nodded.
 
-“Of course,” said the Emperor. “We have much to discuss.”
+“Go on.”
 
-The second man leaned towards the microphone.
+“The clinic tells the patient that if they ever see him drunk, they will ‘dat’
+pizdy.’”
 
-“Just one question,” he said. “Does the American version of this treatment also require a signature?”
+Lavrov paused.
 
-The Boss looked briefly towards Kash.
+The two men behind him continued their work. One placed a spoonful of caviar on
+a sandwich. The other poured a little more amber liquid into a glass. Their
+hands moved with the calm efficiency of people who had performed the same
+operation many times.
 
-“I'm afraid I don't know.”
+“Dat’ pizdy,” Lavrov repeated.
 
-“Then you should be careful,” the man said. “Without a signature, it is not a proper contract.”
+“Yes, Your Excellency.”
 
-Emperor Lavrov smiled and raised one hand, gently signalling that the joke had reached its natural conclusion.
+“I know the expression.”
 
-“Let us proceed,” he said.
+The Boss smiled.
 
-The two leaders turned to the agenda.
+“Of course. We were discussing the translation.”
 
-In the Oval Office, Rubio finally allowed himself to whisper:
+“Translation is always dangerous,” Lavrov said. “Especially when people
+translate expressions literally.”
 
-“I'm telling you, he never went through the treatment.”
+Rubio leaned towards Hegseth again.
 
-Hegseth glanced at the screen, where the Russian companion had just moved his glass out of view for the second time.
+“Here it comes.”
 
-“Maybe he signed the paper,” he said.
+Lavrov looked directly into the camera.
 
-Kash shook his head.
+“If I understand correctly, your colleagues in Kyiv promise not merely to punish
+the patient, but to give him something.”
 
-“No,” he whispered. “He just hasn't met the Kyiv clinic yet.”
+The Boss's smile widened.
 
-The Boss began discussing the first item on the agenda, unaware that his advisers had already moved on to a separate assessment of the Russian delegation's internal compliance procedures.
+“That's the literal translation, yes.”
+
+Lavrov nodded gravely.
+
+“Then it is a very generous clinic.”
+
+One of the men beside him passed a sandwich to the other. The recipient took a
+bite, chewed, and reached for the bottle.
+
+Hegseth lowered his head.
+
+Rubio whispered, “He's making the joke now.”
+
+“Don't laugh,” Hegseth whispered back.
+
+“I am not laughing.”
+
+“You're shaking.”
+
+Lavrov continued, perfectly composed.
+
+“Perhaps they should consider opening a branch in Moscow. We have a large
+population. There would be demand.”
+
+The Boss laughed openly.
+
+“That's excellent. That's excellent, Emperor.”
+
+“Though,” Lavrov added, “I would advise them to be careful with their
+advertising. In Russian, the difference between a promise of punishment and an
+offer of a gift can be rather difficult to explain to foreign investors.”
+
+The man on Lavrov's left poured another glass. His companion reached across the
+table, took it, and drank.
+
+Rubio stared at the screen.
+
+“That's the third one,” he whispered.
+
+Hegseth replied without moving his lips.
+
+“I can count.”
+
+The Boss was still smiling.
+
+“Well, Emperor, I have to say, you have a very interesting reception there.”
+
+“Thank you,” Lavrov said. “We believe in combining serious conversation with
+good food.”
+
+He turned slightly towards the men.
+
+“Would you like some?”
+
+One of them held up a sandwich towards the camera, as though the offer extended
+to the American delegation.
+
+The Boss waved politely.
+
+“Maybe next time.”
+
+“Of course.”
+
+Lavrov returned his attention to the screen.
+
+“Now, Mr President. I believe we have established that we understand one
+another's humour.”
+
+The Boss nodded.
+
+“Absolutely.”
+
+“Good. Then I suggest we begin with something equally simple.”
+
+Rubio straightened. Hegseth put his phone down.
+
+Lavrov reached for his glass.
+
+“But first, perhaps, a toast.”
+
+Behind him, both men immediately lifted their glasses.
+
+“To communication,” said the Emperor.
+
+“To communication,” the Boss repeated.
+
+On the American side, everyone raised a glass of water.
+
+On the Russian side, the two unidentified men drank, put their glasses down, and
+returned to the sandwiches.
