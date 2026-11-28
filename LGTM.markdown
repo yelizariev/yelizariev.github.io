@@ -431,6 +431,17 @@ On the screen, Lavrov was still speaking.
 
 “Please continue, Mr Kash.”
 
+
+<h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
+
+<p align="center">
+
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/19.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+
+</p>
+
+<h1 align="center"> &#42;&#42;&#42; &#42;&#42;&#42; Y &#42;&#42;&#42; &#42;&#42;&#42;</h1>
+
 Kash looked briefly at the President, then returned to the camera.
 
 “There is also a second version. A more figurative one.”
@@ -501,6 +512,16 @@ Lavrov continued, perfectly composed.
 
 “Perhaps they should consider opening a branch in Moscow. We have a large
 population. There would be demand.”
+
+<h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
+
+<p align="center">
+
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="{{ markdown.yaml.Nefertiti | default: 'https://x.com/antonylesuisse/reposts' }}"><img style="width:70%; border-radius: 3%;" src="/images/23.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+
+</p>
+
+<h1 align="center"> &#42;&#42;&#42; &#42;&#42;&#42; Y &#42;&#42;&#42; &#42;&#42;&#42;</h1>
 
 The Boss laughed openly.
 
