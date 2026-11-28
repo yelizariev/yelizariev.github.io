@@ -8,14 +8,13 @@ PORTAL: ./templates/The-Death-Star.html
 Next: /matrix.html
 ---
 
-# ООО
+<p align="center" style="font-size:50%"><em>Общество с Ограниченной Ответственностью</em></p>
 
 ## «АйТи-Проекты»
 
-<p align="center"><em>представляют</em></p>
-
-
 ![](./images/huy1.png)
+
+<p align="center"><em>представляют</em></p>
 
 ![](./images/huy1.jpg)
 
