@@ -92,9 +92,9 @@ Kash set the mouse down and rubbed his palms together.
 He pronounced the last word carefully, the stress landing where a Russian
 speaker would put it.
 
-The Boss repeated it, testing the syllables. *“Za-ko-di-ro-van-nyy.”*
+The Boss repeated it, testing the syllables. *“Za-Ko-Di-Ro-Van-Nyy.”*
 
-“Exactly,” Kash said. “That’s the first one you say. *Po-ruski.* Don’t translate
+“Exactly,” Kash said. “That’s the first one you say. *Po-Ruski.* Don’t translate
 it. If you translate it, the whole thing dies.”
 
 Rubio pushed off the desk. “And what does it mean, for the rest of us?”
