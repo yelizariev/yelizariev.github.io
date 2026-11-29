@@ -126,12 +126,11 @@ The Boss nodded slowly. “All right. *Zakodirovannyy.* Next.”
 
 Kash continued. “They sit down. The FSB guy—let’s call him the senior one, the
 one who still smokes in places where you’re not supposed to—he pours first. He
-pours for the KGB agent. The KGB agent is… different. He’s the Party type.
-Old-school suit, the kind they used to cut at Bolshevichka. He’s got Lenin
-volumes stacked in his head even when he’s drinking. Smooth. Almost polite. The
-kind who will dismantle you with dialectics and then apologize for the tone.”
-
-Rubio almost smiled. “I think we know the model.”
+pours for the KGB agent. The KGB agent is… different. He spends a lot of time
+drinking vodka with people who know Lenin’s collected works by heart.
+Occasionally, after a few glasses, he slips into the role of an old Bolshevik
+himself. Smooth. Almost polite. The kind who will dismantle you with dialectics
+and then apologize for the tone.”
 
 “Right,” Kash said. “So FSB pours for KGB. And the *Zakodirovannyy* says—second
 word, Boss—*«Ya Zakodirovalsya.»* Past tense. Reflexive. He coded himself. Or got
