@@ -664,7 +664,7 @@ beginning of the call.
 
 <p align="center">
 
-    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/yelizariev/reposts"><img style="width:70%; border-radius: 3%;" src="https://gist.github.com/user-attachments/assets/00e8f225-b5b7-4d27-bcd2-2f14f2c3fc9b" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/yelizariev/reposts"><img style="width:70%; border-radius: 3%;" src="/images/fsb.png" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
 
 </p>
 
