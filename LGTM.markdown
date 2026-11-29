@@ -593,7 +593,7 @@ and reached for the smoked sturgeon.
 
 Rubio stared at the screen.
 
-“That's the third one,” he whispered.
+“That's their third round since we said dat’ pizdy,” he whispered.
 
 Hegseth replied without moving his lips.
 
