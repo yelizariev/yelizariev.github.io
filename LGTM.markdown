@@ -370,13 +370,17 @@ and immediately accepted another glass from his companion.
 
 “Don't say that out loud,” Hegseth whispered.
 
-Lavrov continued.
+On the screen, Lavrov continued.
 
 “I understand you have prepared a Russian joke for me.”
 
-The Boss looked at Kash.
+The Boss turned towards Kash.
 
-Kash sat up.
+“Kash, why don't you tell it? You're the specialist. I've been briefed on the
+Russian terminology, but I think we should leave the operational part to the
+FBI.”
+
+Kash smiled and turned towards the camera.
 
 “Yes, Your Excellency. A little cultural exchange. Something traditional.”
 
