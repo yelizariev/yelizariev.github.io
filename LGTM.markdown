@@ -660,3 +660,930 @@ On the American side, everyone raised a glass of water.
 On the Russian side, the two unidentified men emptied their glasses and resumed
 their work. The nature of that work, however, had changed considerably since the
 beginning of the call.
+
+<h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
+
+<p align="center">
+
+    <a title="¿אז לחתונה שלך אני מוזמן או שצריך לקנות כרטיס?" target="_blank" href="https://x.com/yelizariev/reposts"><img style="width:70%; border-radius: 3%;" src="https://gist.github.com/user-attachments/assets/00e8f225-b5b7-4d27-bcd2-2f14f2c3fc9b" alt="&#42;&#42;&#42;&#42;Sync 🪬&nbsp;Studio&#42;&#42;&#42;&#42;"/></a>
+
+</p>
+
+<h1 align="center"> &#42;&#42;&#42; &#42;&#42;&#42; Y &#42;&#42;&#42; &#42;&#42;&#42;</h1>
+
+Lavrov put his glass down.
+
+“Mr President, I believe it is time to introduce my colleagues.”
+
+The two men straightened in their chairs.
+
+“Gentlemen, if you would be so kind.”
+
+For a moment, nothing happened.
+
+Then something changed on the screen.
+
+The face of the man on Lavrov's right began to acquire new features. His
+forehead expanded, his hair receded, and a distinctive birthmark appeared above
+his right eyebrow.
+
+The face of the other man underwent a similar transformation. His hair became
+thick and white, his cheeks grew heavier, and his expression acquired the
+unmistakable confidence of a man about to make an announcement of national
+importance.
+
+Rubio stared.
+
+The Secretary of War took a step closer to the screen.
+
+“Is that Gorbachev?”
+
+“And Yeltsin,” Rubio added.
+
+The Boss turned towards Kash.
+
+“Are we doing this?”
+
+Kash examined the incoming video feed on his iPhone Duo.
+
+“No, Boss. The filter is being applied on the Russian side. We're receiving the
+modified image.”
+
+“Interesting technology.”
+
+“Very good facial tracking,” Kash observed.
+
+On the screen, Emperor Lavrov gestured towards his companions.
+
+“My colleague from the KGB.”
+
+Gorbachev inclined his head.
+
+“And my colleague from the FSB.”
+
+Yeltsin raised his empty glass.
+
+“A pleasure, gentlemen.”
+
+The Boss looked at Rubio.
+
+Rubio looked at Hegseth.
+
+Hegseth looked at Kash.
+
+Kash was still examining the video stream.
+
+Lavrov continued.
+
+“We thought it might be useful to explain our proposal within its historical
+context. My colleagues have prepared a small presentation.”
+
+Gorbachev and Yeltsin rose from the table and disappeared beyond the edges of
+the frame.
+
+For several seconds, the Emperor remained alone on the screen, surrounded by
+bottles, caviar, smoked fish, unfinished sandwiches and the accumulated remains
+of several international cuisines.
+
+There was a noise somewhere behind the camera.
+
+Something metallic struck the floor.
+
+Lavrov took a piece of cheese.
+
+“Just a moment, gentlemen.”
+
+On the Russian side, Gorbachev and Yeltsin returned carrying a considerable
+collection of rolled wall maps. Between them, they manoeuvred a large wooden
+stand into position beside the table.
+
+A hook had already been installed on the wall.
+
+They hung the entire collection of maps on the hook, fully unfolded, one behind another.
+
+It was a map of Eastern Europe in the early Middle Ages.
+
+Beside it, they placed a large flip chart containing a stack of printed
+illustrations.
+
+Gorbachev arranged the pages. Yeltsin examined the map, selected a long wooden
+pointer and tested its reach.
+
+Lavrov remained seated.
+
+“Unfortunately, my colleague prefers to conduct historical presentations in
+Russian. I shall provide the translation.”
+
+The camera was adjusted.
+
+The map, the flip chart and the two former Soviet leaders now occupied most of
+the frame. At the edge of the picture, Emperor Lavrov remained visible behind
+the remains of the evening reception.
+
+The entire arrangement was compressed into a stream of digital information,
+transmitted across continents and reconstructed on the television screen in the
+Oval Office.
+
+What had begun as a diplomatic call now looked remarkably like a history lesson
+in a provincial Soviet school.
+
+Yeltsin cleared his throat.
+
+## From the Slavs to the Golden Horde
+
+“The history of Russia begins, broadly speaking, in the sixth century,” Lavrov
+translated. “With the settlement of the Slavic tribes across Eastern Europe.”
+
+Yeltsin moved his pointer across the rivers and forests of the map.
+
+*“Sleduyushchiy slayd.”*
+
+Gorbachev turned a page.
+
+“Next slide,” Lavrov translated.
+
+The illustration showed a fortified Slavic settlement surrounded by a wooden
+palisade. Several men carried spears. Women worked beside wooden houses. Smoke
+rose from the roofs.
+
+Yeltsin pointed towards the palisade.
+
+“The early forms of political organisation,” Lavrov explained.
+
+Another page revealed a collection of tribal territories.
+
+The Polans, the Drevlians, the Krivichs, the Severians and several other peoples
+appeared in different colours.
+
+Yeltsin spoke for some time, occasionally striking the map with his pointer.
+
+“Gradually,” Lavrov translated, “these territories became connected through
+trade, military expeditions and the formation of princely authority. By the
+ninth century, the foundations of the state known as Rus' had begun to emerge.”
+
+*“Sleduyushchiy slayd.”*
+
+Gorbachev turned another page.
+
+A medieval prince appeared against a golden background.
+
+“In 988, Grand Prince Vladimir adopted Christianity from the Byzantine Empire
+and initiated the Christianisation of Rus'.”
+
+Yeltsin added something in Russian.
+
+Lavrov hesitated.
+
+“He was also known in popular tradition as Vladimir Krasnoye Solnyshko.”
+
+The Boss looked interested.
+
+“What does that mean?”
+
+“Vladimir the Red Sun.”
+
+“Red?”
+
+“In this particular context, Mr President, the word also carries the older
+meaning of beautiful. Beautiful Little Sun would perhaps be closer, although
+somewhat less suitable for a head of state.”
+
+Rubio leaned towards Hegseth.
+
+“Sounds a little like Putin.”
+
+Hegseth smiled.
+
+“Same name.”
+
+“Zelensky has the same name too,” Rubio added. “Volodymyr. Ukrainian version.”
+
+The Boss turned towards them.
+
+“You know what Vladimir means?”
+
+Rubio looked at him.
+
+“Lord of the World,” said the Boss. “Very interesting name. Very ambitious.”
+
+Lavrov smiled from the screen.
+
+“A traditional interpretation, Mr President. Although the precise historical
+etymology is somewhat more complicated.”
+
+The Boss waved a hand.
+
+“Lord of the World. I like that.”
+
+Yeltsin tapped the portrait impatiently.
+
+*“Sleduyushchiy slayd.”*
+
+Gorbachev turned the page.
+
+“Next slide,” Lavrov repeated.
+
+The new illustration showed the baptism of the inhabitants of Kyiv in the waters
+of the Dnieper. Priests stood on the riverbank. Grand Prince Vladimir observed
+the ceremony from above.
+
+The Emperor briefly explained the religious and political significance of the
+event.
+
+Yeltsin listened to the translation, then looked at Gorbachev.
+
+“Next slide, please.”
+
+Gorbachev turned the page.
+
+Lavrov smiled.
+
+“My colleague is adapting.”
+
+The next map showed a considerably more fragmented political landscape. Where
+there had once been a relatively coherent territory, there were now numerous
+principalities, each with its own capital, ruling dynasty and political
+interests.
+
+Yeltsin began explaining the period of feudal fragmentation.
+
+Lavrov translated.
+
+“The principalities were connected by history, religion and dynastic
+relationships. However, they frequently disagreed over questions of authority,
+taxation and military obligations.”
+
+He paused.
+
+“Perhaps not entirely unlike the United States before Abraham Lincoln, if you
+will permit a very broad historical analogy.”
+
+The Secretary of War turned towards Rubio.
+
+Rubio gave him a look suggesting that this was not the moment to discuss
+American constitutional history.
+
+The Boss nodded.
+
+“Lincoln had a lot of problems.”
+
+“Indeed,” Lavrov said.
+
+Yeltsin and Gorbachev lifted the first map off the hook and set it aside,
+revealing the next one.
+
+Large arrows extended westwards from the Eurasian steppe.
+
+“Next slide, please.”
+
+An illustration of Mongol horsemen appeared.
+
+“In the thirteenth century,” Lavrov translated, “the Russian principalities
+suffered the Mongol invasions and subsequently became dependent upon the
+political authority of the Golden Horde.”
+
+Yeltsin pointed towards the devastated cities.
+
+Then towards the territories that had survived.
+
+Then towards the distant centres of Mongol power.
+
+Gorbachev turned another page.
+
+A portrait of Alexander Nevsky appeared.
+
+Yeltsin spoke with renewed enthusiasm.
+
+“Grand Prince Alexander Nevsky,” Lavrov translated. “In 1240, he defeated a
+Swedish force on the Neva River. Two years later, he defeated the forces of the
+Livonian Order and their allies in the famous Battle on the Ice.”
+
+“Next slide, please.”
+
+Medieval knights appeared on a frozen lake.
+
+“Next slide.”
+
+Russian warriors stood beneath religious banners.
+
+“Next slide.”
+
+Alexander Nevsky appeared before a Mongol ruler.
+
+“However,” Lavrov continued, “his military successes in the west did not
+eliminate the dependence of the Russian principalities upon the Horde. Alexander
+was obliged to maintain relations with the Mongol authorities while defending
+his territories against other threats.”
+
+Rubio folded his arms.
+
+“So he was fighting in one direction and negotiating in another.”
+
+“Precisely,” Lavrov replied.
+
+Yeltsin nodded approvingly, although it was not entirely clear how much of the
+English conversation he understood.
+
+“Next slide, please.”
+
+## The Consolidation of Power
+
+A portrait of Ivan Kalita appeared.
+
+Yeltsin moved his pointer towards Moscow.
+
+“Ivan the First,” Lavrov translated. “Known as Ivan Kalita. Ivan the Moneybag.”
+
+The Boss smiled.
+
+“Good name.”
+
+“Under his rule, Moscow strengthened its position among the Russian
+principalities. His relationship with the Horde, including his role in the
+collection of tribute, contributed to the accumulation of financial and
+political resources.”
+
+Yeltsin drew a large circle around Moscow.
+
+Lavrov continued.
+
+“One might say that the consolidation of political authority was accompanied by
+the consolidation of fiscal authority.”
+
+He looked towards the camera.
+
+“Again, perhaps a distant parallel with Abraham Lincoln. The federal government
+became considerably more capable of collecting revenue during his presidency.”
+
+“Federal income tax,” the Boss said.
+
+“Among other things.”
+
+Hegseth raised his eyebrows.
+
+“Are they comparing Moscow to Washington or Washington to the Golden Horde?”
+
+Rubio whispered back.
+
+“I haven't established that yet.”
+
+On the screen, Yeltsin continued moving his pointer across the map.
+
+Gorbachev turned several more pages.
+
+The Battle of Kulikovo appeared, followed by the confrontation on the Ugra
+River.
+
+“Over successive generations,” Lavrov translated, “the Russian principalities
+accumulated the resources necessary to challenge their dependence upon the
+Horde. By 1480, under Ivan the Third, the traditional political submission to
+the Horde had effectively come to an end.”
+
+Yeltsin struck the map with his pointer.
+
+“Together,” Lavrov translated, “we had finally liberated ourselves.”
+
+Yeltsin looked towards the camera.
+
+“Next slide, please.”
+
+Gorbachev changed the map.
+
+The territory of Moscow had grown considerably.
+
+A portrait of Ivan the Terrible appeared on the flip chart.
+
+“Ivan the Fourth. The first Russian ruler formally crowned Tsar.”
+
+Another page.
+
+The conquest of Kazan.
+
+Another.
+
+The conquest of Astrakhan.
+
+Another.
+
+A group of Cossacks stood beside a river, looking towards the forests of
+Siberia.
+
+“Yermak,” Lavrov explained. “The beginning of the Russian conquest of Siberia.”
+
+Yeltsin pointed towards the enormous territories extending eastwards.
+
+“In certain respects,” Lavrov added, “this period resembles the American
+expansion towards the Pacific. Frontier settlements, expeditions, natural
+resources and complicated relationships with indigenous peoples.”
+
+The Secretary of War raised an index finger.
+
+The Boss noticed.
+
+“Pete. Let him finish.”
+
+Hegseth lowered his finger.
+
+Rubio leaned towards the desk.
+
+“Your Excellency, this is very interesting. But perhaps we could move a little
+closer to the subject of today's negotiations.”
+
+“Of course.”
+
+Lavrov turned towards Yeltsin.
+
+*“Boris Nikolayevich, davaite pobystree.”*
+
+Yeltsin nodded.
+
+He understood.
+
+## Three Centuries in Three Minutes
+
+“Next slide, please.”
+
+Gorbachev turned the page.
+
+“Peter the First.”
+
+A portrait of Peter the Great appeared.
+
+“Next slide.”
+
+Elizabeth Petrovna.
+
+“Next slide.”
+
+Catherine the Great.
+
+“Next slide.”
+
+A map of the expanding Russian Empire.
+
+“Next slide.”
+
+Alexander the First.
+
+“Next slide.”
+
+Alexander the Second.
+
+“Next slide.”
+
+Alexander the Third.
+
+“Next slide.”
+
+Nicholas the Second.
+
+The Secretary of War watched the succession of unfamiliar portraits.
+
+“Some of these names I'm hearing for the first time,” he whispered. “Do they put
+these people on their banknotes?”
+
+Rubio shrugged.
+
+On the screen, the imperial double-headed eagle disappeared.
+
+A red banner took its place.
+
+“Lenin,” Yeltsin announced.
+
+“Next slide.”
+
+“Stalin.”
+
+“Next slide.”
+
+“Khrushchev.”
+
+“Only Lenin, I think,” Rubio whispered to Hegseth, still considering the
+question about banknotes.
+
+“Next slide.”
+
+“Brezhnev.”
+
+“Next slide.”
+
+“Andropov.”
+
+“Next slide.”
+
+“Chernenko.”
+
+“Next slide.”
+
+Gorbachev turned the page.
+
+A large official portrait of Mikhail Sergeyevich Gorbachev appeared.
+
+Yeltsin pointed towards it.
+
+“Gorbachev.”
+
+“Da,” said Gorbachev.
+
+Yeltsin waited.
+
+“Gorbachev. Next slide, please.”
+
+Gorbachev remained beside his own portrait.
+
+“Hold on. I think it's my turn, isn't it?”
+
+Yeltsin lowered his pointer.
+
+He looked at Gorbachev.
+
+Then at the portrait.
+
+Then at Lavrov.
+
+For a moment, the Emperor appeared to consider the constitutional implications
+of the dispute.
+
+He reached for the vodka bottle, filled a tumbler and placed it on the table.
+
+“Boris Nikolayevich.”
+
+Yeltsin looked at the glass.
+
+He returned the pointer to the stand, approached the table, emptied the tumbler
+and sat down.
+
+Lavrov gestured towards Gorbachev.
+
+“Please continue.”
+
+## The Problem with Maps
+
+Gorbachev removed the portrait from the flip chart and approached the wall.
+
+Behind the previous map was an enormous political map of the Soviet Union.
+
+The fifteen republics appeared in different colours. The borders extended from
+the Baltic Sea to the Pacific Ocean.
+
+Gorbachev examined it.
+
+Lavrov rose from his chair.
+
+“Allow me to assist you.”
+
+He rolled up the Soviet map, revealing the next one.
+
+The Soviet Union was gone.
+
+In its place stood the Russian Federation, surrounded by fourteen independent
+states.
+
+At the table, Yeltsin began to laugh.
+
+Gorbachev looked at Lavrov.
+
+Lavrov looked at the map.
+
+“Perhaps not this one.”
+
+He rolled it up.
+
+The next map displayed the territorial claims of the contemporary Russian state.
+Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson had been coloured in the same
+shade as the Russian Federation.
+
+Yeltsin stopped laughing and reached for a piece of smoked salmon.
+
+Gorbachev tilted his head from side to side.
+
+“Not quite what I had in mind.”
+
+Lavrov examined the remaining maps.
+
+“Ah. I believe this is the one.”
+
+Together, they rolled up the modern map.
+
+Once again, the screen displayed the medieval Russian principalities beneath the
+political shadow of the Golden Horde.
+
+Gorbachev nodded.
+
+“Exactly.”
+
+Lavrov returned to his chair.
+
+In the Oval Office, Rubio stared at the screen.
+
+“We're back in the thirteenth century.”
+
+The Boss nodded.
+
+“I noticed.”
+
+Gorbachev picked up the pointer.
+
+When he began to speak, his English was immaculate, delivered with the measured
+pronunciation of a British university lecturer.
+
+“Gentlemen, let us consider the Russian principalities during the period of
+Mongol domination.”
+
+Kash looked down at his iPhone Duo.
+
+“Voice transformation as well,” he murmured.
+
+“Russian side?” the Boss asked.
+
+“Russian side.”
+
+Gorbachev continued.
+
+“Each of these principalities possesses its own administrative structure, its
+own economic resources and its own ruling elite. Nevertheless, each is required
+to pay tribute to the supreme political authority of the Mongol Empire.”
+
+He pointed towards the eastern edge of the map.
+
+“For the purposes of our discussion, let us imagine a federal capital. We shall
+call it Genghis Khan City.”
+
+The Boss smiled.
+
+“Genghis Khan City.”
+
+“Quite so. Now, suppose that Genghis Khan City requires something more than
+tribute. It requires the principalities to provide military contingents for a
+campaign against Constantinople.”
+
+Rubio turned towards Hegseth.
+
+“Present-day Istanbul.”
+
+The Secretary of War nodded.
+
+Gorbachev moved his pointer towards the Black Sea.
+
+“The difficulty arises when the interests of the federal capital cease to
+coincide with the interests of the individual principalities.”
+
+Kash looked up from his device.
+
+“Your Excellency, I think we understand that your colleagues are attempting to
+establish a historical metaphor. But perhaps you could tell us directly what you
+are proposing.”
+
+Lavrov placed his glass on the table.
+
+“Certainly.”
+
+Gorbachev returned the pointer to the stand and resumed his seat.
+
+Yeltsin welcomed him back by filling his glass.
+
+## The Byzantine Fire Dragons
+
+“Let us imagine,” Lavrov began cautiously, “that the Byzantine Empire has
+mastered the art of producing fire dragons.”
+
+The Boss leaned forward.
+
+“Fire dragons?”
+
+“Yes, Mr President. An advanced technology unavailable to the Russian
+principalities of that period.”
+
+“I see.”
+
+“These dragons possess the ability to travel considerable distances. When the
+Golden Horde attacks Constantinople, the Byzantines respond by sending their
+dragons deep into the territories of the Russian principalities.”
+
+Lavrov folded his hands.
+
+“Warehouses burn. Economic activity is interrupted. Local rulers discover that a
+war conceived in Genghis Khan City can have rather expensive consequences for
+their own territories.”
+
+Hegseth leaned towards Rubio.
+
+“I think I know where they're going with this.”
+
+“I'm not quite there yet,” Rubio replied.
+
+On the screen, Lavrov continued.
+
+“Grand Prince Alexander Nevsky travels to the Horde and requests that the Khan
+reconsider the campaign against Constantinople.”
+
+The Emperor adopted a slightly more solemn expression.
+
+“But the Khan explains that the campaign is not merely a question of military
+necessity. It is part of the great historical mission of the Golden Horde. There
+are questions of civilisation, historical justice, the protection of traditional
+values and the restoration of territories that, according to certain documents
+preserved in Genghis Khan City, have always belonged to the Mongol world.”
+
+The Boss smiled.
+
+“Of course.”
+
+“Consequently, the campaign must continue.”
+
+Lavrov reached for his mineral water.
+
+“Meanwhile, the rulers of the Russian principalities approach Alexander Nevsky.
+They explain that, while they appreciate the historical mission of the Golden
+Horde, they would also appreciate the opportunity to sleep at night without
+being visited by Byzantine fire dragons.”
+
+At the table, Gorbachev nodded thoughtfully.
+
+Yeltsin was occupied with a pickled cucumber.
+
+“Alexander therefore undertakes a confidential journey to Constantinople.”
+
+Lavrov paused.
+
+“He asks the Byzantine authorities whether they might consider refraining from
+sending their dragons into the Principality of Moscow.”
+
+“And what do the Byzantines say?” the Boss asked.
+
+“They make a perfectly reasonable observation. If Moscow does not wish to be
+attacked, perhaps Moscow should refrain from providing military contingents for
+the campaign against Constantinople.”
+
+“Sounds reasonable,” said the Boss.
+
+“Unfortunately, Alexander explains, the Principality of Moscow remains
+subordinate to the Golden Horde. He cannot openly refuse the military demands of
+Genghis Khan City without exposing himself to considerable political
+difficulties.”
+
+Lavrov allowed the sentence to settle.
+
+“Nevertheless, during these confidential discussions, a rather interesting
+possibility emerges.”
+
+Kash stopped scrolling through his notes.
+
+“The Byzantines might consider reducing the frequency of visits by their fire
+dragons to those principalities which refrain from providing prisoners for the
+Khan's military campaign.”
+
+Hegseth turned towards Rubio.
+
+“Told you.”
+
+Rubio frowned.
+
+“They didn't have prison systems like that in the thirteenth century.”
+
+“That's the point.”
+
+On the screen, the Emperor remained perfectly composed.
+
+“Alexander Nevsky returns to his principality and establishes contact with
+representatives of the informal prison hierarchy.”
+
+Rubio glanced towards Hegseth.
+
+Hegseth kept his eyes on the screen.
+
+“Alexander proposes an arrangement. The prisoners decline to participate in the
+Khan's military campaign. In return, the principality introduces a programme of
+early release and a comprehensive reform of its penal institutions.”
+
+Lavrov took a sip of water.
+
+“The new prisons would be organised according to the Swedish model.”
+
+The Boss raised his hand.
+
+“All right. I think we understand.”
+
+Lavrov stopped.
+
+The Boss turned towards Kash.
+
+“Do we understand?”
+
+Kash nodded slowly.
+
+“I believe so.”
+
+Rubio approached the desk.
+
+“The fire dragons begin to avoid certain principalities.”
+
+“Or, at least,” Lavrov replied, “the rulers of those principalities acquire a
+reason to believe that their local decisions might have a meaningful effect upon
+their circumstances.”
+
+The Secretary of War folded his arms.
+
+“And the Khan?”
+
+Lavrov smiled.
+
+“The Khan continues to receive reports concerning the great historical mission
+of the Golden Horde.”
+
+For several seconds, nobody spoke.
+
+## An Interruption of Historical Significance
+
+A quiet sound came from the Russian side.
+
+Lavrov turned his head.
+
+Yeltsin had fallen asleep.
+
+His arms were folded across his chest. His head rested against the back of his
+chair. The wooden pointer lay on the table beside an unfinished sandwich.
+
+The artificial intelligence filter continued to reproduce his historical
+features with remarkable accuracy.
+
+Gorbachev put down his glass.
+
+“Boris Nikolayevich.”
+
+There was no response.
+
+He placed a hand on Yeltsin's shoulder.
+
+*“Boris Nikolayevich, vstavayte.”*
+
+Yeltsin slowly opened his eyes. He looked at Gorbachev, then at the camera, and
+appeared to remember that he was participating in an event of some historical
+significance.
+
+*“Ya ustal. Ya ukhozhu.”*
+
+“I am tired. I am leaving,” Lavrov translated automatically.
+
+Yeltsin placed both hands on the table and attempted to rise. For a brief
+moment, he achieved an almost presidential posture. Then his chair slid
+backwards, his hand caught the edge of the tablecloth, and he disappeared
+beneath the table.
+
+Several bottles rattled. A spoon fell to the floor.
+
+Gorbachev hurried around the table and bent down to assist his colleague.
+
+The Emperor observed the proceedings for a moment, calmly rescuing a plate of
+red caviar from the displaced tablecloth.
+
+Then he turned towards the camera.
+
+“Mr President, perhaps we should allow our respective delegations a few hours to
+consider the historical material.”
+
+The Boss nodded.
+
+“Absolutely. Very interesting presentation.”
+
+“Thank you. I shall look forward to continuing our discussion.”
+
+“Give my regards to your colleagues.”
+
+“Of course.”
+
+Gorbachev was still trying to help Yeltsin up from the floor when Lavrov reached
+towards the controls.
+
+The final images of the Russian reception room travelled through routers and
+Starlink satellites: the medieval map still hanging on the wall, the remains of
+the evening reception, and the two artificially resurrected architects of the
+dissolution of the Soviet Union struggling with the considerably simpler task of
+getting one of them back on his feet.
+
+Then the screen in the Oval Office went black.
+
+The Boss remained silent.
+
+Rubio stood beside the Resolute Desk. Hegseth returned to the seating area in
+the centre of the room.
+
+Kash Patel held his iPhone Duo open in both hands.
+
+The Boss tapped a finger against the desk.
+
+Once.
+
+Twice.
+
+A third time.
+
+“All right, gentlemen. Your thoughts.”
+
+He looked around the room.
+
+“Who wants to go first?”
+
+His eyes settled on the Director of the FBI.
+
+“Kash?”
