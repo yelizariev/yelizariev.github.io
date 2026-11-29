@@ -1359,7 +1359,7 @@ principalities of that period.”
 “I see.”
 
 “These dragons possess the ability to travel considerable distances. When the
-Golden Horde attacks Constantinople, the Byzantines respond by sending their
+Golden Horde attacks Tsargrad, the Byzantines respond by sending their
 dragons deep into the territories of the Russian principalities.”
 
 Lavrov folded his hands.
@@ -1377,7 +1377,7 @@ Hegseth leaned towards Rubio.
 On the screen, Lavrov continued.
 
 “Grand Prince Alexander Nevsky travels to the Horde and requests that the Khan
-reconsider the campaign against Constantinople.”
+reconsider the campaign against Tsargrad.”
 
 The Emperor adopted a slightly more solemn expression.
 
@@ -1404,7 +1404,7 @@ At the table, Gorbachev nodded thoughtfully.
 
 Yeltsin was occupied with a pickled cucumber.
 
-“Alexander therefore undertakes a confidential journey to Constantinople.”
+“Alexander therefore undertakes a confidential journey to Tsargrad.”
 
 Lavrov paused.
 
@@ -1415,7 +1415,7 @@ sending their dragons into the Principality of Moscow.”
 
 “They make a perfectly reasonable observation. If Moscow does not wish to be
 attacked, perhaps Moscow should refrain from providing military contingents for
-the campaign against Constantinople.”
+the campaign against Tsargrad.”
 
 “Sounds reasonable,” said the Boss.
 
