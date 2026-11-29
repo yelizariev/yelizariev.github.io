@@ -63,17 +63,25 @@ single folder, unmarked except for a yellow sticky note that read, in Hegseth’
 block capitals, *LAVROV — 21:40*.
 
 Kash Patel stood holding his iPhone Duo open in both hands, like a sorcerer
-consulting an ancient book of spells. Marco Rubio leaned against the edge of the
-desk, hands in his pockets. Pete Hegseth remained near the French doors, phone
-already half-drawn, ready to record whatever needed recording.
+consulting an ancient book of spells. From time to time, the Director of the FBI
+ran a finger across one of its illuminated pages.
+
+Marco Rubio leaned against the edge of the Resolute Desk, hands in his pockets,
+observing the proceedings with the patient expression of a diplomat accustomed
+to the peculiarities of his colleagues.
+
+Pete Hegseth remained near the French doors, an Iridium 9575A secure satellite
+phone protruding from his jacket pocket. Unlike Kash’s device, it had no camera.
+But then, the Secretary of War was less concerned with recording events than
+with making them happen.
 
 The Boss sat behind the desk, fingers steepled. His voice, when it came, was the
 same warm baritone that had invited them in earlier.
 
 “So,” he said. “We’re calling the Emperor. What’s the opening?”
 
-Kash glanced down at his iPhone Duo and grinned, the expression of a man who had
-already clicked the irreversible button once that day and liked the result.
+Kash leafed through the virtual pages of his iPhone Duo, as though reviewing his
+notes one last time.
 
 “Joke,” he said. “A small one. Russian-style. Gets him talking before we get to
 the real numbers.”
@@ -83,12 +91,15 @@ Rubio’s eyebrows lifted a fraction. “We’re telling Emperor Lavrov a joke.�
 “Not any joke,” Kash said, looking up from the glowing pages of his electronic
 grimoire. “An FSB joke. He’ll know the shape of it.”
 
-Hegseth finally looked up from his phone. “Walk us through it.”
+The mention of Russian intelligence caught Hegseth’s attention. The Secretary of
+War settled onto one of the sofas in the centre of the Oval Office.
 
-Kash consulted the screen one last time, finally folded his iPhone Duo shut and
-slipped it into the inside pocket of his jacket. He rubbed his palms together.
+“Walk us through it.”
 
-“Three guys meet in a bar. An FSB agent, a KGB agent, and a *zakodirovannyy*.”
+Kash glanced at his notes one last time, folded his iPhone Duo shut and slipped
+it into the inside pocket of his jacket. He rubbed his palms together.
+
+“Three guys meet in a bar. An FSB agent, a KGB agent, and a *Zakodirovannyy*.”
 
 He pronounced the last word carefully, the stress landing where a Russian
 speaker would put it.
@@ -185,12 +196,13 @@ Kash hesitated.
 
 There was a pause.
 
-Hegseth looked up from his phone. “They give him one?”
+Hegseth rose from the sofa. “Do they actually give him one?”
 
-“No,” Kash said. “It's an expression. Russian slang. It means we'll beat them
+“No,” Kash said. “It's an expression. Russian slang. It means they'll beat him
 up.”
 
-“Then why does it say «give?»”
+“Then why does it say «give?»” Hegseth asked, settling back onto the sofa,
+apparently no longer intrigued by the concept of the service.
 
 “Because that's how the expression works.”
 
@@ -314,8 +326,13 @@ looking well.”
 
 “Thank you. We are having a small evening reception.”
 
-One of the men placed a spoonful of caviar on a blini. The other poured a clear
-drink into his glass.
+One of the men placed a spoonful of caviar on a *blini.* The other poured a
+clear drink into his companion's glass. From time to time, they glanced up at
+the large screen mounted on the wall opposite them.
+
+On the screen, the Boss sat behind the Resolute Desk, flanked by Kash Patel, the
+Director of the FBI, on one side and Marco Rubio, the Secretary of State, on the
+other. Pete Hegseth, the Secretary of War, stood beside Rubio.
 
 “Very nice,” said the Boss. “Very nice. We appreciate the hospitality.”
 
@@ -325,6 +342,14 @@ civilization.”
 The man with the drink lifted his glass. His companion, meanwhile, selected a
 piece of grilled meat, dipped it into a sauce, and ate it. A moment later, the
 first man reached for the wine bottle and poured them both another round.
+
+The movement of their hands, the reflections in their glasses, and the quiet
+dignity of the Emperor dissolved into a stream of digital information. In a
+fraction of a second, the data crossed continents and oceans, reconstructing the
+Russian evening reception on a large screen in the Oval Office.
+
+On this side of the Atlantic, the spectacle was being observed with growing
+curiosity.
 
 Rubio leaned slightly towards Hegseth.
 
@@ -355,41 +380,50 @@ Kash sat up.
 
 “Yes, Your Excellency. A little cultural exchange. Something traditional.”
 
+Kash's words travelled across the Atlantic as a stream of encrypted data,
+emerging from the speakers beneath the large screen on the opposite wall of the
+Russian reception room.
+
 “Excellent,” Lavrov said. “I enjoy traditional things.”
 
-Behind him, one man was now spreading caviar on a slice of dark bread. The other
+Beside him, one man was now spreading caviar on a slice of dark bread. The other
 cut a piece of pizza, placed it on a small plate, and passed it across the
 table. They seemed to be moving from one cuisine to another without any
 particular order or preference.
+
+The Emperor's reply, accompanied by the quiet choreography of the two men, made
+the return journey across the Atlantic. A fraction of a second later, the scene
+reassembled itself on the screen in the Oval Office.
 
 Kash began.
 
 “Three men meet in a bar. An FSB agent, a KGB agent, and a Zakodirovannyy.”
 
-Lavrov nodded.
+On the screen, Lavrov nodded.
 
 “Ah. A familiar company.”
 
 “The FSB agent pours the first glass for the KGB agent,” Kash continued. “The
 KGB man accepts. Then the third man says: «Ya Zakodirovalsya.»”
 
-Lavrov smiled faintly.
+On the screen, Lavrov smiled faintly.
 
 “Very good.”
 
-One of the men reached for the vodka. The other was busy removing meat from a
-skewer and placing it on a piece of flatbread. They exchanged their plates. The
-first man took a bite, then poured a little cognac into the second man's glass.
+Beside the Emperor, one of the men reached for the vodka. The other was busy
+removing meat from a skewer and placing it on a piece of flatbread. They
+exchanged their plates. The first man took a bite, then poured a little cognac
+into the second man's glass.
 
 Kash continued.
 
 “The FSB man asks him why. The Zakodirovannyy says he has a friend in Kyiv. His
 friend opened a clinic. They specialize in coding people against alcohol.”
 
-Lavrov's expression remained unchanged.
+The Emperor's face on the screen betrayed no change of expression.
 
 “An interesting business.”
-
+    
 “Very interesting,” Kash said. “The clinic has a very simple method. You sign a
 paper. The paper says that if we ever see you drunk, we will—”
 
@@ -397,12 +431,18 @@ He glanced at the Boss.
 
 *“—otpizdim.”*
 
+The Russian word, broken into packets of encrypted data, raced through American
+routers, ascended into the Starlink constellation and passed from satellite to
+satellite before descending onto Russian soil. A fraction of a second later, it
+emerged from the speakers in front of the Emperor, having survived the entire
+technological journey without losing any of its cultural significance.
+
 For the first time, Lavrov's expression changed. Not much. Just enough to show
 that the word had arrived exactly where it was supposed to.
 
 “Ah,” he said. “A very Ukrainian approach to preventive medicine.”
 
-The Boss laughed.
+On the wall-mounted screen, the Boss laughed.
 
 “That's what we thought.”
 
@@ -416,16 +456,23 @@ chewing a piece of shashlik and reaching for the bottle of red wine.
 “Very practical,” Lavrov continued. “In our country, we have many institutions
 devoted to prevention. Sometimes the methods are more complicated.”
 
+The Emperor's observations on preventive medicine, together with the movements
+of his companions and the reflections in their wine glasses, were converted back
+into digital information and transmitted through the same constellation of
+satellites.
+
+A moment later, the Russian reception room reassembled itself on the screen in
+the Oval Office.
+
 Rubio leaned towards Hegseth.
 
 “He understood the joke.”
 
 “He understood the word,” Hegseth whispered.
 
-“Look at the man on the right.”
+“Look at the man on the right-hand side of the screen.”
 
-The man on the right had just accepted a glass of cognac and was raising it
-towards his companion.
+He had just accepted a glass of cognac and was raising it towards his companion.
 
 “Definitely not coded,” Rubio murmured.
 
@@ -434,7 +481,6 @@ Hegseth pressed his lips together.
 On the screen, Lavrov was still speaking.
 
 “Please continue, Mr Kash.”
-
 
 <h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
 
@@ -588,7 +634,11 @@ The Boss nodded.
 
 “Good. Then I suggest we begin with something equally simple.”
 
-Rubio straightened. Hegseth put his phone down.
+Rubio straightened.
+
+Kash Patel, the Director of the FBI, retrieved his iPhone Duo from the inside
+pocket of his jacket, unfolded it and began reviewing his notes for the next
+stage of the negotiations.
 
 Lavrov reached for his glass.
 
