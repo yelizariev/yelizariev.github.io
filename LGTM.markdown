@@ -55,7 +55,7 @@ The sons of Moses crossed the sand,
 
 <span class="hljs-keyword">Exception</span>: bus.Bus unavailable</code></span></pre>
 
-<h1>Dre<small>a</small><sub>M</sub><b>4</b>2<sub><span style="font-size:80%">.txt</span></sub></h1>
+<h1>Dre<small>a</small><sub>M</sub><b>4</b>2.<sub><span style="font-size:80%">txt</span></sub></h1>
 
 The Oval Office held the particular quiet that precedes a scheduled call. The
 curtains were half-drawn against the late light. On the Resolute Desk lay a
