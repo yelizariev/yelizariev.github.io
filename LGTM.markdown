@@ -1317,11 +1317,11 @@ The Boss smiled.
 
 “Quite so. Now, suppose that Genghis Khan City requires something more than
 tribute. It requires the principalities to provide military contingents for a
-campaign against Constantinople.”
+campaign against Tsargrad.”
 
 Rubio turned towards Hegseth.
 
-“Present-day Istanbul.”
+“That's what they called Constantinople in medieval Rus'. Present-day Istanbul.”
 
 The Secretary of War nodded.
 
