@@ -757,9 +757,10 @@ stand into position beside the table.
 
 A hook had already been installed on the wall.
 
-They hung the entire collection of maps on the hook, fully unfolded, one behind another.
+They hung the entire collection of maps on the hook, fully unfolded, one behind
+another.
 
-It was a map of Eastern Europe in the early Middle Ages.
+The frontmost map depicted Eastern Europe in the early Middle Ages.
 
 Beside it, they placed a large flip chart containing a stack of printed
 illustrations.
