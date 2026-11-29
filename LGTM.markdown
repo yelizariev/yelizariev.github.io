@@ -152,7 +152,7 @@ Kash held up a hand. “Main plan. After he says he’s coded, the FSB and the K
 keep pouring. One glass, then another. They’re testing him. And the
 *Zakodirovannyy* tries to keep the mood light. He says something about the vibe.
 «I’m just trying to keep the good vibe here.» We can argue later whether Moscow
-understands «vibe» or whether we should swap it for «nastroenie.» But in the
+understands «vibe» or whether we should swap it for *«nastroenie.»* But in the
 main version he uses the English word. Then the FSB guy’s tone changes. He gets
 cold. The old Chekist cold. And the *Zakodirovannyy* explains himself.”
 
