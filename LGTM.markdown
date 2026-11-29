@@ -1218,9 +1218,12 @@ Lavrov gestured towards Gorbachev.
 
 ## The Problem with Maps
 
-Gorbachev removed the portrait from the flip chart and approached the wall.
+Gorbachev took Yeltsin's place beside the wall maps. The flip chart still
+displayed his official portrait, giving the American delegation the unusual
+spectacle of two Gorbachevs standing side by side, one preparing to explain
+history and the other already belonging to it.
 
-Behind the previous map was an enormous political map of the Soviet Union.
+The map behind him depicted the Soviet Union.
 
 The fifteen republics appeared in different colours. The borders extended from
 the Baltic Sea to the Pacific Ocean.
