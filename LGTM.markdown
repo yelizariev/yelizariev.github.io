@@ -57,37 +57,38 @@ The sons of Moses crossed the sand,
 
 <h1>Dre<small>a</small><sub>M</sub><b>W</b><sub>42</sub><span style="font-size:80%">.txt</span></h1>
 
-
 The Oval Office held the particular quiet that precedes a scheduled call. The
 curtains were half-drawn against the late light. On the Resolute Desk lay a
 single folder, unmarked except for a yellow sticky note that read, in Hegseth’s
 block capitals, *LAVROV — 21:40*.
 
-Kash Patel stood with the mouse still in his right hand, as if the previous
-calibration session had never quite ended. Marco Rubio leaned against the edge
-of the desk, hands in his pockets. Pete Hegseth remained near the French doors,
-phone already half-drawn, ready to record whatever needed recording.
+Kash Patel stood holding his iPhone Duo open in both hands, like a sorcerer
+consulting an ancient book of spells. Marco Rubio leaned against the edge of the
+desk, hands in his pockets. Pete Hegseth remained near the French doors, phone
+already half-drawn, ready to record whatever needed recording.
 
 The Boss sat behind the desk, fingers steepled. His voice, when it came, was the
 same warm baritone that had invited them in earlier.
 
 “So,” he said. “We’re calling the Emperor. What’s the opening?”
 
-Kash grinned, the expression of a man who had already clicked the irreversible
-button once that day and liked the result.
+Kash glanced down at his iPhone Duo and grinned, the expression of a man who had
+already clicked the irreversible button once that day and liked the result.
 
 “Joke,” he said. “A small one. Russian-style. Gets him talking before we get to
 the real numbers.”
 
 Rubio’s eyebrows lifted a fraction. “We’re telling Emperor Lavrov a joke.”
 
-“Not any joke,” Kash said. “An FSB joke. He’ll know the shape of it.”
+“Not any joke,” Kash said, looking up from the glowing pages of his electronic
+grimoire. “An FSB joke. He’ll know the shape of it.”
 
 Hegseth finally looked up from his phone. “Walk us through it.”
 
-Kash set the mouse down and rubbed his palms together.
+Kash consulted the screen one last time, finally folded his iPhone Duo shut and
+slipped it into the inside pocket of his jacket. He rubbed his palms together.
 
-“Three guys meet in a bar. An FSB agent, a KGB agent, and a *Zakodirovannyy.”*
+“Three guys meet in a bar. An FSB agent, a KGB agent, and a *zakodirovannyy*.”
 
 He pronounced the last word carefully, the stress landing where a Russian
 speaker would put it.
@@ -227,7 +228,7 @@ Rubio closed his eyes for a moment.
 “We are not going to tell the Emperor that a Ukrainian clinic offers
 complimentary pussies.”
 
-“Then we stick to the Russian,” Kash said. *“«Dat’ pizdy.»* No translation.”
+“Then we stick to the Russian,” Kash said. “*Dat’ pizdy.* No translation.”
 
 The Boss nodded.
 
@@ -243,13 +244,16 @@ The Boss smiled.
 
 “Tell him it is a cultural expression. We respect cultural expressions.”
 
-Kash picked up the mouse again.
+Kash reached into the inside pocket of his jacket and unfolded his iPhone Duo
+once more, as though consulting the final page of his book of spells.
 
-“Main plan: *«otpizdim.»* Plan B: *«dat’ pizdy.»* And if neither works, we say the
+“Main plan: *otpizdim.* Plan B: *dat’ pizdy.* And if neither works, we say the
 clinic has expanded its services.”
 
 “Good,” said the Boss. “Now let's call the Emperor.”
 
+Kash folded his electronic grimoire shut and returned it to the inside pocket of
+his jacket.
 
 <h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
 
