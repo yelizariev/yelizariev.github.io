@@ -613,12 +613,11 @@ One of the men lifted a small plate towards his companion. On it lay a piece of
 shashlik, a slice of cheese, and a pickled cucumber. The other took the
 cucumber, leaving the rest, and reached for his glass.
 
-Lavrov turned slightly towards them.
+“Would you like some?” Lavrov asked, looking directly into the camera.
 
-“Would you like some?”
-
-One of the men looked briefly at the camera and raised a piece of bread with
-caviar, as though the offer extended to the American delegation.
+He then turned slightly towards his companions. One of them caught his glance
+and raised a piece of bread with caviar towards the camera, extending the
+Emperor's offer to the American delegation.
 
 The Boss waved politely.
 
