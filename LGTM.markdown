@@ -182,7 +182,7 @@ Very practical. Very post-Soviet.”
 Hegseth let out a short breath that might have been a laugh. “And Plan B?”
 
 Kash nodded. “Plan B. Same joke, same setup, same Kyiv clinic. But instead of
-*«otpizdim,»* the *«Zakodirovannyy»* says we will *«dat’ pizdy.»”*
+*«otpizdim,»* the *«Zakodirovannyy»* says we will *«dadim pizdy.»”*
 
 The Boss tilted his head. “And that's softer?”
 
@@ -240,7 +240,7 @@ Rubio closed his eyes for a moment.
 “We are not going to tell the Emperor that a Ukrainian clinic offers
 complimentary pussies.”
 
-“Then we stick to the Russian,” Kash said. “*Dat’ pizdy.* No translation.”
+“Then we stick to the Russian,” Kash said. “*Dadim pizdy.* No translation.”
 
 The Boss nodded.
 
@@ -259,7 +259,7 @@ The Boss smiled.
 Kash reached into the inside pocket of his jacket and unfolded his iPhone Duo
 once more, as though consulting the final page of his book of spells.
 
-“Main plan: *otpizdim.* Plan B: *dat’ pizdy.* And if neither works, we say the
+“Main plan: *otpizdim.* Plan B: *dadim pizdy.* And if neither works, we say the
 clinic has expanded its services.”
 
 “Good,” said the Boss. “Now let's call the Emperor.”
@@ -504,7 +504,7 @@ Lavrov nodded.
 
 “Go on.”
 
-“The clinic tells the patient that if we ever see you drunk, we will *«dat’
+“The clinic tells the patient that if we ever see you drunk, we will *«dadim
 pizdy.»*”
 
 Lavrov paused.
@@ -513,7 +513,7 @@ The effect on the two men beside him was immediate. One stopped halfway through
 folding a blini with smoked salmon. The other looked up from his plate. Neither
 appeared to have been following the conversation until that moment.
 
-*“Dat’ pizdy,”* Lavrov repeated.
+*“Dadim pizdy,”* Lavrov repeated.
 
 The two men exchanged a glance. One put down his unfinished blini and reached
 for the vodka bottle. His companion moved the wine glasses aside and found two
@@ -597,7 +597,7 @@ and reached for the smoked sturgeon.
 
 Rubio stared at the screen.
 
-“That's their third round since we said dat’ pizdy,” he whispered.
+“That's their third round since we said *«dadim pizdy,»*” he whispered.
 
 Hegseth replied without moving his lips.
 
