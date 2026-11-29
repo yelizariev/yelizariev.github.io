@@ -657,8 +657,7 @@ practised efficiency they had previously devoted to preparing sandwiches.
 On the American side, everyone raised a glass of water.
 
 On the Russian side, the two unidentified men emptied their glasses and resumed
-their work. The nature of that work, however, had changed considerably since the
-beginning of the call.
+their work. The nature of that work, however, was beginning to change.
 
 <h1 align="center">⁎⁎⁎ ⁎⁎⁎ X ⁎⁎⁎ ⁎⁎⁎</h1>
 
