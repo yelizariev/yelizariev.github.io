@@ -4,7 +4,7 @@ Author: Ivan Yelizariev
 PORTAL: https://react-laptop-1.onrender.com/
 ---
 
-[![](./images/11.png)](https://medium.com/@yelizariev/the-chekists-dream-8b0f20adf1a5)
+[![](./images/11.png)](/vpn.html)
 
 > For centuries, humanity stared into the dark like a stubborn animal refusing to
 > accept the limits of its cage.
