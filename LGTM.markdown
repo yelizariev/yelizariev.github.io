@@ -1409,17 +1409,17 @@ Yeltsin was occupied with a pickled cucumber.
 Lavrov paused.
 
 “He asks the Byzantine authorities whether they might consider refraining from
-sending their dragons into the Principality of Moscow.”
+sending their dragons into the Principality of Novgorod.”
 
 “And what do the Byzantines say?” the Boss asked.
 
-“They make a perfectly reasonable observation. If Moscow does not wish to be
-attacked, perhaps Moscow should refrain from providing military contingents for
+“They make a perfectly reasonable observation. If Novgorod does not wish to be
+attacked, perhaps Novgorod should refrain from providing military contingents for
 the campaign against Tsargrad.”
 
 “Sounds reasonable,” said the Boss.
 
-“Unfortunately, Alexander explains, the Principality of Moscow remains
+“Unfortunately, Alexander explains, the Principality of Novgorod remains
 subordinate to the Golden Horde. He cannot openly refuse the military demands of
 Genghis Khan City without exposing himself to considerable political
 difficulties.”
