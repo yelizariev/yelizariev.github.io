@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ markdown.yaml.Title }}</title>
+
+  <link rel="icon" type="image/png" href="{{ markdown.yaml.Icon | default: 'https://jesus.lamourism.com/favicon.ico' }}"/>
+  <meta property="og:title" content="Whatever you think it is, it's not" />
+  <meta property="og:image" content="https://gist.github.com/user-attachments/assets/c64786b8-a32f-4dde-ab08-26cd9fad963a">
+  <meta property="og:image:type" content="image/png">
+  <!--meta property="og:source" content="text/plain">
+
+  <script src="https://amsterdam.mydream42.com/yelizariev/0a92d9448b5ffa7e39929d7548056464/❌❌❌/qrcode.js"></script>
+  <style>
+    html, body { height: 100%; }
+
+    body{
+      margin:0;
+      overflow:hidden;
+      background:#000;
+      color:#fff;
+      cursor:pointer;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    /* Background canvas (shader) */
+    canvas{
+      width:100%;
+      height:auto;
+      user-select:none;
+      display:block;
+    }
+
+    /* Image overlay layer */
+    #overlay{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:10;
+    }
+
+    .slide{
+      position:absolute;
+      left:50%;
+      top:50%;
+      transform: translate(-50%, -50%) scale(0.05);
+      opacity:0;
+      transform-origin:50% 50%;
+      filter: drop-shadow(0 20px 60px rgba(0,0,0,0.45));
+      will-change: transform, opacity;
+
+      max-width: 80vw;
+      max-height: 80vh;
+      padding: 3px;
+      background-color: white;
+    }
+
+    .play{
+      animation: popInHold 9s ease-in-out forwards;
+    }
+    .slide img {
+      width: 100%;
+      height: auto;
+      max-height: 80vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    @keyframes popInHold{
+      0%   { opacity:0; transform: translate(-50%, -50%) scale(0.05); }
+      12%  { opacity:0.95; transform: translate(-50%, -50%) scale(1.00); }
+      100% { opacity:0.95; transform: translate(-50%, -50%) scale(1.00); }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .slide{ animation:none !important; opacity:1; transform: translate(-50%, -50%) scale(1) !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Intro audio (kept as in your page) -->
+  <audio id="music" autoplay loop crossorigin="anonymous" style="display:none">
+    <source src="https://moses.lamourism.com/radio/mishary-rashid-alafasy-130-muslimcentral.com.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Overlay where QR image appears -->
+  <div id="overlay" aria-label="Overlay"></div>
+
+  <!-- Shader -->
+  <script type="x-shader/x-fragment">#version 300 es
+precision highp float;
+out vec4 O;
+uniform float time;
+uniform vec2 resolution;
+#define FC gl_FragCoord.xy
+#define R resolution
+#define T time
+#define hue(a) (.6+.6*cos(6.3*(a)+vec3(0,83,21)))
+float rnd(float a) {
+    vec2 p=fract(a*vec2(12.9898,78.233)); p+=dot(p,p*345.);
+    return fract(p.x*p.y);
+}
+vec3 pattern(vec2 uv) {
+    vec3 col=vec3(0);
+    for (float i=.0; i++<20.;) {
+        float a=rnd(i);
+        vec2 n=vec2(a,fract(a*34.56)), p=sin(n*(T+7.)+T*.5);
+        float d=dot(uv-p,uv-p);
+        col+=.00125/d*hue(dot(uv,uv)+i*.125+T);
+    }
+    return col;
+}
+void main(void) {
+    vec2 uv=(FC-.5*R)/min(R.x,R.y);
+    vec3 col=vec3(0);
+    float s=2.4,
+    a=atan(uv.x,uv.y),
+    b=length(uv);
+    uv=vec2(a*5./6.28318,.05/tan(b)+T);
+    uv=fract(uv)-.5;
+    col+=pattern(uv*s);
+    O=vec4(col,1);
+}
+</script>
+
+  <script>
+    window.onload = init;
+
+    function init() {
+      let renderer, canvas;
+      const dpr = Math.max(1, .5 * devicePixelRatio);
+
+      const resize = () => {
+        const { innerWidth: width, innerHeight: height } = window;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        if (renderer) renderer.updateScale(dpr);
+      };
+
+      const source = document.querySelector("script[type='x-shader/x-fragment']").textContent;
+      canvas = document.createElement("canvas");
+      document.body.appendChild(canvas);
+
+      document.body.style.margin = "0";
+      document.body.style.touchAction = "none";
+      document.body.style.overflow = "hidden";
+
+      renderer = new Renderer(canvas, dpr);
+      renderer.setup();
+      renderer.init();
+      resize();
+
+      if (renderer.test(source) === null) renderer.updateShader(source);
+
+      window.onresize = resize;
+
+      const loop = (now) => {
+        renderer.render(now);
+        requestAnimationFrame(loop);
+      };
+      loop(0);
+    }
+
+    class Renderer {
+      #vertexSrc = "#version 300 es\nprecision highp float;\nin vec4 position;\nvoid main(){gl_Position=position;}";
+      #fragmtSrc = "#version 300 es\nprecision highp float;\nout vec4 O;\nuniform float time;\nuniform vec2 resolution;\nvoid main(){vec2 uv=gl_FragCoord.xy/resolution;O=vec4(uv,sin(time)*.5+.5,1);}";
+
+      #vertices = [-1, 1, -1, -1, 1, 1, 1, -1];
+
+      constructor(canvas, scale) {
+        this.canvas = canvas;
+        this.scale = scale;
+        this.gl = canvas.getContext("webgl2");
+        this.gl.viewport(0, 0, canvas.width * scale, canvas.height * scale);
+        this.shaderSource = this.#fragmtSrc;
+      }
+
+      updateScale(scale) {
+        this.scale = scale;
+        this.gl.viewport(0, 0, this.canvas.width * scale, this.canvas.height * scale);
+      }
+
+      compile(shader, source) {
+        const gl = this.gl;
+        gl.shaderSource(shader, source);
+        gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+          console.error(gl.getShaderInfoLog(shader));
+        }
+      }
+
+      test(source) {
+        let result = null;
+        const gl = this.gl;
+        const shader = gl.createShader(gl.FRAGMENT_SHADER);
+        gl.shaderSource(shader, source);
+        gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) result = gl.getShaderInfoLog(shader);
+        if (gl.getShaderParameter(shader, gl.DELETE_STATUS)) gl.deleteShader(shader);
+        return result;
+      }
+
+      reset() {
+        const { gl, program, vs, fs } = this;
+        if (!program || gl.getProgramParameter(program, gl.DELETE_STATUS)) return;
+        if (!gl.getShaderParameter(vs, gl.DELETE_STATUS)) { gl.detachShader(program, vs); gl.deleteShader(vs); }
+        if (!gl.getShaderParameter(fs, gl.DELETE_STATUS)) { gl.detachShader(program, fs); gl.deleteShader(fs); }
+        gl.deleteProgram(program);
+      }
+
+      updateShader(source) {
+        this.reset();
+        this.shaderSource = source;
+        this.setup();
+        this.init();
+      }
+
+      setup() {
+        const gl = this.gl;
+        this.vs = gl.createShader(gl.VERTEX_SHADER);
+        this.fs = gl.createShader(gl.FRAGMENT_SHADER);
+        this.compile(this.vs, this.#vertexSrc);
+        this.compile(this.fs, this.shaderSource);
+
+        this.program = gl.createProgram();
+        gl.attachShader(this.program, this.vs);
+        gl.attachShader(this.program, this.fs);
+        gl.linkProgram(this.program);
+
+        if (!gl.getProgramParameter(this.program, gl.LINK_STATUS)) {
+          console.error(gl.getProgramInfoLog(this.program));
+        }
+      }
+
+      init() {
+        const { gl, program } = this;
+        this.buffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, this.buffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(this.#vertices), gl.STATIC_DRAW);
+        const position = gl.getAttribLocation(program, "position");
+        gl.enableVertexAttribArray(position);
+        gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
+        program.resolution = gl.getUniformLocation(program, "resolution");
+        program.time = gl.getUniformLocation(program, "time");
+      }
+
+      render(now = 0) {
+        const { gl, program, buffer, canvas } = this;
+        if (!program || gl.getProgramParameter(program, gl.DELETE_STATUS)) return;
+        gl.clearColor(0, 0, 0, 1);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.useProgram(program);
+        gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+        gl.uniform2f(program.resolution, canvas.width, canvas.height);
+        gl.uniform1f(program.time, now * 1e-3);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+    }
+  </script>
+
+  <script>
+   // 中文 ✨ 祈祷打印：按词数延迟输出
+   // ✨ FR : Impression “prière” avec temporisation proportionnelle
+   console.pray = function (text) {
+       const lines = String(text || "").split("\n");
+       let delay = 500;
+       lines.forEach((line) => {
+           const wc = line.trim() ? line.trim().split(/\s+/).length : 0;
+           setTimeout(() => console.log(line), delay);
+           delay += Math.max(1, wc) * 100;
+       });
+   };
+
+   const urlParams = new URLSearchParams(window.location.search);
+   const witch = urlParams.get("debug") || "{{ markdown.yaml.Next }}";
+
+   function next() {
+       window.location.href = witch;
+   }
+
+   function showQR() {
+       const overlay = document.getElementById("overlay");
+       overlay.innerHTML = "";
+
+       const qr = document.createElement("div");
+       qr.className = "slide";
+       new QRCode(qr, {
+           text: "{{ markdown.yaml.QR | default: 'https://yelizariev.github.io/iskra.html?debug=' }}" + witch,
+           width: 1000,
+           height: 1000,
+           colorDark : "#000000",
+           colorLight : "#ffffff",
+           correctLevel : QRCode.CorrectLevel.M   // L/M/Q/H
+       });
+       setTimeout(function(){
+           qr.className = "slide play";
+           overlay.appendChild(qr);
+       }, 1000);
+   }
+
+   showQR();;
+   setTimeout(function(){
+       console.pray(`{{ markdown.RAW | replace: "`", "\`" }}`);
+   }, 2000);
+
+   const startTime = Date.now();
+
+   let happy = false;
+   document.addEventListener("click", function () {
+       if (happy) return;
+       happy = true;
+
+       const audio = document.getElementById("music");
+       audio.play().catch(() => {}); // user gesture enables audio
+
+       const TOTAL_DURATION = 12000;
+       const elapsed = Date.now() - startTime;
+       let remaining = TOTAL_DURATION - elapsed;
+       if (remaining < 0) {
+           remaining = 0;
+       }
+       setTimeout(next, remaining);
+   }, { once: true });
+  </script>
+</body>
+</html>

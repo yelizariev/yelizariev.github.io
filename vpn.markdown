@@ -2,7 +2,7 @@
 Title: "18+ НАСТОЯЩИЙ МАТЕРИАЛ (ИНФОРМАЦИЯ) ПРОИЗВЕДЁН, РАСПРОСТРАНЕН И (ИЛИ) НАПРАВЛЕН ИНОСТРАННЫМ АГЕНТОМ."
 Author: Ivan Yelizariev
 PORTAL: ./templates/windows.html/
-iFrame: https://yelizariev.github.io/
+iFrame: https://yelizariev.github.io/iskra.html?debug=https://yelizariev.github.io/Next-Slide-Please.html
 Next: https://yelizariev.github.io/LGTM.html
 ---
 
