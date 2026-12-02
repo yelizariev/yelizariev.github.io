@@ -1431,36 +1431,7 @@ possibility emerges.”
 
 Kash stopped scrolling through his notes.
 
-“The Byzantines might consider reducing the frequency of visits by their fire
-dragons to those principalities which refrain from providing prisoners for the
-Khan's military campaign.”
-
-Hegseth turned towards Rubio.
-
-“Told you.”
-
-Rubio frowned.
-
-“They didn't have prison systems like that in the thirteenth century.”
-
-“That's the point.”
-
-On the screen, the Emperor remained perfectly composed.
-
-“Alexander Nevsky returns to his principality and establishes contact with
-representatives of the informal prison hierarchy.”
-
-Rubio glanced towards Hegseth.
-
-Hegseth kept his eyes on the screen.
-
-“Alexander proposes an arrangement. The prisoners decline to participate in the
-Khan's military campaign. In return, the principality introduces a programme of
-early release and a comprehensive reform of its penal institutions.”
-
-Lavrov took a sip of water.
-
-“The new prisons would be organised according to the Swedish model.”
+... TODO ...
 
 The Boss raised his hand.
 
