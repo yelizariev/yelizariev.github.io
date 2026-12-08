@@ -1414,8 +1414,8 @@ sending their dragons into the Principality of Novgorod.”
 “And what do the Byzantines say?” the Boss asked.
 
 “They make a perfectly reasonable observation. If Novgorod does not wish to be
-attacked, perhaps Novgorod should refrain from providing military contingents for
-the campaign against Tsargrad.”
+attacked, perhaps Novgorod should refrain from providing military contingents
+for the campaign against Tsargrad.”
 
 “Sounds reasonable,” said the Boss.
 
@@ -1431,7 +1431,88 @@ possibility emerges.”
 
 Kash stopped scrolling through his notes.
 
-... TODO ...
+“At this point, Mr President,” Lavrov continued, “I would like to introduce
+another historical modification. Let us imagine that the Golden Horde has access
+to modern communication technologies.”
+
+The Boss leaned back in his chair.
+
+The Emperor elaborated.
+
+“Television, satellite communications, the Internet. Imagine what these
+technologies could have done for the political authority of the Khan.”
+
+Lavrov gestured towards the camera.
+
+“Throughout history, rulers have sought to give their authority a visible form.
+The Egyptian pharaohs built pyramids. Roman emperors erected triumphal arches.
+Subsequent empires developed increasingly sophisticated ceremonial traditions,
+monumental architecture, military parades and official portraiture.”
+
+He smiled.
+
+“Modern technology has made the construction of pyramids considerably less
+expensive. One no longer needs several million blocks of limestone. One needs
+television cameras, a few satellites and a sufficiently competent editorial
+department.”
+
+Gorbachev smiled approvingly.
+
+“The result is a remarkably convincing picture of a pyramid. At its base stand
+millions of ordinary citizens. Above them are successive layers of regional
+governors, ministers, generals and representatives of the security services. And
+at the very summit, instead of a golden pyramidion, rests a nuclear briefcase.”
+
+The Boss nodded.
+
+“Very powerful picture.”
+
+“Indeed, Mr President. And the extraordinary achievement of modern communication
+technologies is that millions of people can be shown exactly the same picture,
+every day, regardless of where they live.”
+
+Lavrov took a sip of mineral water.
+
+“But the picture of a political structure and the political structure itself are
+not necessarily identical.”
+
+He gestured towards the medieval map still hanging on the wall.
+
+“Behind this magnificent picture of imperial unity, one might discover a
+political landscape remarkably similar to that of medieval Rus. Separate
+principalities, competing interests, local loyalties and informal centres of
+authority.”
+
+The Emperor leaned forward slightly.
+
+“Modern technology has transformed the representation of political power far
+more rapidly than it has transformed the underlying relationships between
+people.”
+
+Kash looked towards Rubio.
+
+“Now, let us return to Alexander Nevsky. During his confidential discussions in
+Tsargrad, Alexander begins to realise that the Byzantines are primarily
+concerned with what actually happens in his principality, rather than with the
+picture transmitted from Genghis Khan City.”
+
+Lavrov placed his glass on the table.
+
+“The Byzantines do not necessarily require Alexander to publicly challenge the
+authority of the Khan. They do not require him to renounce his allegiance to the
+Golden Horde, remove its banners or interrupt the daily broadcasts devoted to
+its great historical mission.”
+
+He paused.
+
+“What interests them is whether the Principality of Novgorod continues to
+contribute to the campaign against Tsargrad.”
+
+The Emperor smiled.
+
+“And Alexander begins to understand that preserving the picture of imperial
+unity and protecting the interests of his own principality are not necessarily
+incompatible objectives.”
 
 The Boss raised his hand.
 
