@@ -20,7 +20,7 @@ The sons of Moses crossed the sand,
 <br/>They built a house of holy sound,
 <br/>Where heaven's echoes touched the ground.
 <br/>And three times yearly, slow and proud,
-<br/>They rode through dust to sing aloud—
+<br/>They rode through dust to join the crowd—
 <br/>
 <br/>To sing the songs King David knew,
 <br/>In rhythms deep and verses true.
