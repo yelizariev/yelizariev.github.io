@@ -8,7 +8,7 @@ Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
 ShabbatTV: https://yelizariev.github.io/Next-Slide-Please.html
 Icon: https://yelizariev.github.io/favicon.ico
-Footer: <span class="supermagic">представляют...</span>
+Footer: <span class="magic">представляют...</span>
 ---
 
 # **The Street Magician’s Dream**  
