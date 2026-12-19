@@ -161,4 +161,41 @@ function hidePravdaTV(Laptops) {
     }
 }
 
-export {ShabbatTV, PravdaTV, AngelTV, hidePravdaTV}
+function showLoading(backgroundColor = '#111', textColor = '#fff', text = 'Loading...') {
+  hideLoading(); // remove any existing overlay
+
+  const overlay = document.createElement('div');
+  overlay.id = 'page-loading-overlay';
+  overlay.setAttribute('role', 'status');
+  overlay.setAttribute('aria-live', 'polite');
+  overlay.style.cssText = `
+    position: fixed;
+    inset: 0;
+    background: ${backgroundColor};
+    color: ${textColor};
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 1.25rem;
+    text-align: center;
+    padding: 1rem;
+    pointer-events: auto;
+  `;
+  overlay.textContent = text;
+
+  // Prefer body if available, otherwise html
+  (document.body || document.documentElement).appendChild(overlay);
+
+  // Prevent background scrolling
+  document.documentElement.style.overflow = 'hidden';
+}
+
+function hideLoading() {
+  const overlay = document.getElementById('page-loading-overlay');
+  if (overlay) overlay.remove();
+  document.documentElement.style.overflow = '';
+}
+
+export {ShabbatTV, PravdaTV, AngelTV, hidePravdaTV, showLoading, hideLoading}

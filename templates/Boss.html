@@ -200,11 +200,12 @@
         <script type="module">
          import * as THREE from 'three';
          import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-         import {ShabbatTV, PravdaTV, AngelTV, hidePravdaTV} from "magic";
+         import {ShabbatTV, PravdaTV, AngelTV, hidePravdaTV, showLoading, hideLoading} from "magic";
          import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
          // init
          const urlParams = new URLSearchParams(window.location.search);
+         showLoading(0x178587, '#FFF', '{{ markdown.yaml.loadingText | default: "Загрузка" }}');
 
          // Create a scene
          const scene = new THREE.Scene();
@@ -351,8 +352,9 @@
                          if (happy) {
                              return;
                          }
-                         hidePravdaTV(OfficeFrames);
-                         ShabbatTV(scene, TV1);
+                         ShabbatTV(scene, TV1).then(() => {
+                             hidePravdaTV(OfficeFrames);
+                         });
                          ShabbatTV(scene, TV2);
 
                          // Load the Assistant
@@ -430,6 +432,7 @@
                      );
                  })
              ]).then(([iOffice, iKitty]) => {
+                 hideLoading();
                  rabbit_hole("🐇").then(() => {
                      let model, scale;
 
