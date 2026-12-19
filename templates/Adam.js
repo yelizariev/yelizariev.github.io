@@ -161,4 +161,4 @@ function hidePravdaTV(Laptops) {
     }
 }
 
-export {ShabbatTV, PravdaTV, AngelTV}
+export {ShabbatTV, PravdaTV, AngelTV, hidePravdaTV}
