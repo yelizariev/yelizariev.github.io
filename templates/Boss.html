@@ -209,6 +209,18 @@
          // Create a scene
          const scene = new THREE.Scene();
 
+         /* And God said,
+
+            — Let there be light,
+
+            and there was light. God saw that
+            the light was good, and he separated the light from the
+            darkness. God called the light 'day' and the darkness he
+            called 'night'. And there was evening, and there was
+            morning the first day.
+          */
+         scene.background = new THREE.Color( 0x178587 );
+
          // Create a camera
          const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 55000);
 
@@ -286,18 +298,6 @@
          };
 
          function gogogo() {
-             /* And God said,
-
-                — Let there be light,
-
-                and there was light. God saw that
-                the light was good, and he separated the light from the
-                darkness. God called the light 'day' and the darkness he
-                called 'night'. And there was evening, and there was
-                morning the first day.
-              */
-             scene.background = new THREE.Color( 0x178587 );
-
              /* And God said,
 
                 — Let there be a vault between the waters to separate water from
