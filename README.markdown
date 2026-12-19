@@ -5,7 +5,7 @@ Header: <span class="magic">Общество</span> <span class="supermagic">с 
 Description: "АйТи-Проекты"
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
-ShabbatTV: https://yelizariev.github.io/Next-Slide-Please.html
+ShabbatTV: https://yelizariev.github.io/Welcome.html
 Icon: https://yelizariev.github.io/favicon.ico
 Footer: <span class="magic">представляют...</span>
 ---
