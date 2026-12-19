@@ -102,6 +102,8 @@ def compile_markdown_to_html(markdown_content: str, eval_context: dict) -> str:
     # Rewrite all <a href> to a debug URL
     for a in soup.find_all("a", href=True):
         original_url = a["href"]
+        if original_url.startswith(("mailto:", "javascript:", "#")):
+            continue
         escaped_url = urllib.parse.quote(original_url, safe="")
         a["href"] = f"https://yelizariev.github.io/?debug={escaped_url}"
 
