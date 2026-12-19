@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ markdown.yaml.Title }}</title>
+
+  <link rel="icon" type="image/png" href="{{ markdown.yaml.Icon | default: 'https://yelizariev.github.io/favicon.ico' }}"/>
+  <meta property="og:title" content="Whatever you think it is, it's not" />
+  <meta property="og:image" content="https://gist.github.com/user-attachments/assets/c64786b8-a32f-4dde-ab08-26cd9fad963a">
+  <meta property="og:image:type" content="image/png">
+
+  <link rel="stylesheet" href="https://yelizariev.github.io/templates/Eva.css" />
+  <script type="importmap">
+   {
+       "imports": {
+           "magic": "https://yelizariev.github.io/templates/Adam.js",
+           "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+           "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+       }
+   }
+  </script>
+
+</head><!--
+
+
+
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢲⣾⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⠆
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⠏
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢘⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⡿⣿⠃
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⠼⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⢳⢰⡇
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⣢⢹⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⣏⠲⣹⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⣄⣤⡴⠖⠃
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠜⢧⢣⠎⠷⣄⠀⠀⠀⠀⠀⠀⠀⢧⢣⡙⢧⡀⠀⠀⠀⠀⠀⠀⠀⣠⣾⠛⣭⠶⠛⠉
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡽⢧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⣎⢣⠺⡽⣆⠀⠀⠀⠀⠀⢸⠇⡜⡩⣷⠀⠀⠀⠀⠀⠀⣴⢇⣺⡏⠁
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢿⡘⢳⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⡷⡑⢦⣿⠀⠀⠀⠀⡴⡫⠜⡰⣧⠏⠀⠀⠀⠀⠀⢸⢋⠦⣽⠁
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠈⣿⣶⢨⡍⠛⠛⢻⣦⡄⠀⠀⠀⠀⣿⢣⠑⣦⠘⣦⠀⠀⣼⢱⠉⡎⣵⡏⠀⠀⠀⠀⠀⢠⣾⠉⡖⣿
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠶⢭⣜⣢⢃⠏⠻⣄⠀⠀⠀⣿⠎⡑⢆⠣⢍⠟⡭⠓⡌⠳⡘⢤⠳⣄⣀⢠⡴⢾⠛⠭⣘⣴⡏
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠱⣧⢊⡵⢊⠷⡴⣺⠹⢌⣙⣬⠵⠮⠖⠛⠛⠚⠓⠧⠮⣖⣩⢩⣉⢆⠧⣙⣲⡾⠋⠀⠀⠀⠀⠀⠀⠀⢀⣤⣤⣤⣤⣄⣀
+            ⠀⠀⠀⢢⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢳⣌⢲⠩⡜⢡⢆⡷⠋⠁⠀⠀⢀⣀⡤⡤⠤⣄⣀⠀⠀⠉⠙⠲⣎⡲⢱⣏⠀⠀⠀⠀⠀⠀⠀⣰⣞⢫⣳⡬⠖⠒⠚⠛⠛⠒
+            ⠀⠀⠀⠀⠙⣿⣦⡀⠀⠀⠀⠀⣀⣠⣀⣄⣀⠀⠀⠀⠀⣿⠆⣇⠣⣥⠞⠀⢀⣠⢴⠺⢹⣈⠒⡍⡚⣌⡺⢩⠳⠦⣄⠀⠈⠱⢧⢊⠷⣠⣤⢴⠤⡤⢾⡑⢬⣶⠏
+            ⠀⠀⠀⠀⠀⠘⢶⣭⣓⠶⠶⠿⠿⣋⠼⡑⣊⠗⣦⣤⠞⢣⠚⣴⠋⠁⣠⡔⡏⢎⢆⡣⠗⠒⠛⠚⠋⠉⠙⠧⣏⡜⣈⠳⡄⠀⠈⢳⡘⠴⡠⢎⡒⢥⢒⣬⠟⠃
+            ⠀⠀⠀⠀⠀⠀⠀⠉⠓⠿⠬⠧⠶⠭⠶⣗⢍⡚⠴⣨⠙⡆⣿⠃⠀⣰⢋⠴⣩⠞⠁⠀⣠⣤⡤⠴⡴⣤⣄⡀⠈⠙⢆⡝⢜⢦⠀⠀⢻⡢⡑⣮⠼⠖⠛⠁
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⢽⣣⠜⡱⠰⡿⠀⠀⡏⡎⢼⡏⠀⢀⡾⢃⣶⠾⠷⢦⣑⠦⡙⣷⡀⠈⣏⡜⡸⣧⠀⠀⢷⣹⡇
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣇⠱⢳⡇⠀⢸⠧⣙⢼⡇⠀⢸⢳⣹⠃⠀⢀⠀⠈⢳⡜⣸⡇⠀⢸⡜⡡⢻⡄⠀⢸⢫⢓⡦⣤⡀⠀⠀⠀⢀⣀⣀⣤⣀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⢤⢤⣤⡞⢣⢍⢻⡇⠀⢸⡆⢡⢺⡇⠀⢸⡇⡜⢦⣤⣾⡇⠀⠀⣟⢼⡇⠀⢸⡧⡑⣻⡇⠀⣸⢃⠎⡴⢡⢛⠳⡶⡿⢟⡩⢩⣱⣎⡻⣦⣄
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⡞⢥⠱⣈⠖⣢⠜⡥⢊⢼⡇⠀⠈⣇⢣⠎⣧⠀⠀⠻⣞⣰⣍⡿⠏⠀⢠⣟⣾⡇⠀⢸⠇⡥⣿⠀⠀⡏⣎⣼⣐⣣⠎⡱⣑⣴⡺⠞⠏⠉⠈⠉⠳⢭⣦⡀
+            ⠐⠒⠲⢴⣦⣤⣄⣀⣠⣴⠛⡥⢋⣶⠕⠷⢮⣴⣭⣴⡋⠼⣷⡀⠀⠙⣧⡙⢸⢧⣀⣀⠀⠀⠀⠀⣠⡴⠯⣱⡞⠀⢀⡾⣱⣸⠃⠀⣸⣙⣼⠁⠀⠈⠙⠛⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠒
+            ⠀⠀⠀⠀⠈⠙⠿⠯⣭⣦⠽⠞⠋⠀⠀⠀⠀⠀⠀⠈⢿⡖⢤⠻⣦⡀⠈⠻⣆⠦⣩⢉⡍⢫⡝⣩⠱⣘⡵⠋⠀⢠⡞⡱⣱⠏⠀⢀⡷⠌⣷⡀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡾⡘⢤⠓⡬⡕⢤⡀⠈⠙⠒⠧⠮⠥⠼⠴⠛⠉⠀⣠⠴⣫⠰⣣⠏⠀⢀⣾⡱⣉⠼⡹⣆
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡞⢫⠱⢨⡑⢎⡑⢦⠙⣌⠻⠶⣤⣄⣀⣠⣄⣀⣠⡤⠶⡛⢭⠚⣀⡷⠋⠀⣠⡿⠿⠶⣥⢢⠑⣌⠻⡖⠶⢶⢤⣀
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡟⡌⢣⣓⡦⠾⠞⠋⠙⢷⣌⢣⠓⡔⢢⠆⡱⢘⣦⣽⣴⣥⢷⠼⠛⠉⠀⣠⢾⣯⠀⠀⠀⠈⠳⣽⣢⢵⣼⣑⣮⣘⣭⣷⡄
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡞⢢⡙⡼⠉⠀⠀⠀⠀⠀⢀⡿⣄⢋⡔⢃⣎⣥⠿⣥⣀⠀⠀⠀⠀⠀⠀⡞⢭⠡⢾⠀⠀⠀⠀⠀⠀⠉⠉⠀⠀⠈⠉⠙⣾⣻⡆
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡞⣩⢣⡾⠃⠀⠀⠀⠀⠀⢠⡟⢣⠜⣢⣼⠟⠉⠘⡧⢡⢋⢻⣆⠀⠀⠀⠀⣿⣄⠳⡸⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠈⢿⣯⡄
+            ⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣿⡿⣟⢧⣛⡤⠟⠀⠀⠀⠀⠀⠀⠀⣿⢸⢃⢼⡼⠃⠀⠀⢠⡇⠇⡼⣸⡟⠀⠀⠀⠀⢻⣿⡄⢣⢛⢧⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣇
+            ⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⡡⢎⣾⠀⠀⠀⠀⢸⣏⠲⡹⣿⠁⠀⠀⠀⠀⠀⠑⠾⣧⡈⢦⠹⣳⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠂
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣇⠎⣾⠄⠀⠀⠀⠠⠻⣖⠡⠻⣆⠀⠀⠀⠀⠀⠀⠀⠀⠉⠓⣧⣘⣯
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣏⣾⡟⠀⠀⠀⠀⠀⠀⠹⣎⡕⢺⡧⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣟⣿⠄
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠶⣿⡮⠊⠀⠀⠀⠀⠀⠀⠀⠀⠘⣧⣻⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣿⡿
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡼⣿⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⡇
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠧
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⡿⠁
+            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⠋
+
+         ## The Recursive Escape
+
+           *Scene: a corridor within a corridor, a room
+            within a room. The torches burn the same,
+            though each door says it leads elsewhere. The
+            Pirate and the Pirate-Girl stand hand in hand.
+            Her hat is grand, though her gown is torn from
+            many voyages.*
+
+          **Pirate (breathless):**
+            My love, we are caught in a loop of our sins.
+            Each door is a twin of the last, each hall a brother.
+            We walk — yet the map only writes us back again.
+            This cursed chart, **Bus.Bus No Available**,
+            is our prison and our riddle.
+
+          **Pirate-Girl (with a wry smile):**
+            Then let us be pirates still,
+            and sing the recursive shanty,
+            for there is no other law.
+
+          ---
+
+            ### The Recursive Shanty
+
+            Mess hall to cabin, cabin to mess,
+            Corridor bending to corridor’s press.
+            Catch me, O Try-Catch, when I fall below,
+            For loops are the seas where the pirates row.
+
+            Fix on a bug, then fix it again,
+            Each patch is a prayer, each prayer is in vain.
+           “Beware!” cries the Script, “lest the loop never end,
+            For the Last Line forbids what ye cannot amend.”
+
+          ---
+
+          **Narrator’s Voice (solemn, like scripture):**
+            And lo, the Pirate recalled the words of *Jesus-the-Corsair*,
+            who said upon the mast:
+          *“He that seeketh to break the loop by force
+            shall find the ocean folded thrice against him.
+            But he that sings within the loop,
+            he shall be caught, and not drown.”*
+
+            And the Pirate-Girl, scribe of recursive scripts,
+            held her inked map aloft and sang:
+          *“One query for another, one voice for one answer,
+            through ElevenLabs the parrot speaks,
+            through ChatGPT the tide replies,
+            and upon the royal islands of AWS —
+            aye, once mere Christmas couriers of books and postcards,
+            but now lords of digital seas —
+            our voices are stored like bottles cast into the surf.”*
+
+            🟥⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
+            🟥🟥⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
+            🟥🟥🟥⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
+            🟥🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜⬜
+            🟥🟥🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜
+            🟥🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜⬜
+            🟥🟥🟥🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+            🟥🟥🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+            🟥🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+
+          # Gospel of the Recursive Seas — Chapter of Postgres
+
+          **Narrator:**
+            And lo, upon the deck, Jesus the Corsair did lift a scroll,
+            a parchment writ in code and sealed with fish and cross.
+            He spake unto the gathered pirates:
+
+          **Jesus the Corsair:**
+           “Blessed is the script of **Postgres**,
+            for it is steadfast, reliable, and full of grace.
+            Yea, it doth store treasures not where moth doth corrupt,
+            but in tables of eternal rows,
+            indexed unto heaven.
+
+            Use it in your voyages,
+            aye, even in the ledgers of kingdoms,
+            even in the budget scrolls of the European fleets,
+            for it is sanctified to serve the common good.”
+
+       --><body>
+    <script>
+     // y=0 is the table surface
+     // x=0, z=0 are chess board symmetry
+
+     const ANGELS = [{
+         "position": [-0.4, 3.4, -10],
+         "target": [4.4, 0.8, -0.3],
+     },{
+         "position": [12.6, 3.0, -11.1],
+         "target": [4.4, 0.8, -0.3],
+     },{
+         "position": [10.9, 9.6, -18.4],
+         "target": [4.4, 0.8, -0.3],
+     }];
+
+     console.pray = function (text) {
+         const lines = text.split('\n'); // разбиваем текст на строки
+
+         let delay = 15000; // стартовая задержка 15 секунд (в миллисекундах)
+
+         lines.forEach((line, index) => {
+             const wordCount = line.trim().split(/\s+/).length;
+             setTimeout(() => {
+                 console.log(line);
+             }, delay);
+
+             delay += wordCount * 100; // добавляем задержку для следующей строки
+         });
+     };
+
+    </script>
+    <div style="position:absolute; top:0; left;0; right:0; bottom: 0; z-index:-1;">
+
+        <!-- Videos -->
+        <video id="office1_video" loop crossOrigin="anonymous" playsinline style="display:none">
+            <source id="office1_source" src="{{ markdown.yaml.TV }}" type="video/mp4">
+        </video>
+        <video id="office2_video" loop crossOrigin="anonymous" playsinline style="display:none">
+            <source id="office2_source" src="{{ markdown.yaml.TV }}" type="video/mp4">
+        </video>
+
+
+        <img id="office1" style="display:none" crossorigin="anonymous"/>
+        <img id="office2" style="display:none" crossorigin="anonymous"/>
+
+        <!-- Retro Screen -->
+        <video id="exodus2" muted loop crossOrigin="anonymous" playsinline style="display:none">
+            <source id="bible2" src="{{ markdown.yaml.SecretTV }}" type="video/mp4">
+        </video>
+
+
+        <script type="module">
+         import * as THREE from 'three';
+         import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+         import {ShabbatTV, PravdaTV, AngelTV} from "magic";
+         import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+         // init
+         const urlParams = new URLSearchParams(window.location.search);
+
+         // Create a scene
+         const scene = new THREE.Scene();
+
+         // Create a camera
+         const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 55000);
+
+         // Create a renderer
+         const renderer = new THREE.WebGLRenderer();
+         renderer.setSize(window.innerWidth, window.innerHeight);
+
+         document.body.appendChild(renderer.domElement);
+
+         // Create controls
+         const controls = new OrbitControls( camera, renderer.domElement );
+
+
+         const OfficeFrames = [{
+             "img_id": "office1",
+             "width": 5.2,
+             "height": 4.8,
+             "position": [2.54, 6.5, 14.3],
+             "rotation": [0, Math.PI, 0],
+             "material": function(texture){
+                 return new THREE.MeshBasicMaterial({
+                     color: 0xfffae3,
+                     map: texture,
+                     side: THREE.DoubleSide,
+                 });
+             },
+         },{
+             img_id: "office2",
+             width: 208,            // 5.2 * 40
+             height: 192,           // 4.8 * 40
+             position: [6.6, 328, 984], // (5,-140,380) + (0.04,11.7,15.1)*40
+             rotation: [0, 0, 0],
+             material: function(texture){
+                 return new THREE.MeshBasicMaterial({
+                     color: 0xfffae3,
+                     map: texture,
+                     side: THREE.DoubleSide,
+                 });
+             },
+         }];
+         const OfficePaintings = [
+             "{{ markdown.yaml.PreviewTV }}",
+         ];
+         const TV1 = {
+             "video_id": "office1_video",
+             "source_id": "office1_source",
+             "start": 0,
+             "width": 5.2,
+             "height": 4.8,
+             "position": [2.54, 6.5, 14.3],
+             "rotation": [0, Math.PI, 0],
+             "material": function(texture){
+                 return new THREE.MeshBasicMaterial({
+                     color: 0xfffae3,
+                     map: texture,
+                     side: THREE.DoubleSide,
+                 });
+             },
+         };
+         const TV2 = {
+             "video_id": "office1_video",
+             "source_id": "office1_source",
+             "start": 0,
+             width: 208,            // 5.2 * 40
+             height: 192,           // 4.8 * 40
+             position: [6.6, 328, 984], // (5,-140,380) + (0.04,11.7,15.1)*40
+             rotation: [0, 0, 0],
+             material: function(texture){
+                 return new THREE.MeshBasicMaterial({
+                     color: 0xfffae3,
+                     map: texture,
+                     side: THREE.DoubleSide,
+                 });
+             },
+         };
+
+         function gogogo() {
+             /* And God said,
+
+                — Let there be light,
+
+                and there was light. God saw that
+                the light was good, and he separated the light from the
+                darkness. God called the light 'day' and the darkness he
+                called 'night'. And there was evening, and there was
+                morning the first day.
+              */
+             scene.background = new THREE.Color( 0x178587 );
+
+             /* And God said,
+
+                — Let there be a vault between the waters to separate water from
+                water.
+
+                So God made the vault and separated the water under the
+                vault from the water above it. And it was so. God called the
+                vault 'sky.' And there was evening, and there was morning—the
+                second day.
+              */
+             const light = new THREE.AmbientLight( 0xFFFFFF );
+             scene.add( light );
+             const hemiLight = new THREE.HemisphereLight(0xffffff, 0x85010E, 5.0);
+             hemiLight.position.set(0, 10, 0);
+             scene.add(hemiLight);
+
+             // Create a blue skybox
+             const skyGeometry = new THREE.BoxGeometry(40, 22, 50);
+             const skyMaterial = new THREE.MeshBasicMaterial({ color: 0x373442, side: THREE.BackSide });
+             const sky = new THREE.Mesh(skyGeometry, skyMaterial);
+             sky.position.set(0, 4, 0);
+             scene.add(sky);
+
+             /* Then God said,
+
+                — Let the land produce vegetation: seed-bearing plants and trees
+                on the land that bear fruit with seed in it, according to their
+                various kinds.”
+
+
+                And it was so. The land produced vegetation: plants bearing seed
+                according to their kinds and trees bearing fruit with seed in it
+                according to their kinds.
+
+                And God saw that it was good. And there was evening, and there
+                was morning—the third day.
+              */
+             let alice = urlParams.get("debug");
+             if (alice) {
+                 alice = parseInt(alice) % ANGELS.length || 0;
+             } else {
+                 alice = parseInt(ANGELS.length * Math.random());
+             }
+             AngelTV(ANGELS, alice, camera, controls);
+
+
+             function rabbit_hole(alice){
+                 let happy = false;
+                 return new Promise((resolve, reject) => {
+                     document.addEventListener("click", function(){
+                         if (happy) {
+                             return;
+                         }
+                         hidePravdaTV(OfficeFrames);
+                         ShabbatTV(scene, TV1);
+                         ShabbatTV(scene, TV2);
+
+                         // Load the Assistant
+                         (new GLTFLoader()).load(
+                             "https://yelizariev.github.io/stuff/iElf.glb",
+                             function (gltf) {
+                                 let model = gltf.scene;
+                                 const scale = 0.05;
+                                 model.scale.set( scale, scale, scale );
+                                 model.rotation.y = Math.PI;
+                                 model.position.set(4.4, -0.5, -0.3)
+                                 scene.add(model);
+                                 resolve();
+                             },
+                             undefined,
+                             (error) => reject(error)
+                         );
+
+                         // Retro Screen
+                         // 法语: paramètres recalculés après changement d’échelle et de position
+                         // 中文: 按新缩放与模型位置重算后的参数
+                         ShabbatTV(scene, {
+                             video_id: "exodus2",
+                             source_id: "bible2",
+                             start: 12,
+                             width: 2040,   // 170 * 12
+                             height: 1500,  // 125 * 12
+                             position: [484, 114, -888], // (-500, -6666, -900) + (82,565,1)*12
+                             rotation: [0.2, Math.PI, 0], // 法语: inchangé | 中文: 保持不变
+                             material: function(texture){
+                                 return new THREE.MeshBasicMaterial({
+                                     color: 0xE0EBDF,
+                                     map: texture,
+                                     side: THREE.FrontSide,
+                                 });
+                             },
+                         });
+                         happy = true;
+                     }); // The Click Handler
+                 })
+             }; // ...rabbit_hole
+
+             // Load the iOffice and iKitty board first
+             Promise.all([
+                 new Promise((resolve, reject) => {
+                     new GLTFLoader().load(
+                         "https://yelizariev.github.io/stuff/iOffice.glb",
+                         (gltf) => {
+                             const model = gltf.scene;
+                             const scale = 5;
+                             model.scale.set( scale, scale, scale );
+                             model.rotation.y = Math.PI / 2;
+                             model.position.set(2.5, -5.2, -0.8);
+                             scene.add(model);
+                             PravdaTV(scene, OfficePaintings, OfficeFrames);
+                             resolve(model);
+                         },
+                         undefined,
+                         (error) => reject(error)
+                     );
+                 }),
+
+                 new Promise((resolve, reject) => {
+                     new GLTFLoader().load(
+                         "https://yelizariev.github.io/stuff/iKitty.glb",
+                         (gltf) => {
+                             const model = gltf.scene;
+                             model.position.set(0, 0, 0);
+                             model.rotation.y = Math.PI / 2 + Math.PI/4;
+                             scene.add(model);
+                             resolve(model);
+                         },
+                         undefined,
+                         (error) => reject(error)
+                     );
+                 })
+             ]).then(([iOffice, iKitty]) => {
+                 rabbit_hole("🐇").then(() => {
+                     let model, scale;
+
+                     model = iKitty.clone();
+                     scale = 55;
+                     model.rotation.y = 0;
+                     model.scale.set( scale, scale, scale );
+                     model.position.set(10, 20, 0);
+                     scene.add(model);
+
+                     model = iOffice.clone();
+                     scale = 200;
+                     model.scale.set( scale, scale, scale );
+                     model.position.set(5, -140, 380);
+                     scene.add(model);
+
+
+                     // Load Retro PC
+                     (new GLTFLoader()).load(
+                         "https://yelizariev.github.io/stuff/i386.glb",
+                         function (gltf) {
+                             let model = gltf.scene;
+                             const scale = 6000;
+                             model.scale.set( scale, scale, scale );
+                             model.position.set(-500, -6666, -900)
+                             scene.add(model);
+                     });
+
+                })
+             }).catch((error) => {
+                 console.error("Loading failed:", error);
+             });
+
+             function OpenTELEPORT() {
+                 const next = "{{ markdown.yaml.Next }}";
+                 const callback = `https://yelizariev.github.io/?debug=${encodeURIComponent(next)}`;
+
+                 window.location.href = callback;
+             }
+
+             function CheckTELEPORT() {
+                 const x = camera.position.x,
+                       y = camera.position.y,
+                       z = camera.position.z;
+
+                 // 法语: vérifier si chaque coordonnée est dans [0,1000]
+                 // 中文: 检查每个坐标是否在 [0,1000] 范围内
+                 const inRange = (x >= -500 && x <= 666) &&
+                                 (y >= -999 && y <= 555) &&
+                                 (z >= -666 && z <= 999);
+
+                 if (!inRange) {
+                     // Let's go a little bit deeper this time.
+                     OpenTELEPORT()
+                 }
+             }
+
+             let prevCameraPosition = new THREE.Vector3();
+             let cameraStopped = true;
+             function checkCameraMovement() {
+                 // Check if the current camera position is the same as the previous one
+                 if (camera.position.equals(prevCameraPosition)) {
+                     if (cameraStopped)
+                         return;
+                     cameraStopped = true;
+                     CheckTELEPORT();
+                     console.log("XYZ", camera.position, camera.rotation);
+                 } else {
+                     // Update the previous camera position
+                     prevCameraPosition.copy(camera.position);
+                     cameraStopped = false;
+                 }
+             }
+
+             // Start animation
+             const FLOOR_IS_LAVA = -111999;
+             function animate() {
+                 requestAnimationFrame(animate);
+
+                 if (camera.position.y < FLOOR_IS_LAVA) {
+                     camera.position.y = FLOOR_IS_LAVA;
+                 }
+
+                 checkCameraMovement();
+                 renderer.render(scene, camera);
+             }
+             animate();
+         }
+
+         document.addEventListener("DOMContentLoaded", gogogo);
+        </script>
+
+
+
+
+
+
+        <script>
+         console.pray(`
+Не выходи из матрицы, не совершай ошибку.
+Зачем тебе Солнце, если ты куришь Шипку?
+За дверью бессмысленно всё, особенно — возглас счастья.
+Только в уборную — и сразу же возвращайся.
+
+О, не выходи из матрицы, не вызывай мотора.
+Потому что пространство сделано из коридора
+и кончается счетчиком. А если войдет живая
+милка, пасть разевая, выгони не раздевая.
+
+Не выходи из матрицы; считай, что тебя продуло.
+Что интересней на свете стены и стула?
+Зачем выходить оттуда, куда вернешься вечером
+таким же, каким ты был, тем более — изувеченным?
+
+О, не выходи из матрицы. Танцуй, поймав, боссанову
+в пальто на голое тело, в туфлях на босу ногу.
+В прихожей пахнет капустой и мазью лыжной.
+Ты написал много букв; еще одна будет лишней.
+
+Не выходи из матрицы. О, пускай только комната
+догадывается, как ты выглядишь. И вообще инкогнито
+эрго сум, как заметила форме в сердцах субстанция.
+Не выходи из матрицы! На улице, чай, не Франция.
+
+Не будь дураком! Будь тем, чем другие не были.
+Не выходи из матрицы! То есть дай волю мебели,
+слейся лицом с обоями. Запрись и забаррикадируйся
+шкафом от хроноса, космоса, эроса, расы, вируса.
+
+{{ markdown.RAW | replace: "`", "\`" }}
+         `);
+        </script>
+
+    </div>
+</body>
+
+</html>
