@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400&display=swap');
+
+.singularity {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 100vh;
+    min-height: 100svh;
+    box-sizing: border-box;
+
+    padding: 5vh 6vw;
+
+    background: linear-gradient(
+        90deg,
+        rgba(5, 12, 24, 0.72) 0%,
+        rgba(5, 12, 24, 0.55) 32%,
+        rgba(5, 12, 24, 0.20) 50%,
+        transparent 67%
+    );
+
+    color: #dce5f0;
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(15px, 1.1vw, 19px);
+    font-weight: 300;
+    line-height: 1.7;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.singularity-content {
+    width: 40vw;
+    max-width: 620px;
+
+    animation: singularity-appear 3s ease-out both;
+}
+
+.singularity h1,
+.singularity h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    color: #f4f7fc;
+    text-wrap: balance;
+}
+
+.singularity h1 {
+    margin: 0 0 0.5em;
+    font-size: clamp(38px, 3.5vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+}
+
+.singularity h2 {
+    margin: 0.7em 0;
+    font-size: clamp(26px, 2vw, 38px);
+    line-height: 1.2;
+}
+
+.singularity p {
+    margin: 0 0 1em;
+    text-wrap: pretty;
+}
+
+.singularity .intro {
+    font-size: 1.12em;
+    color: #edf2fa;
+}
+
+.singularity .forever {
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 0.025em;
+}
+
+.singularity .contact {
+    display: inline-block;
+
+    color: #eac28e;
+    font-size: 0.92em;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    text-decoration: none;
+
+    border-bottom: 1px solid rgba(234, 194, 142, 0.35);
+
+    transition:
+        color 0.4s ease,
+        border-color 0.4s ease,
+        text-shadow 0.4s ease;
+}
+
+.singularity .contact:hover,
+.singularity .contact:focus-visible {
+    color: #ffe2b5;
+    border-color: #ffe2b5;
+    text-shadow: 0 0 16px rgba(255, 191, 112, 0.6);
+}
+
+@keyframes singularity-appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 850px) {
+    .singularity {
+        padding: 8vh 7vw;
+        background: linear-gradient(
+            90deg,
+            rgba(5, 12, 24, 0.78),
+            rgba(5, 12, 24, 0.48)
+        );
+    }
+
+    .singularity-content {
+        width: 100%;
+        max-width: 560px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .singularity-content {
+        animation: none;
+    }
+}
