@@ -78,7 +78,7 @@ function ShabbatTV(scene, book) {
 
         scene.add(screen);
 
-        return screen;
+        return Promise.resolve(screen);
     }
 
     // If video metadata is already loaded, setup immediately
