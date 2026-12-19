@@ -196,7 +196,7 @@
 
          // init
          const urlParams = new URLSearchParams(window.location.search);
-         showLoading('#178587', '#FFF', '{{ markdown.yaml.loadingText | default: "Загрузка..." }}');
+         showLoading('#373442', '#FFF', '{{ markdown.yaml.loadingText | default: "Загрузка..." }}');
 
          // Create a scene
          const scene = new THREE.Scene();
@@ -211,7 +211,7 @@
             called 'night'. And there was evening, and there was
             morning the first day.
           */
-         scene.background = new THREE.Color( 0x178587 );
+         scene.background = new THREE.Color( 0x373442 );
 
          // Create a camera
          const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 55000);
@@ -307,10 +307,10 @@
              scene.add(hemiLight);
 
              // Create a blue skybox
-             const skyGeometry = new THREE.BoxGeometry(40, 22, 50);
+             const skyGeometry = new THREE.BoxGeometry(30000, 30000, 30000);
              const skyMaterial = new THREE.MeshBasicMaterial({ color: 0x373442, side: THREE.BackSide });
              const sky = new THREE.Mesh(skyGeometry, skyMaterial);
-             sky.position.set(0, 4, 0);
+             sky.position.set(0, 0, 0);
              scene.add(sky);
 
              /* Then God said,
