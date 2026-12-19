@@ -1,12 +1,14 @@
 ---
 Title: "Любовь идёт по проводам"
 Author: Ivan Yelizariev
-Description: "التمثال الذي تعرفه كتمثال الحرية كان في الأصل فكرة فرنسية لنصبه عند مدخل قناة السويس الفنان الفرنسي بارتولدي أراد أن يكون التمثال رمزا لـ 🦋مصر تحمل النور لآسيا🦋 ، لكنه لم يجد تمويلا كافيا لهذا المشروع لاحقا، قررت فرنسا أن تهدي التمثال للولايات المتحدة ليصبح رمزا للحرية والديمقراطية"
+Header: <span class="magic">Общество</span> <span class="supermagic">с Ограниченной Ответственностью </span>
+
+Description: "АйТи-Проекты"
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
 ShabbatTV: https://yelizariev.github.io/Next-Slide-Please.html
 Icon: https://yelizariev.github.io/favicon.ico
-TheMessage: <small>🍇</small>🧕 <span class="supermagic">حجابِ ستاره‌ای</span> <span class="magic">این بوسه‌ای از قصه‌هاست</span> <sub>💜</sub>💜<sup>💜</sup>
+Footer: <span class="supermagic">представляют...</span>
 ---
 
 # **The Street Magician’s Dream**  

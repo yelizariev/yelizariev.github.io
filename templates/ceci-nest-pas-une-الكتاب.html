@@ -76,9 +76,15 @@
 
         <div class="odoo" style="z-index:777">
             <footer style="background-color:#1A1C24;color:#FFF;text-align:center;padding:1em;">
+{% if markdown.yaml.Header %}
+                   {{ markdown.yaml.Header }}
+{% else %}
                 Make our <em>secret</em> dream come<br/>
                 <span class="magic">TRUE</span> 😍
                 <span class="supermagic">ABSOLUTELY FREE</span>
+{% endif %}
+
+
             </footer>
             <div id="sky" class="magic">{{ markdown.yaml.Description }}</div>
             <script>
@@ -91,8 +97,8 @@
              }
             </script>
             <header style="background-color:#1A1C24;color:#FFF;text-align:center;padding:1em;position:absolute;bottom:0;left:0;right:0;">
-{% if markdown.yaml.TheMessage %}
-                   {{ markdown.yaml.TheMessage }}
+{% if markdown.yaml.Footer %}
+                   {{ markdown.yaml.Fotter }}
 {% else %}
                 <span class="magic">
                     <em>You need to activate this code, my friend.</em>
