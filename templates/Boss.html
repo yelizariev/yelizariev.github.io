@@ -478,11 +478,9 @@
                        y = camera.position.y,
                        z = camera.position.z;
 
-                 // 法语: vérifier si chaque coordonnée est dans [0,1000]
-                 // 中文: 检查每个坐标是否在 [0,1000] 范围内
-                 const inRange = (x >= -500 && x <= 666) &&
-                                 (y >= -999 && y <= 555) &&
-                                 (z >= -666 && z <= 999);
+                 const inRange = (x >= -1500 && x <= 1666) &&
+                                 (y >= -1999 && y <= 1555) &&
+                                 (z >= -1666 && z <= 1999);
 
                  if (!inRange) {
                      // Let's go a little bit deeper this time.
