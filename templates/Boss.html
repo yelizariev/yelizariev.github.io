@@ -466,14 +466,11 @@
                      model.position.set(5, -140, 380);
                      scene.add(model);
 
-                     /*
-                     const boxGeometry = new THREE.BoxGeometry(35, 30, 40); // x40
+                     const boxGeometry = new THREE.BoxGeometry(35*40, 22*40, 44*40); // x40
                      const boxMaterial = new THREE.MeshBasicMaterial({ color: 0x373442, side: THREE.DoubleSide });
                      const box = new THREE.Mesh(boxGeometry, boxMaterial);
-                     box.position.set(0, 0, -10); // x40 + position
+                     box.position.set(3*40 + 5, 4*40 - 140, -5*40 + 380); // x40 + position
                      scene.add(box);
-
-                     */
 
                      // Load Retro PC
                      (new GLTFLoader()).load(
