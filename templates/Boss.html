@@ -374,6 +374,13 @@
                                  model.position.set(4.4, -0.5, -0.3)
                                  scene.add(model);
                                  resolve();
+
+                                 // disable rendering optimization
+                                 scene.traverse(obj => {
+                                     if (obj.isMesh) {
+                                         obj.frustumCulled = false;
+                                     }
+                                 });
                              },
                              undefined,
                              (error) => reject(error)
