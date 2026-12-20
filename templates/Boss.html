@@ -374,13 +374,6 @@
                                  model.position.set(4.4, -0.5, -0.3)
                                  scene.add(model);
                                  resolve();
-
-                                 // disable rendering optimization
-                                 scene.traverse(obj => {
-                                     if (obj.isMesh) {
-                                         obj.frustumCulled = false;
-                                     }
-                                 });
                              },
                              undefined,
                              (error) => reject(error)
@@ -421,6 +414,18 @@
                              model.scale.set( scale, scale, scale );
                              model.rotation.y = Math.PI / 2;
                              model.position.set(2.5, -5.2, -0.8);
+                             model.traverse(obj => {
+                                 if (!obj.isMesh) return;
+
+                                 for (const mat of [obj.material].flat()) {
+                                     mat.transparent = false;
+                                     mat.opacity = 1;
+                                     mat.depthWrite = true;
+                                     mat.depthTest = true;
+                                     mat.side = THREE.DoubleSide;
+                                     mat.needsUpdate = true;
+                                 }
+                             });
                              scene.add(model);
                              PravdaTV(scene, OfficePaintings, OfficeFrames);
                              resolve(model);
