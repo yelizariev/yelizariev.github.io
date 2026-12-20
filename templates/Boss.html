@@ -428,10 +428,10 @@
                              });
                              scene.add(model);
                              PravdaTV(scene, OfficePaintings, OfficeFrames);
-                             const boxGeometry = new THREE.BoxGeometry(40, 40, 40);
+                             const boxGeometry = new THREE.BoxGeometry(35, 30, 40);
                              const boxMaterial = new THREE.MeshBasicMaterial({ color: 0x373442, side: THREE.DoubleSide });
                              const box = new THREE.Mesh(boxGeometry, boxMaterial);
-                             box.position.set(0, 0, 0);
+                             box.position.set(0, 0, -10);
                              scene.add(box);
 
                              resolve(model);
