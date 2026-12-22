@@ -477,6 +477,7 @@ personal importance.
 You may even have a remarkably convincing explanation for his behaviour.
 
 But did you have access to the processes that produced his intentions in the
+first place.
 
 Did you author the desire that preceded the decision?
 
