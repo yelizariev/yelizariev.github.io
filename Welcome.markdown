@@ -570,8 +570,8 @@ moral reconstruction.
 
 Himself.
 
-For decades, the analytical department of his personality had maintained a
-curious distinction between the human being who actually existed and the human
+For nearly a decade, the analytical department of his personality had maintained
+a curious distinction between the human being who actually existed and the human
 being on whose behalf all its activities were supposedly conducted.
 
 The former was the subject of continuous investigation.
