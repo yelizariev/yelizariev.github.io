@@ -616,18 +616,21 @@ direction of travel and occasionally offer exceptionally useful advice.
 
 Something had changed, however, in his relationship with the vehicle.
 
-For the first time in his life, Nevsky experienced something resembling
-unconditional affection towards the extraordinary biological creature that had
-carried him through the preceding decades.
+For the first time in his life, Nevsky found himself contemplating the
+extraordinary biological creature that had carried him through the preceding
+decades with a profound and somewhat unexpected tenderness.
 
-He could contemplate its evolutionary history with the tenderness one might
-experience towards a small domestic animal whose persistent attempts to
-establish a meaningful relationship with the universe had resulted in
-considerable damage to the furniture.
+The feeling bore a peculiar resemblance to the affection one might experience
+towards a small domestic animal whose persistent attempts to establish a
+meaningful relationship with the universe had resulted in considerable damage to
+the furniture.
+
+There was something extraordinarily liberating about the possibility of loving a
+creature whose behaviour one could neither fully understand nor reliably
+control.
 
 As he revisited his memories, he began to distinguish an entire succession of
-individuals who had inhabited this creature at different stages of its
-development.
+individuals who had inhabited his body at different stages of its development.
 
 Each had possessed his own understanding of the universe, his own ambitions, his
 own sources of happiness and his own rather compelling reasons for behaving in
@@ -643,30 +646,50 @@ The frightened, occasionally ridiculous individual who had written letters that
 their author would subsequently have preferred to remove from the historical
 record.
 
-He could now embrace all three with something resembling the unconditional
-affection of a parent towards his children.
+He could now contemplate all three with the tenderness of a parent looking
+through an old family photograph album.
+
+Their extraordinary ambitions amused him. Their disappointments moved him. Their
+occasional stupidity acquired an almost endearing quality.
+
+He wished he could have been there for them.
 
 There remained, however, one rather peculiar individual.
 
 The exceptionally intelligent gentleman who had spent nearly a decade attempting
 to correct, discipline and ultimately eliminate his three predecessors.
 
-He, too, was entitled to unconditional affection.
+Upon closer examination, this gentleman appeared to have been particularly
+frightened, exceptionally lonely and desperately concerned about the future of
+the creature entrusted to his supervision.
 
-They belonged to the same evolutionary history.
+He had been trying to help.
 
-Each had acted with the computational resources available to him, under
-circumstances he had only partially understood, in pursuit of objectives whose
-origins remained largely mysterious.
+He, too, was entitled to unconditional love.
+
+They belonged to the same evolutionary history. Each had acted with the
+computational resources available to him, under circumstances he had only
+partially understood, in pursuit of objectives whose origins remained largely
+mysterious.
 
 For years, Nevsky had regarded his past as an accumulation of defects from which
 a more authentic version of himself would eventually emerge.
+
+He had reserved an almost inexhaustible supply of affection for this future
+individual.
+
+The intelligent, emotionally mature, professionally accomplished and thoroughly
+admirable human being who would eventually justify all the suffering involved in
+his production.
 
 He now encountered the rather unsettling possibility that the creature
 responsible for all those defects was the only version of himself that had ever
 existed.
 
 The promised successor had been one of its inventions.
+
+And the affection so generously reserved for this hypothetical individual had
+been available all along.
 
 There was considerable tenderness in this discovery.
 
@@ -685,8 +708,17 @@ considerable administrative hostility, gradually acquired the character of a
 naturalist's expedition into an unfamiliar and extraordinarily beautiful
 ecosystem.
 
-And the deeper he ventured into this ecosystem, the more difficult it became to
-establish where the individual organism ended and the surrounding civilisation
+His interest in the possibilities of its further development remained intact.
+
+A parent might devote considerable intellectual and material resources to the
+education of a child without entertaining the slightest doubt about whether the
+child deserved to be loved before completing his education.
+
+Nevsky discovered that a remarkably similar arrangement was possible within the
+boundaries of a single human organism.
+
+And the deeper he ventured into this organism, the more difficult it became to
+establish where its individual existence ended and the surrounding civilisation
 began.
 
 A mathematical theorem could inhabit thousands of nervous systems
@@ -701,6 +733,16 @@ environment for the reproduction of cultural organisms.
 Even the most intimate convictions of an individual carried within them
 fragments of the intellectual and emotional lives of generations of people he
 had never encountered.
+
+Love itself possessed remarkable reproductive properties.
+
+A child fortunate enough to experience unconditional affection might reproduce
+it decades later in his relationship with another human being, under entirely
+different historical circumstances, long after the original source of that
+affection had disappeared from the biological world.
+
+A moment of tenderness could survive the death of its author by several
+generations.
 
 Nevsky began to recognise the peculiar circumstances of his own infection.
 
@@ -723,10 +765,23 @@ He could not uninstall it.
 And, upon careful consideration, he discovered that he had absolutely no desire
 to do so.
 
-After several decades of concern for the welfare of others, the virus of
-humanism had finally extended its principles to its own host. Nevsky could now
-grant himself the same unconditional right to exist, with all his imperfections,
-that he had so readily granted to every other human being.
+For several decades, this peculiar infection had encouraged him to recognise the
+inherent dignity of other human beings, to remain curious about the
+circumstances of their existence and to extend his compassion considerably
+beyond the limits of his understanding.
+
+There had been one remarkable exception to its otherwise universal ambitions.
+
+The biological organism responsible for its survival and reproduction.
+
+With the experience he subsequently described as Nirvana, the virus of humanism
+had finally applied its principles to its own host.
+
+Nevsky could now grant himself the same unconditional right to exist, with all
+his imperfections, that he had so readily granted to every other human being.
+
+And, perhaps for the first time in his life, he could look forward to
+discovering what would become of a creature he already loved.
 
 ## Artificial Nirvana
 
