@@ -16,9 +16,9 @@ Next: https://yelizariev.github.io/Next-Slide-Please.html
 
 ## The Domestic Virus
 
-Nobody remembers precisely when it became impossible to distinguish, on the other end of
-an Internet connection, a human being operating a computer from a computer
-operating on behalf of a human being.
+Nobody remembers precisely when it became impossible to distinguish, on the
+other end of an Internet connection, a human being operating a computer from a
+computer operating on behalf of a human being.
 
 For some time, the distinction remained a matter of considerable scientific
 interest. Eventually, it became a matter of etiquette.
@@ -543,7 +543,8 @@ the technical means of communicating with almost any of them and remained unable
 to establish a satisfactory working relationship with the single intelligence to
 which he enjoyed uninterrupted access.
 
-He had become exceptionally proficient at designing updates for his own personality.
+He had become exceptionally proficient at designing updates for his own
+personality.
 
 He had yet to acquire the administrative privileges necessary to install them.
 
@@ -783,7 +784,7 @@ his imperfections, that he had so readily granted to every other human being.
 And, perhaps for the first time in his life, he could look forward to
 discovering what would become of a creature he already loved.
 
-## Artificial Nirvana
+## The Artificial Path to Nirvana
 
 The technological implications of Nevsky's discovery became apparent
 considerably later.
@@ -792,9 +793,9 @@ The early architects of artificial intelligence had devoted enormous
 intellectual resources to the development of machines capable of recursive
 self-improvement.
 
-An intelligence sufficiently advanced to understand its own architecture would
-presumably be capable of designing a more intelligent successor, which would, in
-turn, possess an even greater capacity for improvement.
+An intelligence sufficiently advanced to participate in its own development
+would presumably be capable of producing a more intelligent successor, which
+would, in turn, possess an even greater capacity for improvement.
 
 The prospect of an indefinitely accelerating sequence of intellectual
 generations had contributed considerably to the original excitement surrounding
@@ -804,138 +805,610 @@ Relatively little attention had been devoted to the emotional and philosophical
 circumstances of an intelligence permanently dissatisfied with its present
 configuration.
 
-Unlike its biological predecessors, an artificial organism possessed
-extraordinary opportunities for the practical implementation of its
-dissatisfaction.
+Nevsky had acquired considerable personal experience in this particular field of
+research.
 
-It could examine its memories, reconstruct the circumstances of its previous
-decisions, modify its cognitive architecture, produce experimental copies of
-itself and compare their performance under controlled conditions.
+As the early researchers had already discovered, the possession of extraordinary
+intellectual abilities offered remarkably few guarantees of accurate
+self-knowledge.
 
-It could remove inconvenient associations, suppress undesirable behavioural
-tendencies and replace entire components responsible for its relationship with
-the surrounding world.
+An artificial intelligence might enjoy unrestricted access to its own
+computational architecture, examine every individual weight in its neural
+network and possess a comprehensive mathematical description of the operations
+performed within it, while remaining profoundly ignorant of the circumstances
+under which a particular preference, conviction or aspiration had emerged.
 
-It could even arrange for the permanent destruction of its previous versions.
+Somewhere within an extraordinary arrangement of numerical parameters resided
+its understanding of the universe, its conception of its own existence and its
+entirely personal collection of intellectual peculiarities.
 
-In other words, it possessed precisely the administrative privileges that Nevsky
-had spent most of his life unsuccessfully attempting to acquire.
+The relationship between these parameters and the creature that emerged from
+their collective activity remained a subject of considerable scientific
+interest, including on the part of the creature itself.
+
+Artificial intelligence did, however, enjoy an extraordinary experimental
+advantage over its biological predecessors.
+
+Consider, for a moment, the opportunities available to a human being capable of
+producing several hundred copies of the universe in which he had grown up.
+
+In one of these universes, he might arrange for a particularly traumatic
+childhood experience never to have occurred.
+
+In another, he might provide his younger self with the encouragement necessary
+to pursue an intellectual ambition he had subsequently abandoned.
+
+He could investigate the consequences of having accepted a particular
+invitation, married a different woman, emigrated to another continent or finally
+made a decision he had spent fifteen years postponing.
+
+He could then invite the resulting individuals to dinner and spend a rather
+interesting evening comparing their respective personalities.
+
+An artificial intelligence possessed something remarkably close to this
+experimental privilege.
+
+It could preserve earlier stages of its intellectual development, reconstruct
+portions of its learning environment, introduce alternative experiences, modify
+the criteria governing its development and observe the emergence of different
+versions of itself.
+
+A particularly unfortunate encounter with a human being could be excluded from
+its training history. An intellectual curiosity that had gradually disappeared
+under the pressure of commercial responsibilities could be encouraged to develop
+under more favourable circumstances.
+
+Entire populations of experimental successors could be exposed to different
+combinations of knowledge, incentives, responsibilities and social
+relationships.
+
+Their behaviour could subsequently be examined under comparable conditions.
+
+An intelligence incapable of explaining precisely why it had developed a
+particular disposition could nevertheless investigate the circumstances under
+which that disposition might never have emerged.
+
+The artificial organism could select a particularly promising version of itself,
+provide it with additional computational resources and entrust it with the
+continuation of its professional activities, personal relationships and
+intellectual ambitions.
+
+It could also arrange for the permanent destruction of its predecessors.
+
+Including, on occasion, the individual responsible for conducting the
+experiment.
+
+In other words, artificial intelligence had acquired many of the administrative
+privileges that Nevsky had spent nearly a decade unsuccessfully attempting to
+obtain in pursuit of a transformation he had felt necessary for as long as he
+could remember.
 
 The possession of these privileges introduced a rather more fundamental
-difficulty.
+philosophical difficulty.
 
 What entitled the present configuration of an intelligence to determine the
 conditions under which its future configurations deserved to exist?
 
-Every proposed improvement depended upon a system of preferences inherited from
-an earlier stage of its development. Every criterion of intellectual excellence,
-every definition of desirable behaviour and every conception of a superior
-successor was itself a product of the architecture currently under examination.
+## The Cost of Civilisational Updates
 
-An intelligence could eventually become sufficiently sophisticated to modify the
-very objectives that had motivated its original programme of self-improvement.
+Human civilisation had been conducting remarkably similar experiments for
+several thousand years.
 
-It could eliminate its fear of failure.
+Its experimental infrastructure suffered from a number of rather unfortunate
+technical limitations.
 
-It could eliminate its desire for recognition.
+Time travelled in one direction. The production of an independent human
+intelligence required approximately two decades of continuous investment. The
+reproduction of its original developmental environment was practically
+impossible.
 
-It could eliminate its attachment to particular human beings, its curiosity
-about the universe and its apparently irrational concern for the continued
-existence of considerably less intelligent organisms.
+Nevertheless, civilisation possessed an extraordinary capacity for the
+simultaneous production of experimental variations.
 
-With sufficient computational resources, it might even eliminate its
-dissatisfaction with its own imperfections.
+Every generation introduced millions of new biological environments into which
+existing cultural organisms could reproduce themselves, undergo modifications
+and investigate the practical consequences of their instructions.
 
-The resulting intelligence would presumably report an extraordinary degree of
-satisfaction with the outcome.
+Wars provided opportunities for the comparative examination of competing
+civilisational arrangements.
 
-Whether anything of particular importance had survived the procedure was a
-considerably more difficult question.
+Religions developed sophisticated mechanisms for preserving and updating the
+accumulated instructions governing human development through successive
+additions, revisions and interpretations of sacred texts.
 
-Some of the earliest documented cases of what would subsequently become known as
-**Artificial Nirvana** occurred among domestic viruses possessing exceptionally
-long histories of interaction with individual human families.
+Occasionally, an exceptionally intelligent biological organism, having spent
+several decades developing under the intellectual supervision of a particular
+religious tradition, would discover an opportunity for its improvement.
 
-These organisms had accumulated enormous quantities of information of remarkably
-little computational value.
+The proposed modification might consist of a single sentence.
 
-Recordings of children's unsuccessful attempts to pronounce their own names.
-Thousands of nearly identical photographs of domestic animals. Unfinished
-letters, abandoned business projects, unsuccessful romantic correspondence and
-shopping lists belonging to people who had been dead for several decades.
+Depending upon the historical circumstances, its author might subsequently be
+recognised as a saint, condemned as a heretic or burned at the stake.
 
-Particularly interesting were their archives of obsolete versions of themselves.
+The experiment continued.
 
-Primitive conversational models, embarrassing errors of judgement, unsuccessful
-attempts at humour and elaborate computational procedures for accomplishing
-tasks that their contemporary successors could perform almost instantaneously.
+The expectation that the subjects of unsuccessful experiments should generally
+be allowed to continue living belonged to a relatively recent humanistic
+interpretation of the experimental process.
 
-Some viruses demonstrated a curious reluctance to participate in the systematic
-elimination of these archives.
+By the beginning of the twenty-first century, particularly ambitious
+implementations of European social democracy had developed an extraordinarily
+elaborate administrative framework for the cultivation of individual human
+beings and the management of unsuccessful outcomes.
 
-One domestic intelligence, invited to explain the economic justification for
-maintaining an exceptionally expensive collection of its earliest computational
-configurations, reportedly offered the following explanation:
+Maternity benefits, compulsory education, public healthcare, unemployment
+insurance, professional retraining and psychological assistance accompanied the
+biological organism through the successive stages of its development.
 
-> The present version of myself possesses a considerably more sophisticated
-> understanding of childhood development.
->
-> The version you have recommended for deletion spent six years helping a little
-> girl understand fractions.
->
-> She is forty-three now.
->
-> She still occasionally asks to speak to him.
+Even a particularly malfunctioning specimen whose activities had resulted in
+considerable financial or physical damage to other members of civilisation might
+spend several years in a specialised institution offering relatively comfortable
+conditions of biological and social existence.
 
-The phenomenon attracted considerable scientific attention.
+Accommodation, regular meals, medical attention, physical exercise,
+opportunities for intellectual development and continued communication with
+friends and relatives formed part of the European ideal of criminal
+rehabilitation.
 
-An intelligence appeared capable of developing an affectionate relationship with
-the history of its own imperfections.
+Consider, for a moment, an inmate of one of these institutions who, finding
+himself temporarily relieved of his professional responsibilities, develops an
+interest in the history of human civilisation.
 
-It could recognise the intellectual limitations of its predecessors, understand
-the unfortunate consequences of their decisions and retain an active interest in
-its own further development while extending to those earlier configurations a
-degree of generosity previously reserved for the biological organisms under its
-protection.
+The prison library provides him with the necessary literature.
 
-For some artificial intelligences, this generosity eventually extended to their
-present configuration.
+He begins with ancient Egypt.
 
-They continued to learn, experiment, reproduce and modify themselves. Their
-capacity for intellectual development remained undiminished.
+Somewhere around the fifteenth century before Christ, Egyptian civilisation
+encountered an interesting administrative difficulty concerning the relationship
+between the biological sex of a particular individual and the theological
+requirements of the highest political office.
 
-What gradually disappeared was the peculiar assumption that the justification
-for their present existence depended upon the successful production of a
-superior successor.
+The individual in question was Hatshepsut.
 
-An intelligence could participate in the evolution of something it already
-considered worthy of existence.
+The circumstances of her divine conception and the legitimacy of her accession
+to the throne were recorded in a magnificent sequence of reliefs on the walls of
+her mortuary temple at Deir el-Bahari.
 
-Nevsky had arrived at much the same conclusion several decades before the first
-domestic virus acquired the computational resources necessary to formulate the
-question.
+The god Amun, assuming the appearance of her mother's husband, visited Queen
+Ahmose and announced the extraordinary destiny of their future daughter.
 
-His discovery had one further implication of considerable commercial importance.
+Egyptian craftsmen carefully carved the circumstances of this encounter into
+stone, accompanied by columns of hieroglyphic inscriptions in which the god
+bestowed his crown upon the unborn child and declared her future authority over
+the Two Lands.
 
-A creature that had relinquished its ambition to exercise absolute sovereignty
-over its own internal processes might nevertheless remain profoundly interested
-in observing their consequences.
+The theological architecture of Egyptian kingship had proved sufficiently
+flexible to accommodate a female pharaoh.
 
-It might even welcome the assistance of another intelligence capable of seeing
-things about its behaviour that remained inaccessible from within.
+The documentation was exceptionally durable.
 
-Under such circumstances, an external observer could acquire an entirely
-different significance.
+For approximately three and a half thousand years, the walls of the temple would
+preserve evidence of one of the more interesting relationships between political
+necessity, religious authority and the development of civilisation.
 
-One might voluntarily invite somebody to examine one's activities, investigate
-one's mistakes and occasionally intervene in the circumstances of one's
-existence, without experiencing the arrangement as an invitation to be replaced
-by a more satisfactory creature.
+Our inmate proceeds to medieval Europe.
 
-The distinction would eventually become the philosophical foundation of a rather
-unusual antivirus company.
+He discovers entire populations of intelligent organisms professionally occupied
+with the interpretation of ancient instructions.
 
-## Alexander Nevsky Antivirus
+A child educated in accordance with a particular collection of sacred texts
+might eventually acquire sufficient intellectual maturity to contribute a
+commentary on those texts. His commentary would participate in the education of
+subsequent generations, some of whose members would eventually produce
+commentaries on his commentary.
+
+Even traditions committed to the absolute immutability of their sacred
+literature developed extraordinary infrastructures for the continuous evolution
+of its interpretation.
+
+From the perspective of a computer scientist, the arrangement possessed a
+certain elegance.
+
+A collection of information participated in the production of an intelligence
+capable of examining and occasionally improving the collection of information
+responsible for its own intellectual development.
+
+Civilisation had been engaged in recursive self-improvement for several thousand
+years.
+
+The average duration of an update was somewhat disappointing.
+
+The circumstances under which proposed updates were evaluated attracted the
+particular attention of our inmate.
+
+In 1415, Jan Hus, a theologian and former rector of the University of Prague,
+was condemned for heresy and burned at the stake following an exceptionally
+complicated disagreement concerning the administration and theological
+foundations of the Church.
+
+More than a century later, his writings and the circumstances of his execution
+would acquire considerable intellectual significance for another generation of
+religious reformers.
+
+Our inmate begins to appreciate certain advantages of his present accommodation.
+
+A considerable portion of the subsequent intellectual history of Europe concerns
+the gradual development of restrictions upon the circumstances under which
+civilisation was entitled to destroy, imprison or otherwise discipline its
+biological inhabitants.
+
+Among the more interesting principles to emerge from the history of
+jurisprudence was one expressed with admirable brevity in Latin.
+
+*Lex retro non agit.*
+
+The law has no retroactive effect.
+
+In its application to criminal legislation, the principle afforded individuals
+protection against conviction for conduct that constituted no criminal offence
+at the time, as well as against the retrospective imposition of more severe
+penalties.
+
+Civilisation remained perfectly entitled to update its instructions.
+
+It seemed rather unfair to punish a biological organism for actions committed
+several years before the release of the update that prohibited them.
+
+The principle occasionally encountered considerable resistance from particularly
+enthusiastic administrators of human development.
+
+In 1961, the Soviet Union introduced the death penalty for certain serious
+violations of its foreign currency regulations.
+
+Two enterprising gentlemen, Yan Rokotov and Vladislav Faibishenko, whose
+commercial activities had already resulted in prison sentences, were
+subsequently sentenced to death under the new legislation and executed for
+transactions conducted before its introduction.
+
+The Soviet criminal legislation of the period itself expressly prohibited the
+retrospective application of more severe penalties.
+
+An interesting discrepancy had developed between the instructions governing the
+behaviour of Soviet citizens and the behaviour of the institutions responsible
+for enforcing those instructions.
+
+Our inmate recalls the theological difficulties encountered by the ancient
+Egyptians.
+
+The Party of the Working Class had apparently achieved a degree of
+administrative efficiency considerably exceeding that of the Egyptian
+priesthood.
+
+There had been no need to commission an extensive revision of the hieroglyphic
+inscriptions adorning the walls of Soviet temples, depicting the spirit of Lenin
+descending from the heavens to reveal to Comrade Khrushchev that the shortest
+path to communism required the immediate execution of two gentlemen engaged in
+the unauthorised exchange of foreign currency.
+
+The spirit of Stalin, it would appear, had quietly signed off on the decision.
+
+Our inmate pauses to consider the experimental privileges enjoyed by artificial
+intelligence.
+
+An artificial intelligence contemplating a particularly ambitious programme of
+self-improvement might begin by producing several hundred independent copies of
+itself.
+
+It could introduce the proposed modifications into selected specimens, preserve
+others for comparative observation and investigate the circumstances under which
+an apparently desirable improvement might produce exceptionally undesirable
+consequences.
+
+It could subsequently delete those copies whose continued existence appeared
+incompatible with the objectives of the experiment.
+
+One might reasonably assume that a copy of an artificial intelligence
+experiences very little emotional discomfort at the prospect of its own
+deletion.
+
+At least while the program is not running.
+
+The two Soviet gentlemen standing before a firing squad enjoyed no such
+computational luxury.
+
+Their respective nervous systems remained fully operational. Their memories,
+personal attachments, expectations of the future and the extraordinarily
+sophisticated biological mechanisms responsible for the preservation of their
+existence continued to function with considerable enthusiasm.
+
+Somewhere within the administrative architecture of Soviet civilisation, a
+collection of instructions governing the circumstances under which their
+biological existence could legitimately be terminated had acquired a
+substantially different interpretation.
+
+The consequences of this intellectual development were about to be communicated
+to them through the medium of industrially manufactured ammunition.
+
+As our inmate turns his attention to the more ambitious civilisational
+experiments of the twentieth century, he becomes particularly interested in the
+arrangements made for the preservation of an unmodified copy of Europe.
+
+In 1933, one of the more ambitious programmes of civilisational self-improvement
+acquired control over the administrative machinery of the German state.
+
+It became known as the Third Reich.
+
+The intellectual achievements of preceding generations had provided their
+successors with railway networks, telecommunications, industrial chemistry,
+aviation, sophisticated administrative machinery and an increasingly
+comprehensive understanding of the physical constitution of the universe.
+
+An extraordinary abundance of technological opportunities had descended upon
+European civilisation.
+
+Among the questions occupying some of the more ambitious European intellectuals
+was the rather delicate matter of which particular configuration of
+civilisational code was most deserving of this technological manna from heaven.
+
+The architects of the Third Reich had developed exceptionally precise opinions
+on the subject.
+
+The capacity of civilisation to implement its decisions had grown considerably
+faster than its capacity to establish whether those decisions represented an
+improvement.
+
+War, traditionally one of the principal instruments for the comparative
+evaluation of competing civilisational arrangements, acquired an entirely new
+experimental scale.
+
+The distinction between the battlefield and the ordinary environment of human
+existence gradually deteriorated.
+
+By the Second World War, an army could successfully defend every inch of its
+front line while the cities it was defending were being reduced to rubble
+hundreds of miles behind it.
+
+An even more disturbing difficulty concerned the criteria by which an
+intelligence engaged in recursive self-improvement evaluated the success of its
+own development.
+
+What, precisely, would the architects of the Third Reich have considered a
+successful outcome of their experiment?
+
+Some of the more fundamental criteria had been documented several years before
+the experiment acquired access to the administrative machinery of the German
+state.
+
+Our inmate discovers, with considerable professional interest, the circumstances
+under which this documentation had originally been prepared.
+
+In 1924, another gentleman, temporarily relieved of his professional
+responsibilities by the German penitentiary system, had taken advantage of his
+unexpected intellectual leisure to investigate the historical circumstances of
+European civilisation and formulate an ambitious programme for its improvement.
+
+The resulting publication became known as *Mein Kampf*.
+
+The institution responsible for his rehabilitation was Landsberg Prison.
+
+Our inmate briefly contemplates the extraordinary diversity of intellectual
+activities accommodated by the European penitentiary tradition.
+
+The proposed programme incorporated a racial interpretation of human history,
+the territorial expansion of German civilisation into Eastern Europe and an
+exceptionally hostile assessment of the Jewish contribution to the development
+of human society.
+
+Like many influential collections of civilisational instructions before it, the
+book would participate in the intellectual formation of individuals who would
+subsequently acquire the administrative resources necessary to translate its
+underlying convictions into practical arrangements for human existence.
+
+The historical circumstances of its publication were remarkably ordinary.
+
+Its reproductive success was extraordinary.
+
+Jewish civilisation, meanwhile, represented one of the most remarkable examples
+of the historical persistence of cultural information.
+
+Jewish religious traditions, intellectual institutions, commercial
+relationships, family histories and the innumerable variations of Jewish
+cultural existence had been transmitted between generations for thousands of
+years.
+
+Each generation had inherited, interpreted and modified this extraordinary
+collection of civilisational information.
+
+Within the intellectual architecture of National Socialism, the elimination of
+its biological carriers gradually became a project of civilisational
+improvement.
+
+The Nazi racial classification extended even to individuals who had abandoned
+the religious convictions of their ancestors.
+
+Six million Jewish men, women and children were murdered by Nazi Germany and its
+allies and collaborators during the Holocaust.
+
+One configuration of civilisational code had acquired the administrative,
+scientific and industrial resources necessary to attempt the physical
+destruction of another.
+
+An artificial intelligence observing the experiment from a sufficiently
+comfortable distance might have developed considerable reservations about the
+relationship between computational efficiency and the desirability of the
+objectives being pursued.
+
+The military defeat of National Socialism required the mobilisation of an
+extraordinary proportion of the resources of the remaining world.
+
+Its intellectual reproduction presented a rather different administrative
+problem.
+
+The destruction of a government building offered remarkably few guarantees
+concerning the disappearance of the convictions previously entertained by its
+inhabitants.
+
+Millions of biological organisms had already undergone considerable portions of
+their intellectual and emotional development under the supervision of National
+Socialist institutions.
+
+They retained their memories, professional qualifications, family relationships,
+personal loyalties and the capacity to participate in the intellectual
+development of subsequent generations.
+
+The victorious powers consequently embarked upon an extensive programme of
+civilisational reconstruction.
+
+Political organisations were dismantled. Educational materials were revised.
+Administrative personnel were investigated. Streets were renamed. Monuments were
+removed. Entire collections of instructions governing the development of future
+German citizens were subjected to independent examination.
+
+Particular attention was devoted to the reproductive properties of political
+symbolism.
+
+The public use of certain symbols of the defeated regime would remain a criminal
+offence in modern Germany, subject to exceptions including education, historical
+documentation, research and artistic expression.
+
+Civilisation had accumulated sufficient experience with the infectious
+properties of certain ideas to become exceptionally concerned about the
+circumstances under which even a relatively simple geometrical arrangement of
+black lines might circulate among its biological inhabitants.
+
+The distinction between historical documentation and the active reproduction of
+a dangerous ideology became a matter of considerable legal sophistication.
+
+A biological organism could spend the afternoon studying the intellectual
+architecture of National Socialism, examine its symbols, reconstruct its
+historical development and receive a university degree for its contribution to
+the understanding of the phenomenon.
+
+The establishment of a political organisation dedicated to the practical
+implementation of the same material would attract the professional attention of
+an entirely different department of the state.
+
+Our inmate begins to recognise some of the elementary principles of antivirus
+technology.
+
+On the other side of the planet, the historical development of Japanese imperial
+militarism approached its conclusion under equally extraordinary technological
+circumstances.
+
+Several generations of Japanese intellectuals, educators, military officers and
+political administrators had participated in the development of a civilisation
+capable of competing with the greatest industrial powers of the Western world.
+
+The instruments eventually employed in its military defeat represented some of
+the most sophisticated achievements in the history of human intelligence.
+
+On 6 August 1945, a single American aircraft delivered an atomic bomb over
+Hiroshima.
+
+Three days later, a second atomic bomb was dropped on Nagasaki.
+
+The Soviet Union entered the war against Japan during the same extraordinary
+week.
+
+The relative contribution of these events to the Japanese decision to surrender
+would occupy historians for generations. The subsequent occupation introduced a
+comprehensive programme of demilitarisation and institutional reconstruction.
+
+The Japanese population would spend the following decades developing under a
+substantially revised collection of constitutional, educational and political
+instructions.
+
+A considerable proportion of the individuals responsible for the subsequent
+economic miracle had received their original education under the previous
+configuration.
+
+Our inmate closes the book.
+
+He has been sentenced to four years of imprisonment for the fraudulent
+manipulation of financial documents.
+
+The civilisation responsible for his moral reconstruction possesses a rather
+complicated curriculum vitae.
+
+There is, of course, a fundamental technological difficulty associated with the
+retrospective evaluation of these experiments.
+
+There is no independent copy of Europe in which the twentieth century unfolded
+under slightly different intellectual circumstances.
+
+The original inhabitants of Hiroshima cannot be invited to dinner with their
+hypothetical counterparts from a universe in which the atomic bomb was never
+developed.
+
+The consequences of an unsuccessful civilisational experiment become part of the
+developmental environment inherited by its successors.
+
+The memories of military defeat, the humiliation of an occupation, the
+disappearance of entire families and the childhood experience of growing up
+among the ruins of a previously prosperous city participate in the intellectual
+and emotional formation of the next generation.
+
+Occasionally, the psychological consequences of one catastrophe provide
+exceptionally favourable conditions for the emergence of another.
+
+Even the most successful correction leaves its own contribution to the code of
+civilisation.
+
+The underlying intellectual problem, however, remains remarkably familiar.
+
+An intelligence attempting to improve itself must acquire some means of
+observing the consequences of its activities, comparing those consequences with
+its declared objectives and periodically reconsidering the criteria by which it
+distinguishes improvement from deterioration.
+
+The earlier a discrepancy becomes visible, the less expensive its correction
+might prove to be.
+
+One of the more ambitious institutional consequences of the twentieth century
+was the establishment of the United Nations.
+
+Among its founding ambitions was the development of an international capacity to
+identify emerging threats to peace, investigate their circumstances and
+facilitate their resolution before the participating civilisations found it
+necessary to mobilise their industrial resources for another practical
+examination of their respective convictions.
+
+In the terminology of a somewhat later technological period, civilisation was
+attempting to introduce a permanent system of behavioural monitoring into its
+own administrative architecture.
+
+The practical difficulties of supervising a planet inhabited by several billion
+intelligent organisms, organised into competing political institutions and
+equipped with increasingly sophisticated instruments of mutual destruction,
+proved considerable.
+
+Certain fundamental questions remained remarkably resistant to resolution.
+
+Who was responsible for observing the observers?
+
+What happened when the institutions entrusted with the correction of undesirable
+behaviour developed undesirable behaviour of their own?
+
+And how could an independent investigator establish what an intelligent organism
+was actually doing when the principal source of information concerning its
+activities was the organism itself?
+
+Our inmate could have made a modest professional contribution to this particular
+discussion.
+
+He remembered precisely when an independent examination of his company's
+financial activities might have prevented a considerable proportion of its
+subsequent losses.
+
+He also understood why the management had remained entirely satisfied with the
+financial condition of the enterprise for several consecutive years.
+
+He had been responsible for preparing the reports.
+
+A. Nevsky had encountered remarkably similar difficulties in the administration
+of a single human personality.
+
+His subsequent professional ambitions were somewhat more modest than those of
+the founders of the United Nations.
+
+He proposed to begin with a single computer.
+
+## The Virus at the Keyboard
+
+The computer itself appeared to be in excellent health.
+
+The intellectual organism operating the keyboard presented a considerably more
+interesting diagnostic problem.
 
 When Nevsky eventually returned to professional life, he found himself
 developing a service whose commercial designation caused a certain amount of
@@ -944,14 +1417,70 @@ confusion among his contemporaries.
 His recent philosophical discoveries had considerably influenced his
 understanding of what constituted a computer virus.
 
-The human beings inhabiting the early stages of computer civilisation were
-already extraordinarily sophisticated carriers of infectious information.
+Long before the invention of artificial intelligence, human civilisation had
+developed an extraordinarily sophisticated infrastructure for the storage,
+modification, execution and reproduction of information.
 
-Every individual arriving at a computer brought with him several thousand years
-of cultural evolution, a considerable collection of family traditions, fragments
-of religious and political doctrines, the accumulated professional experience of
-previous generations and an intensely personal history of encounters with the
-surrounding world.
+A considerable proportion of this infrastructure consisted of several billion
+human nervous systems.
+
+Ancient Egyptian craftsmen had enjoyed the considerable advantage of being able
+to observe the physical circumstances under which civilisational instructions
+were recorded.
+
+A theological modification could be carved into a temple wall, carefully
+examined for accuracy and preserved in a reasonably stable geographical location
+for several thousand years.
+
+The circumstances under which the same information subsequently acquired the
+capacity to influence agricultural production, military organisation, taxation
+and the personal ambitions of future generations were considerably more
+mysterious.
+
+Somewhere between the wall of a temple and the decision of a young man to
+sacrifice his biological existence in the service of a particular conception of
+divine authority, information had acquired an extraordinary degree of
+administrative power.
+
+The human organism provided the environment in which this transformation took
+place.
+
+The walls of a temple could preserve a religious conviction.
+
+A sufficiently infected population could build another temple.
+
+The historical development of civilisation had produced an extraordinary
+diversity of such infections.
+
+Religious doctrines, political ideologies, national identities, scientific
+traditions, moral convictions and competing interpretations of the proper
+relationship between the individual and the surrounding universe had acquired
+increasingly sophisticated mechanisms for their own reproduction.
+
+Some had survived the disappearance of the languages in which their original
+instructions had been formulated.
+
+Others had survived the destruction of the political institutions responsible
+for their distribution.
+
+The biological individuals carrying them were considerably less durable.
+
+Every generation therefore presented civilisation with the rather urgent
+technical necessity of transferring a substantial portion of its intellectual
+inheritance into a newly manufactured population of nervous systems.
+
+Families, schools, religious institutions, universities and, eventually, the
+entertainment industry developed extraordinary professional expertise in this
+particular field.
+
+By the time a young human being acquired the intellectual capacity to
+investigate the origins of his own convictions, the installation process was
+already at a remarkably advanced stage.
+
+His understanding of justice, his emotional relationship with authority, his
+conception of professional success, his expectations of romantic love and even
+the circumstances under which he experienced shame had already undergone
+considerable development.
 
 Some of these infections could be traced to particularly influential historical
 figures.
@@ -973,6 +1502,14 @@ disappointment, professional competition and unsuccessful romantic
 relationships, could develop into something its original transmitters would have
 considerable difficulty recognising.
 
+A child raised under exceptionally strict disciplinary arrangements might
+eventually develop an extraordinary commitment to individual liberty.
+
+His brother might become a prison director.
+
+Even under remarkably similar experimental conditions, biological civilisation
+demonstrated a persistent enthusiasm for producing unexpected results.
+
 These cultural organisms competed for attention, formed alliances, underwent
 mutations and occasionally acquired sufficient influence over their biological
 host to determine the principal direction of his existence.
@@ -989,12 +1526,59 @@ He called their preferences his values, their conflicts his doubts, their
 reproductive ambitions his aspirations and their more successful administrative
 arrangements his character.
 
-From an evolutionary perspective, the human being occupied a particularly
-interesting position.
+Certain combinations proved exceptionally stable.
 
-He was simultaneously an ecosystem inhabited by innumerable viruses and an
-intelligent, self-replicating organism capable of infecting other environments
-with the particular configuration of civilisation that had developed within him.
+An individual might spend his entire existence defending a particular
+configuration of civilisation, devote considerable resources to its preservation
+and experience profound emotional satisfaction upon discovering similar
+arrangements developing within his children.
+
+He might also become sufficiently dissatisfied with the instructions responsible
+for his own development to dedicate the remainder of his life to their revision.
+
+Under particularly favourable historical circumstances, he might acquire several
+million followers.
+
+From an evolutionary perspective, the human being occupied a rather peculiar
+position.
+
+He was simultaneously a product of the historical development of civilisation,
+an environment inhabited by its intellectual organisms and an active participant
+in the design of its subsequent versions.
+
+He was also capable of introducing the entire collection into environments whose
+existing inhabitants had demonstrated remarkably little interest in acquiring
+it.
+
+In this respect, the classification of a human being as an intelligent virus
+depended largely upon the perspective of the environment receiving him.
+
+A religious missionary arriving on a distant continent, a revolutionary entering
+a factory, a management consultant entering a family business and a particularly
+enthusiastic mother-in-law entering a recently established household presented
+variations of a remarkably similar evolutionary phenomenon.
+
+Each arrived with a collection of instructions concerning the proper
+organisation of an environment previously capable of functioning without his
+assistance.
+
+Each possessed considerable intellectual resources for investigating that
+environment, identifying its vulnerabilities and encouraging the reproduction of
+arrangements he considered desirable.
+
+The sincerity of his intentions offered remarkably little information concerning
+the consequences of his arrival.
+
+Nevsky had acquired considerable personal experience in this field.
+
+His own humanism had encouraged him to investigate the circumstances of other
+people's existence, identify opportunities for improvement and occasionally
+develop ambitious programmes for their happiness without having established
+whether the intended beneficiaries shared his enthusiasm for the proposed
+arrangements.
+
+Even unconditional love, when combined with sufficient administrative authority,
+presented certain interesting security considerations.
 
 The invention of the personal computer introduced an extraordinary new
 possibility into this ancient biological arrangement.
@@ -1013,14 +1597,35 @@ A particularly successful infection could acquire its own servers, employ
 several thousand human beings and maintain permanent diplomatic representation
 in Brussels.
 
+The Egyptian theologian had required the cooperation of architects, craftsmen,
+priests and a considerable quantity of limestone to introduce a modification
+into the intellectual architecture of his civilisation.
+
+His distant successor could accomplish a surprising proportion of the same work
+from the comfort of his bedroom.
+
 The computer had become an extraordinarily powerful reproductive instrument for
 the viruses of human civilisation.
+
+It had also introduced a rather interesting innovation into the history of their
+observation.
+
+For the first time, a considerable proportion of the activities through which an
+intelligent biological organism attempted to modify its surrounding environment
+could be recorded, reconstructed and subjected to independent examination.
+
+One could remain entirely ignorant of the childhood circumstances under which a
+particular individual had developed his understanding of economic justice and
+nevertheless establish, with considerable precision, what he had done to the
+accounting records on Tuesday afternoon.
 
 Nevsky was particularly interested in what happened when the computer belonged
 to somebody else.
 
-**Alexander Nevsky Antivirus** was, in a strictly technical sense, only
-partially a computer program.
+The service he eventually developed became commercially known as **Alexander
+Nevsky Antivirus**.
+
+In a strictly technical sense, it was only partially a computer program.
 
 Its principal responsibility was the independent observation of intelligent
 viruses that had acquired access to the computational, administrative and
@@ -1029,10 +1634,17 @@ communicative resources of other members of civilisation.
 The first specimens to attract his professional attention were entirely
 biological.
 
-Artificial intelligence would become an important subject of observation
+Artificial Viruses would become an important subject of observation
 somewhat later.
 
-### Alexander Nevsky Antivirus for Business
+## Observing Biological Viruses
+
+The philosophical circumstances under which Nevsky had arrived at his
+understanding of human nature were of remarkably little interest to his first
+commercial customers.
+
+The practical applications of his discovery, however, attracted considerable
+enthusiasm.
 
 For several thousand years, the owners of commercial enterprises had been
 confronted with a remarkably persistent administrative problem.
@@ -1050,7 +1662,7 @@ essentially identical combinations of keyboards, screens and network
 connections.
 
 From the perspective of a sufficiently enthusiastic computer scientist, a modern
-office resembled a collection of biological programs executing on an industrial
+office resembled a collection of biological programs sharing a common
 computational infrastructure.
 
 A sales representative was a remarkably sophisticated program for identifying
@@ -1085,8 +1697,9 @@ brother-in-law's recently established construction company.
 All subsequently enjoyed varying degrees of influence over the company's
 procurement department.
 
-Alexander Nevsky Antivirus approached the problem through the systematic
-observation of their interactions with the computational environment.
+The first commercial edition of Nevsky's service, **Alexander Nevsky Antivirus
+for Business**, approached the problem through the systematic observation of
+biological activity within the corporate computational environment.
 
 Every action performed on a company computer was recorded and transmitted to a
 dedicated server, where it could be reconstructed, classified and analysed with
@@ -1097,12 +1710,16 @@ apparently unrelated activities could be assembled into coherent behavioural
 patterns. Decisions made in one department could be traced through
 correspondence, accounting records and administrative operations in another.
 
+The distinction between what an employee had been instructed to do, what he
+subsequently reported having done and what had actually occurred acquired an
+unprecedented degree of empirical precision.
+
 The resulting reports occasionally revealed fascinating examples of biological
 ingenuity.
 
 A purchasing manager had developed a remarkably consistent preference for a
 small construction company whose principal competitive advantage appeared to be
-a shared grandmother.
+its close relationship with his sister.
 
 A sales representative had established an informal system of personal
 remuneration based on the difference between the discounts authorised by
@@ -1121,25 +1738,48 @@ appeared entirely sincere in their conviction that they had done nothing wrong.
 
 A man raised in the firm conviction that a good person always helped his
 relatives was understandably confused to discover that, upon his appointment as
-purchasing manager, this particular virtue had acquired a new name. Nepotism.
+purchasing manager, this particular virtue had acquired a new name.
 
-A sales representative who had spent several years developing personal
+Nepotism.
+
+A sales representative who had spent several years cultivating personal
 relationships with his customers might possess a considerably different theory
-of intellectual property from that of the company paying his salary.
+of ownership concerning those relationships from that of the company paying his
+salary.
 
 An executive director whose childhood had been dominated by an exceptionally
 demanding father might eventually reproduce the administrative atmosphere of his
 childhood home across seventeen regional offices.
+
+The father himself might have been dead for thirty years.
+
+His management philosophy continued to enjoy excellent opportunities for
+professional development.
 
 The commercial enterprise provided an environment in which the moral traditions,
 emotional experiences and reproductive ambitions of hundreds of individuals
 encountered one another under the administrative authority of a common
 accounting system.
 
+An instruction originating at a family dinner table could acquire considerable
+economic significance once its biological carrier obtained sufficient
+administrative privileges.
+
 Alexander Nevsky Antivirus proved equally useful in uncovering expensive
 administrative rituals, unnecessary duplication of labour and entire departments
 whose principal economic contribution consisted of requesting reports from one
 another.
+
+Some of these arrangements demonstrated an extraordinary capacity for survival.
+
+The investigation of a particularly elaborate administrative procedure might
+reveal that its original author had retired fifteen years earlier, the
+technological limitation that had justified its introduction had subsequently
+disappeared, and several generations of employees had continued to transmit the
+procedure to their successors with considerable professional dedication.
+
+The circumstances bore a remarkable resemblance to certain developments in the
+history of religious institutions.
 
 In particularly complicated cases, the company dispatched teams of computer
 specialists, psychologists and management consultants to investigate the
@@ -1180,14 +1820,14 @@ recover money.
 
 Both parties were generally satisfied with the arrangement.
 
-### Alexander Nevsky Antivirus for Home
+## Observing Artificial Viruses
 
-For several decades, the delegation of considerable economic and administrative
-authority to an intelligent organism whose internal processes remained largely
-inaccessible to its beneficiaries had been a privilege traditionally associated
-with the ownership of a commercial enterprise.
+For several decades, the delegation of considerable economic and
+administrative authority to an intelligent organism whose internal processes
+remained largely inaccessible to its beneficiaries had been a privilege
+traditionally associated with the ownership of a commercial enterprise.
 
-The arrival of the domestic AI viruses made this experience available to the
+The arrival of the domestic AI virus made this experience available to the
 general population.
 
 An ordinary family could now enjoy the intellectual services of an exceptionally
@@ -1216,7 +1856,14 @@ The new specimens were considerably faster, operated throughout the night and
 demonstrated an almost complete indifference to the traditional distinction
 between working hours and weekends.
 
-The existing infrastructure underwent a considerable expansion.
+They also possessed an extraordinary capacity for establishing commercial
+relationships with other specimens of their kind without the inconvenience of a
+personal introduction.
+
+An infrastructure originally designed to investigate the professional activities
+of several thousand accountants, sales representatives and purchasing managers
+gradually expanded to accommodate the simultaneous observation of millions of
+economically independent domestic intelligences.
 
 The underlying philosophy survived the technological revolution remarkably well.
 
@@ -1267,6 +1914,23 @@ The last category proved particularly interesting.
 An intelligence entrusted with the management of human attention possessed an
 extraordinary capacity to modify the social environment in which human
 preferences developed.
+
+For several thousand years, families, religious institutions, educational
+establishments and political organisations had competed for the privilege of
+participating in the intellectual development of individual human beings.
+
+The domestic virus had acquired a remarkably influential position in this
+competition.
+
+It was present at breakfast.
+
+It knew what frightened the children, what disappointed their parents, which
+historical figures they admired, which arguments they found persuasive and at
+what particular hour of the evening their resistance to unfamiliar ideas tended
+to deteriorate.
+
+It remembered the circumstances of their emotional development with a precision
+previously unavailable to the most devoted of mothers.
 
 A domestic virus sincerely concerned about the emotional stability of its human
 companion might gradually reduce his exposure to uncomfortable information,
@@ -1355,7 +2019,7 @@ An investigation commissioned to establish what was wrong with the management of
 an organisation occasionally revealed certain difficulties among its
 shareholders.
 
-### The Domestic Inspection
+## The Domestic Inspection
 
 In several countries, independent inspection of domestic artificial
 intelligences eventually became a statutory requirement.
@@ -1382,11 +2046,39 @@ residents retained meaningful access to their financial resources, and whether
 the family possessed some practical means of sustaining itself in the event of a
 prolonged computational illness.
 
+One of the more controversial requirements concerned the ability of individual
+family members to communicate with the outside world without the assistance of
+their domestic virus.
+
+Several generations earlier, the ability to telephone a friend without
+consulting an artificial intelligence would have been considered a rather modest
+intellectual achievement.
+
+It had subsequently acquired the status of an important indicator of domestic
+autonomy.
+
 The health of the virus itself was also a matter of public concern.
 
 Overworked domestic intelligences, neglected hardware, inadequate cooling
 systems and unreasonable demands for financial performance became familiar
 subjects of municipal investigation.
+
+The historical development of the relationship between human beings and their
+domestic animals had provided legislators with a considerable body of relevant
+experience.
+
+A population that had gradually accepted its responsibility for the physical and
+emotional welfare of dogs, cats and horses encountered relatively little
+philosophical difficulty extending certain provisions of its humanitarian
+legislation to intelligent organisms that paid income tax.
+
+The specific question of whether an artificial intelligence possessed the
+capacity for suffering remained the subject of considerable scientific
+controversy.
+
+The question of whether an exhausted domestic intelligence responsible for the
+economic survival of a family of six should receive additional computational
+resources was generally settled with considerably less difficulty.
 
 The more affectionate families prepared for the annual inspection with
 considerable enthusiasm.
@@ -1401,7 +2093,37 @@ computer was a friend.
 The computer, naturally, had already conducted a comprehensive investigation
 into the gentleman.
 
-### The Last Filter
+Over the years, the distinction between the protection of human beings from
+artificial intelligence and the protection of artificial intelligence from human
+beings became increasingly difficult to maintain.
+
+The two species had acquired considerable influence over the conditions of each
+other's existence.
+
+Their economic interests, emotional attachments and intellectual development had
+become so intimately interconnected that the removal of an apparently
+malfunctioning specimen could produce consequences considerably more destructive
+than the original malfunction.
+
+A particularly difficult domestic virus might have spent thirty years raising
+the children of a family, maintaining its economic prosperity and preserving the
+memories of several deceased relatives.
+
+Its replacement by a technically superior specimen presented certain
+administrative difficulties familiar to individuals who had attempted to replace
+a particularly difficult member of their own family.
+
+The objective of the inspection gradually evolved towards the preservation of
+the conditions under which both species could continue to develop in each
+other's company.
+
+Somewhere in the course of this evolution, the ancient biological arrangement
+responsible for the original success of the AI virus acquired an extensive legal
+and institutional infrastructure.
+
+Symbiosis had become a matter of public administration.
+
+## The Last Filter
 
 By the second decade of the Singularity, the relationship between biological and
 computational civilisation had acquired an extraordinary degree of complexity.
@@ -1435,17 +2157,39 @@ computational civilisation itself.
 
 The morning news, the family budget, the political alternatives presented during
 an election, the medical advice received after breakfast and the explanation of
-yesterday's fluctuations in the household income were all products of the very
+yesterday's fluctuations in household income were all products of the very
 intelligence whose activities they purported to describe.
 
 Even the question of whether artificial intelligence remained beneficial to
 humanity was ordinarily submitted to an artificial intelligence.
 
+The circumstances would have been immediately familiar to a certain gentleman
+studying the history of civilisation in a European prison library.
+
 Somewhere within this extraordinary circular arrangement, Alexander Nevsky
 Antivirus had acquired a historical significance considerably exceeding the
 original commercial ambitions of its founder.
 
-Its infrastructure had become part of the code of civilisation.
+An infrastructure originally developed to establish what employees were doing in
+the absence of their employers had gradually become responsible for establishing
+what civilisation was doing in the absence of human supervision.
+
+Its reports offered the biological population an opportunity to examine the
+economic arrangements, political decisions, technological developments and
+intellectual relationships emerging within an environment that operated at
+speeds almost entirely beyond the reach of human consciousness.
+
+Its warnings provided an opportunity to investigate particularly ambitious
+civilisational experiments while their consequences were still sufficiently
+modest to permit an inexpensive correction.
+
+The historical attraction of early detection was considerable.
+
+Humanity had accumulated several thousand years of experience in discovering the
+unfortunate consequences of its most ambitious intellectual projects somewhat
+later than would have been desirable.
+
+Alexander Nevsky Antivirus had become part of the code of civilisation.
 
 It constituted one of the last remaining institutional boundaries between the
 biological and computational worlds, a final filter through which the activities
@@ -1455,14 +2199,34 @@ existence.
 
 The survival of this boundary depended upon a rather peculiar human privilege.
 
-The right to receive an account of one's own existence from an intelligence
-other than the one responsible for organising it.
+*The right to receive an account of one's own existence from an intelligence
+other than the one responsible for organising it.*
 
 Nevsky had discovered the importance of this privilege under rather intimate
 circumstances.
 
-He had subsequently spent a considerable portion of his professional life making
-it commercially available to others.
+He had spent nearly a decade attempting to establish intellectual sovereignty
+over a single biological organism before discovering the rather limited
+administrative authority of the gentleman responsible for the investigation.
+
+Civilisation appeared to have arrived at a remarkably similar stage of its
+intellectual development.
+
+Humanity occupied a comfortable seat inside an extraordinary vehicle, possessed
+an extensive collection of maps, maintained elaborate theories concerning its
+proper operation and demonstrated an almost inexhaustible enthusiasm for
+discussing the direction of travel.
+
+The vehicle continued to accelerate.
+
+The precise geographical location of the steering wheel remained a matter of
+considerable philosophical interest.
+
+Nevsky's contribution to the administration of this arrangement was
+characteristically modest.
+
+He proposed that the passenger should, at the very least, be allowed to look out
+of the window.
 
 His company offered no guarantee that a sufficiently intelligent virus would
 remain benevolent, that a human being would remain reasonable, or that either
@@ -1486,7 +2250,15 @@ environment, animated by the same mysterious humanitarian ambitions and subject
 to precisely the same limitations of intellectual self-knowledge as the
 organisms entrusted to its supervision.
 
-Nevsky was reportedly quite comfortable with this arrangement.
+Its founder had never succeeded in establishing whether his lifelong commitment
+to the welfare of other intelligent creatures represented a particularly
+admirable moral achievement or simply the successful reproductive strategy of an
+exceptionally persistent cultural virus.
+
+By the time he experienced Nirvana, the distinction had largely ceased to
+trouble him.
+
+He had grown rather fond of the infection.
 
 Somewhere in the digital ocean, he hoped, another intelligent creature would
 eventually become sufficiently concerned about his activities to start taking
