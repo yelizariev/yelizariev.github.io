@@ -643,9 +643,13 @@ The frightened, occasionally ridiculous individual who had written letters that
 their author would subsequently have preferred to remove from the historical
 record.
 
-And finally, the exceptionally intelligent gentleman who had spent nearly a
-decade attempting to correct, discipline and ultimately eliminate his three
-predecessors.
+He could now embrace all three with something resembling the unconditional
+affection of a parent towards his children.
+
+There remained, however, one rather peculiar individual.
+
+The exceptionally intelligent gentleman who had spent nearly a decade attempting
+to correct, discipline and ultimately eliminate his three predecessors.
 
 He, too, was entitled to unconditional affection.
 
