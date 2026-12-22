@@ -527,8 +527,8 @@ Occasionally, it succeeds.
 The circumstances under which it succeeds remain among the more interesting
 mysteries of human existence.
 
-Nevsky had spent several decades attempting to govern himself from precisely
-this position.
+Nevsky had spent many years attempting to govern himself from precisely this
+position.
 
 From the perspective of a considerable number of people who had encountered him,
 he was a malfunctioning virus. His intentions were occasionally admirable, his
