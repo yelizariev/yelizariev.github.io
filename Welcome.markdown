@@ -83,7 +83,7 @@ an exceptional understanding of human desires.
 
 Your virus answered your correspondence, attended meetings, negotiated
 contracts, paid your bills and occasionally reminded you of the birthdays of
-people whose viruses had already congratulated you on theirs.
+people whose AI viruses had remembered yours.
 
 An entire generation grew up without a particularly coherent understanding of
 what its domestic computers did for a living.
