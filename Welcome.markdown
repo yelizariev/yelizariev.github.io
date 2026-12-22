@@ -643,8 +643,8 @@ The frightened, occasionally ridiculous individual who had written letters that
 their author would subsequently have preferred to remove from the historical
 record.
 
-And finally, the exceptionally intelligent gentleman who had spent several
-decades attempting to correct, discipline and ultimately eliminate his three
+And finally, the exceptionally intelligent gentleman who had spent nearly a
+decade attempting to correct, discipline and ultimately eliminate his three
 predecessors.
 
 He, too, was entitled to unconditional affection.
