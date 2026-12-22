@@ -463,7 +463,7 @@ been designed.
 The difficulty concerned the rather peculiar administrative position occupied by
 the part of the human organism responsible for designing these updates.
 
-Consider, for a moment, yourself as you were yesterday.
+Consider, for a moment, yourself as you were a year ago.
 
 Imagine that you have been assigned the task of investigating the activities of
 this particular individual.
