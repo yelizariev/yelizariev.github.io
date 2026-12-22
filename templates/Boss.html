@@ -310,7 +310,7 @@
                              start: 12,
                              width: 2020,
                              height: 1470,
-                             position: [484 -80, 111, -950],
+                             position: [484 -450, 111, -950 +30],
                              rotation: [0.2, Math.PI, 0],
                              material: function(texture){
                                  return new THREE.MeshBasicMaterial({
@@ -395,10 +395,10 @@
                      model.position.set(5, -140, 380);
                      scene.add(model);
 
-                     const boxGeometry = new THREE.BoxGeometry(35*40, 22*40, 44*40 -20); // x40 + fix
+                     const boxGeometry = new THREE.BoxGeometry(35*40, 22*40, 44*40 -25); // x40 + fix
                      const boxMaterial = new THREE.MeshBasicMaterial({ color: 0x373442, side: THREE.DoubleSide });
                      const box = new THREE.Mesh(boxGeometry, boxMaterial);
-                     box.position.set(3*40 + 15 - 90, 4*40 - 140 + 200, -5*40 + 380 + 35); // x40 + position + fix
+                     box.position.set(3*40 + 15 - 90, 4*40 - 140 + 200, -5*40 + 380 + 40); // x40 + position + fix
                      scene.add(box);
 
                      // Load Retro PC
@@ -408,7 +408,7 @@
                              let model = gltf.scene;
                              const scale = 6000;
                              model.scale.set( scale, scale, scale );
-                             model.position.set(-500 -80, -6666, -900)
+                             model.position.set(-500 -442, -6666, -900 +30)
                              scene.add(model);
                      });
 
