@@ -106,7 +106,7 @@ carefully from one apartment to another.
 
 Whenever they needed something, they simply asked.
 
-## Chapter 2. The Posthuman Condition.
+## Chapter 2. The Human Question.
 
 Among the various professional communities concerned about the arrival of
 artificial superintelligence, politicians and civil servants were relatively
