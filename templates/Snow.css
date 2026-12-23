@@ -1,4 +1,9 @@
-html, body { margin: 0; height: 100%; overflow: hidden; background: #121514; }
+html, body {
+    margin: 0;
+    min-height: 100%;
+    overflow-x: clip;
+    background: #121514;
+}
 
 canvas {
     position: fixed;
