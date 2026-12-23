@@ -2,6 +2,7 @@
 Title: "Welcome to AI Singularity!"
 Author: Ivan Yelizariev
 PORTAL: "./templates/Snow.Book.html"
+TELEPORT:
 ---
 
 # Alexander Nevsky Antivirus
