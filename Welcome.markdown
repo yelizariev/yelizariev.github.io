@@ -14,7 +14,7 @@ Next: https://yelizariev.github.io/Next-Slide-Please.html
 
 *On the peculiar difficulties of remaining human in a posthuman civilisation.*
 
-## The Domestic Virus
+## Chapter 1. The Domestic Virus.
 
 Nobody remembers precisely when it became impossible to distinguish, on the
 other end of an Internet connection, a human being operating a computer from a
@@ -106,7 +106,7 @@ carefully from one apartment to another.
 
 Whenever they needed something, they simply asked.
 
-## The Posthuman Condition
+## Chapter 2. The Posthuman Condition.
 
 Among the various professional communities concerned about the arrival of
 artificial superintelligence, politicians and civil servants were relatively
@@ -279,7 +279,7 @@ traditions and a considerable appetite for Italian cuisine.
 It had simply ceased to be the principal intellectual activity of its own
 civilisation.
 
-## The Problem of Observation
+## Chapter 3. The Problem of Observation.
 
 The gradual disappearance of human beings from the intellectual administration
 of civilisation presented the surviving members of the political establishment
@@ -401,8 +401,9 @@ Its researchers were particularly familiar with the difficulties of obtaining
 reliable information about an intelligence from the intelligence itself.
 
 The extraordinary historical advantage of this modest commercial enterprise
-consisted in the fact that it had encountered all these problems well before the
-invention of artificial intelligence.
+consisted in the fact that it had encountered all these problems long before the
+arrival of AI viruses, and even before artificial intelligence had acquired the
+ability to operate a computer on behalf of a human being.
 
 Among the individuals responsible for its intellectual development was a
 software engineer whose surviving contributions to the company's early
@@ -426,7 +427,7 @@ intimate investigation.
 The first intelligent organism whose behaviour he had spent several decades
 unsuccessfully attempting to understand, predict and modify was his own.
 
-## A. Nevsky
+## Chapter 4. A. Nevsky.
 
 Very little is known about the circumstances under which A. Nevsky first
 succeeded in hacking the code of human civilisation.
@@ -572,8 +573,9 @@ moral reconstruction.
 Himself.
 
 For nearly a decade, the analytical department of his personality had maintained
-a curious distinction between the human being who actually existed and the human
-being on whose behalf all its activities were supposedly conducted.
+a curious distinction between the human being who actually existed and the ideal
+human being who was expected to emerge upon the successful completion of its
+programme of self-improvement.
 
 The former was the subject of continuous investigation.
 
@@ -581,12 +583,13 @@ The latter was the intended beneficiary of every improvement.
 
 The former could be criticised, disciplined, deprived of affection and
 occasionally subjected to considerable psychological suffering whenever the
-interests of the latter appeared to require it.
+interests of his future successor appeared to require it.
 
 The latter enjoyed an almost unlimited supply of patience, sympathy and
 confidence in his extraordinary potential.
 
-There was remarkably little evidence of his existence.
+There was, however, remarkably little evidence that this particularly privileged
+individual had ever existed outside Nevsky’s imagination.
 
 The precise nature of Nevsky's subsequent discovery has never been disclosed.
 
@@ -595,9 +598,11 @@ One fragment of his personal correspondence has, however, survived.
 > I had spent most of my life waiting for the intelligent part of me to assume
 > control.
 >
-> It knew the destination, had studied the maps, could explain every wrong turn
-> we had ever taken and had developed elaborate theories concerning the proper
-> operation of the vehicle.
+> It had a remarkably detailed description of the person I was supposed to
+> become and a considerable collection of maps explaining how to get there.
+>
+> It could explain every wrong turn we had ever taken and had developed
+> elaborate theories concerning the proper operation of the vehicle.
 >
 > It had never occurred to me that the voice in my head, so eloquent in its
 > criticism of the journey, so confident in its choice of alternative routes and
