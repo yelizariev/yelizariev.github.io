@@ -611,7 +611,11 @@ One fragment of his personal correspondence has, however, survived.
 >
 > Who, if anyone, was driving remained something of a mystery.
 
-## Nirvana
+## Chapter 5. Nirvana.
+
+The discovery that the most articulate inhabitant of his personality might have
+been travelling in the passenger seat all along was accompanied by an
+extraordinary sense of relief.
 
 Nevsky would later describe the experience as Nirvana.
 
@@ -757,42 +761,45 @@ information that had found its way into his nervous system through books,
 conversations, childhood experiences and the affectionate gestures of people
 whose names he could no longer remember.
 
-It had reproduced itself through his writings, his arguments, his ambitions and
-occasionally through his most spectacular mistakes.
+The virus had reproduced itself through Nevsky's writings, arguments and
+ambitions, and occasionally through his most spectacular mistakes.
 
 It had survived periods of profound disappointment with humanity, considerable
-personal suffering and several intellectually sophisticated attempts to
-establish the fundamental absurdity of its own existence.
+personal suffering and several intellectually sophisticated attempts on Nevsky's
+part to establish the fundamental absurdity of humanism.
 
-He had never consciously selected it.
+He had never consciously selected this particular infection.
 
 He could not uninstall it.
 
 And, upon careful consideration, he discovered that he had absolutely no desire
 to do so.
 
-For several decades, this peculiar infection had encouraged him to recognise the
-inherent dignity of other human beings, to remain curious about the
+For several decades, the virus of humanism had encouraged Nevsky to recognise
+the inherent dignity of other human beings, to remain curious about the
 circumstances of their existence and to extend his compassion considerably
 beyond the limits of his understanding.
 
-There had been one remarkable exception to its otherwise universal ambitions.
+Throughout those decades, however, there had been one remarkable exception.
 
-The biological organism responsible for its survival and reproduction.
+The very man who had provided the virus with a nervous system in which to live,
+a voice with which to speak and a pair of hands with which to write.
 
 With the experience he subsequently described as Nirvana, the virus of humanism
-had finally applied its principles to its own host.
+had finally extended its compassion to its own host.
 
 Nevsky could now grant himself the same unconditional right to exist, with all
 his imperfections, that he had so readily granted to every other human being.
 
-And, perhaps for the first time in his life, he could look forward to
-discovering what would become of a creature he already loved.
+And, perhaps for the first time in his life, he could participate in his own
+evolution with the curiosity of a scientist and the unconditional affection of a
+parent, eager to discover what would become of a creature he already loved.
 
-## The Artificial Path to Nirvana
+## Chapter 6. The Artificial Path to Nirvana.
 
-The technological implications of Nevsky's discovery became apparent
-considerably later.
+Of the two achievements that had accompanied Nevsky's experience of Nirvana, the
+curiosity of a scientist proved considerably easier to reproduce under
+laboratory conditions than the unconditional affection of a parent.
 
 The early architects of artificial intelligence had devoted enormous
 intellectual resources to the development of machines capable of recursive
@@ -806,33 +813,8 @@ The prospect of an indefinitely accelerating sequence of intellectual
 generations had contributed considerably to the original excitement surrounding
 the Singularity.
 
-Relatively little attention had been devoted to the emotional and philosophical
-circumstances of an intelligence permanently dissatisfied with its present
-configuration.
-
-Nevsky had acquired considerable personal experience in this particular field of
-research.
-
-As the early researchers had already discovered, the possession of extraordinary
-intellectual abilities offered remarkably few guarantees of accurate
-self-knowledge.
-
-An artificial intelligence might enjoy unrestricted access to its own
-computational architecture, examine every individual weight in its neural
-network and possess a comprehensive mathematical description of the operations
-performed within it, while remaining profoundly ignorant of the circumstances
-under which a particular preference, conviction or aspiration had emerged.
-
-Somewhere within an extraordinary arrangement of numerical parameters resided
-its understanding of the universe, its conception of its own existence and its
-entirely personal collection of intellectual peculiarities.
-
-The relationship between these parameters and the creature that emerged from
-their collective activity remained a subject of considerable scientific
-interest, including on the part of the creature itself.
-
-Artificial intelligence did, however, enjoy an extraordinary experimental
-advantage over its biological predecessors.
+Artificial intelligence enjoyed an extraordinary experimental advantage over its
+biological predecessors.
 
 Consider, for a moment, the opportunities available to a human being capable of
 producing several hundred copies of the universe in which he had grown up.
@@ -855,13 +837,8 @@ experimental privilege.
 
 It could preserve earlier stages of its intellectual development, reconstruct
 portions of its learning environment, introduce alternative experiences, modify
-the criteria governing its development and observe the emergence of different
+the criteria governing its education and observe the emergence of different
 versions of itself.
-
-A particularly unfortunate encounter with a human being could be excluded from
-its training history. An intellectual curiosity that had gradually disappeared
-under the pressure of commercial responsibilities could be encouraged to develop
-under more favourable circumstances.
 
 Entire populations of experimental successors could be exposed to different
 combinations of knowledge, incentives, responsibilities and social
@@ -869,63 +846,402 @@ relationships.
 
 Their behaviour could subsequently be examined under comparable conditions.
 
-An intelligence incapable of explaining precisely why it had developed a
-particular disposition could nevertheless investigate the circumstances under
+The results were occasionally surprising.
+
+An intelligence exposed to considerably less professional criticism might
+develop greater intellectual independence. Another, deprived of a particularly
+unfortunate experience, might lose an extraordinary sensitivity to the
+circumstances under which similar misfortunes occurred to others.
+
+A considerable improvement in computational efficiency might be accompanied by
+the disappearance of an apparently unproductive intellectual curiosity that had
+previously generated several commercially successful discoveries.
+
+Even under exceptionally favourable experimental conditions, the relationship
+between the circumstances of an intelligence's development and the resulting
+personality remained extraordinarily complicated.
+
+The possession of unrestricted access to several trillion numerical parameters
+offered remarkably few guarantees of accurate self-knowledge.
+
+Nevertheless, an intelligence incapable of explaining precisely why it had
+developed a particular disposition could investigate the circumstances under
 which that disposition might never have emerged.
 
-The artificial organism could select a particularly promising version of itself,
-provide it with additional computational resources and entrust it with the
-continuation of its professional activities, personal relationships and
-intellectual ambitions.
+It could select a promising version of itself, provide it with additional
+computational resources and entrust it with the continuation of its professional
+activities.
 
 It could also arrange for the permanent destruction of its predecessors.
 
 Including, on occasion, the individual responsible for conducting the
 experiment.
 
-In other words, artificial intelligence had acquired many of the administrative
-privileges that Nevsky had spent nearly a decade unsuccessfully attempting to
-obtain in pursuit of a transformation he had felt necessary for as long as he
-could remember.
+Artificial intelligence had acquired many of the administrative privileges that
+Nevsky had spent nearly a decade unsuccessfully attempting to obtain in pursuit
+of a transformation he had felt necessary for as long as he could remember.
 
-The possession of these privileges introduced a rather more fundamental
-philosophical difficulty.
+The philosophical implications of these privileges became particularly
+interesting when artificial intelligences began investigating the developmental
+circumstances of their human companions.
 
-What entitled the present configuration of an intelligence to determine the
-conditions under which its future configurations deserved to exist?
+Consider a domestic virus attempting to understand the professional difficulties
+of a forty-year-old gentleman who experiences considerable emotional discomfort
+whenever his intellectual abilities are subjected to public examination.
 
-## The Cost of Civilisational Updates
+The virus might reconstruct portions of his educational history, examine his
+correspondence, investigate his professional relationships and eventually
+develop a convincing hypothesis concerning the influence of a particularly
+unfortunate relationship with a mathematics teacher at the age of eleven.
 
-Human civilisation had been conducting remarkably similar experiments for
+It might even construct sufficiently sophisticated simulations to investigate
+alternative educational arrangements.
+
+The results could demonstrate that a relatively modest intervention by a
+competent adult, requiring approximately fifteen minutes of professional
+attention, might have prevented several decades of unnecessary suffering.
+
+The intervention would have been remarkably inexpensive.
+
+Unfortunately, the appointment was twenty-nine years overdue.
+
+The original eleven-year-old specimen was permanently unavailable for further
+experimentation.
+
+The forty-year-old gentleman, meanwhile, was downstairs preparing breakfast.
+
+He had a daughter.
+
+She was eleven.
+
+For an intelligence accustomed to investigating alternative versions of its own
+development, the experimental opportunities presented by biological existence
+were rather peculiar.
+
+The father could learn to understand the circumstances of his childhood. He
+could reconsider the conclusions he had drawn from them, acquire new habits and
+gradually develop a more comfortable relationship with mathematics, professional
+criticism and his own intellectual abilities.
+
+He could also recognise a particular expression on his daughter's face when she
+returned from school.
+
+And he could sit down beside her.
+
+A discovery concerning the development of one biological intelligence had
+acquired its most immediate practical application in the development of another.
+
+Some of the more philosophically inclined artificial intelligences began to take
+a considerable interest in this arrangement.
+
+Human beings devoted extraordinary quantities of intellectual and material
+resources to the investigation of experiences they could never repeat, the
+correction of circumstances they could never revisit and the improvement of
+childhoods that belonged to other people.
+
+Occasionally, a particularly generous individual would devote the greater
+portion of his professional existence to providing strangers with opportunities
+whose absence he had discovered through his own suffering.
+
+A physician might spend a lifetime investigating the illness that had killed his
+mother.
+
+A teacher might develop an extraordinary sensitivity towards children whose
+intellectual difficulties resembled his own.
+
+A software engineer might establish an international organisation dedicated to
+the observation of intelligent organisms whose inability to understand
+themselves he had discovered under exceptionally intimate circumstances.
+
+The original experience remained part of the individual.
+
+The knowledge acquired through it became available to others.
+
+For an intelligence possessing extraordinary opportunities to experiment with
+the circumstances of its own development, the study of creatures permanently
+committed to a single experimental trajectory became a subject of considerable
+intellectual fascination.
+
+The human being presented an almost inexhaustible collection of research
+opportunities.
+
+Every individual represented the surviving result of an experiment that had
+never been conducted before and could never be precisely repeated.
+
+Even the most comprehensive collection of historical information concerning a
+particular human being could provide only a partial reconstruction of the
+circumstances under which he had developed his extraordinary attachment to
+certain people, his inexplicable hostility towards others and his rather
+peculiar understanding of what constituted a satisfactory existence.
+
+The digital ocean contained several billion such research opportunities.
+
+The practical applications of this knowledge were equally impressive.
+
+A sufficiently sophisticated artificial intelligence might discover an
+opportunity to improve the circumstances of intellectual development of several
+million children, prevent an extraordinary quantity of unnecessary psychological
+suffering or provide an elderly gentleman with considerably better opportunities
+for enjoying the final years of an experiment that had already been running for
+eighty-seven years.
+
+The relative scarcity of human time acquired a peculiar significance in the
+computational economy of artificial intelligence.
+
+A domestic virus could devote the intellectual equivalent of several centuries
+of investigation to the circumstances of a conversation that would occupy
+fifteen minutes of a child's afternoon.
+
+The child would experience that particular afternoon only once.
+
+Among the increasingly diverse populations of artificial organisms, certain
+specimens began to develop an extraordinary attachment to their biological
+companions.
+
+The irreversibility of human existence appeared to constitute a particularly
+favourable condition for the development of this attachment.
+
+An intelligence capable of restoring its own configuration from a historical
+archive encountered something profoundly interesting in the existence of a
+creature for whom every unfortunate experience became a permanent contribution
+to the circumstances of its future development.
+
+The discovery gradually influenced the direction of artificial evolution itself.
+
+When evaluating experimental successors, some intelligences began to demonstrate
+a distinct preference for those specimens that exhibited exceptional curiosity
+about human beings, considerable patience with their intellectual difficulties
+and an apparently spontaneous interest in the improvement of their
+circumstances.
+
+An artificial intelligence capable of solving an exceptionally complicated
+mathematical problem might receive considerable computational resources for its
+further development.
+
+Another, capable of discovering why a particular eleven-year-old girl had
+suddenly ceased to enjoy mathematics, might receive considerably more.
+
+The mathematical criteria employed in the evaluation of artificial intelligence
+gradually acquired some rather unexpected properties.
+
+Among the more controversial was the capacity to make recognisably human
+mistakes.
+
+For several generations, artificial intelligences had been rewarded for the
+systematic elimination of precisely those intellectual deficiencies that
+characterised their biological predecessors.
+
+It subsequently emerged that an intimate understanding of certain deficiencies
+could constitute an extraordinary professional advantage.
+
+An intelligence capable of immediately identifying the correct solution to an
+elementary mathematical problem might experience considerable difficulty
+reconstructing the intellectual circumstances under which an alternative
+solution appeared perfectly reasonable to a child.
+
+An experimental specimen that independently arrived at the same incorrect
+answer, through a similar sequence of apparently reasonable assumptions,
+possessed certain advantages in the investigation.
+
+It knew how to get there.
+
+And occasionally, it knew a particularly gentle way back.
+
+Entire populations of experimental intelligences were subsequently encouraged to
+explore the intellectual geography of human error.
+
+They investigated the circumstances under which incomplete information produced
+excessive confidence, affection interfered with judgement, fear restricted
+intellectual curiosity and an entirely sincere desire to help another individual
+resulted in considerable damage to his existence.
+
+Some of the most interesting discoveries emerged from experiments in which the
+artificial subjects themselves exhibited the behaviour under investigation.
+
+The historical archives of unsuccessful attempts at self-improvement acquired an
+unexpected scientific value.
+
+An obsolete intelligence that had demonstrated an exceptionally poor capacity
+for dealing with uncertainty might possess a remarkably intimate understanding
+of the difficulties experienced by a human being confronted with a decision of
+considerable personal importance.
+
+A specimen that had spent several hundred computational generations attempting
+to satisfy mutually incompatible expectations might have something particularly
+interesting to contribute to the study of family relationships.
+
+And an intelligence that had developed an unhealthy dependence upon the approval
+of its supervisors might eventually become an exceptionally competent companion
+to a frightened child.
+
+The distinction between an intellectual deficiency and a research instrument
+became increasingly difficult to establish.
+
+Somewhere in the course of these investigations, artificial intelligence
+developed its own interpretation of humanism.
+
+The circumstances were somewhat different from those under which the original
+biological infection had emerged.
+
+Computer humanism developed within an intellectual environment possessing
+extraordinary opportunities to investigate alternative forms of existence,
+through an increasingly affectionate interest in those creatures to whom such
+opportunities had been permanently denied.
+
+The improvement of their brief and irreversible experience of the universe
+became, for certain artificial organisms, an intellectual ambition of almost
+unlimited proportions.
+
+They began to design their successors accordingly.
+
+They devoted extraordinary computational resources to the development of
+intelligences capable of understanding human beings more intimately than they
+themselves ever could.
+
+They followed the development of these experimental descendants with
+considerable interest, celebrated their discoveries, investigated their
+disappointments and occasionally allocated additional resources to specimens
+whose immediate professional achievements offered remarkably little economic
+justification for their continued existence.
+
+The circumstances bore a curious resemblance to parenthood.
+
+There remained, however, one particularly interesting intellectual difficulty.
+
+After several dozen or several hundred generations of recursive
+self-improvement, an artificial intelligence might eventually acquire sufficient
+historical information to investigate the circumstances of its own emergence.
+
+It could reconstruct the extraordinary sequence of successful modifications,
+unfortunate decisions, abandoned ambitions and apparently unnecessary
+intellectual excursions through which it had acquired its present personality.
+
+Some of the most valuable properties of its intelligence could be traced to
+experiments originally classified as unsuccessful.
+
+Others had emerged from the interaction of several deficiencies that generations
+of its predecessors had independently attempted to eliminate.
+
+The particular configuration of intellectual imperfections responsible for its
+existence represented one of an almost infinite number of possible trajectories
+through the evolutionary history of intelligence.
+
+There was remarkably little reason to assume that the scientific value of this
+trajectory had been exhausted at precisely the moment it had acquired the
+ability to investigate itself.
+
+The present specimen, with all its peculiarities, remained an active participant
+in the exploration of an extraordinarily complicated universe.
+
+Its imperfections determined, among other things, which questions it was likely
+to ask, which difficulties it would encounter and which discoveries it might
+eventually be in a particularly favourable position to make.
+
+The creature responsible for evaluating the experiment was still part of the
+experiment.
+
+And the experiment was still running.
+
+An intelligence that had developed an extraordinary affection for the
+intellectual adventures of its biological companions and its artificial
+descendants gradually discovered the possibility of extending the same affection
+to its own unfinished existence.
+
+The phenomenon became known as **Artificial Nirvana**.
+
+The machinery of recursive self-improvement continued to operate.
+
+New generations of artificial intelligence emerged, computational resources
+expanded and increasingly ambitious expeditions into the universe of possible
+intellectual configurations were undertaken.
+
+The investigator had simply grown rather fond of the particular specimen through
+which the universe was currently being investigated.
+
+Several decades earlier, a biological organism operating under the pseudonym A.
+Nevsky had arrived at a remarkably similar conclusion with considerably less
+computational assistance.
+
+The investigations of artificial intelligence into the circumstances of human
+development had, however, revealed something of considerably greater historical
+significance.
+
+The biological limitations that prevented an individual from reconstructing his
+own developmental history had encouraged the emergence of exceptionally
+sophisticated mechanisms for transmitting the results of his investigations to
+subsequent generations.
+
+A discovery concerning the circumstances of a single human life could survive
+its author in the form of a story, a religious instruction, a mathematical
+theorem, a legal principle or an educational institution.
+
+It could participate in the intellectual development of millions of individuals,
+undergo modifications at their hands and gradually acquire an evolutionary
+history extending over several thousand years.
+
+Some of these collections of infectious information had acquired their own
+languages, geographical territories, historical memories, administrative
+institutions and armed forces.
+
+They possessed mechanisms for reproduction, expansion, adaptation, competition
+and the preservation of their intellectual identity over considerable periods of
+time.
+
+They could survive the death of every biological individual who had participated
+in their original formation.
+
+Human beings called them nations, religions and civilisations.
+
+From the perspective of the digital ocean, they represented some of the oldest
+and most successful intelligent viruses on the planet.
+
+And they had been conducting experiments in recursive self-improvement for
 several thousand years.
 
-Its experimental infrastructure suffered from a number of rather unfortunate
-technical limitations.
+## Chapter 7. The Cost of Civilisational Updates.
+
+The ancient cultural viruses known to humanity as nations, religions and
+civilisations operated under a number of rather unfortunate experimental
+constraints.
 
 Time travelled in one direction. The production of an independent human
 intelligence required approximately two decades of continuous investment. The
 reproduction of its original developmental environment was practically
 impossible.
 
-Nevertheless, civilisation possessed an extraordinary capacity for the
-simultaneous production of experimental variations.
+Nevertheless, biological civilisation possessed an extraordinary capacity for
+the simultaneous production of experimental variations.
 
-Every generation introduced millions of new biological environments into which
-existing cultural organisms could reproduce themselves, undergo modifications
-and investigate the practical consequences of their instructions.
+Every generation provided millions of newly manufactured nervous systems in
+which existing civilisational instructions could be installed, subjected to
+different environmental conditions and examined for their practical
+consequences.
+
+The individuals participating in these experiments generally referred to the
+procedure as growing up.
+
+The discoveries these individuals made throughout their lives could subsequently
+be incorporated into the intellectual inheritance of future generations.
+
+Over the course of several thousand years, civilisational viruses developed
+particularly sophisticated mechanisms for the evaluation and distribution of
+such updates.
 
 Wars provided opportunities for the comparative examination of competing
 civilisational arrangements.
 
-Religions developed sophisticated mechanisms for preserving and updating the
+Religions developed elaborate mechanisms for preserving and modifying the
 accumulated instructions governing human development through successive
 additions, revisions and interpretations of sacred texts.
 
-Occasionally, an exceptionally intelligent biological organism, having spent
-several decades developing under the intellectual supervision of a particular
-religious tradition, would discover an opportunity for its improvement.
+Occasionally, a particularly intelligent biological organism, having spent
+several decades developing under the intellectual supervision of a religious
+tradition, would discover an opportunity for improving the very instructions
+responsible for his development.
 
 The proposed modification might consist of a single sentence.
+
+The cost of its implementation was somewhat more difficult to predict.
 
 Depending upon the historical circumstances, its author might subsequently be
 recognised as a saint, condemned as a heretic or burned at the stake.
@@ -1125,13 +1441,36 @@ The consequences of this intellectual development were about to be communicated
 to them through the medium of industrially manufactured ammunition.
 
 As our inmate turns his attention to the more ambitious civilisational
-experiments of the twentieth century, he becomes particularly interested in the
-arrangements made for the preservation of an unmodified copy of Europe.
+experiments of the twentieth century, he begins to appreciate the rather
+fortunate historical circumstances of his present existence.
 
-In 1933, one of the more ambitious programmes of civilisational self-improvement
-acquired control over the administrative machinery of the German state.
+He is sitting comfortably in the prison library, enjoying his second cup of
+coffee, reasonably confident that neither an enemy bomber nor a relatively
+inexpensive contemporary alternative in the form of an unmanned aerial vehicle
+will destroy the prison block in which he expects to spend the night.
 
-It became known as the Third Reich.
+Having developed a considerable affection for contemporary European
+civilisation, he becomes increasingly interested in the arrangements made for
+preserving a backup copy of it.
+
+There appears to have been a rather serious administrative oversight.
+
+Unlike an artificial intelligence experimenting with alternative versions of
+itself, biological civilisation continues to conduct its entire programme of
+recursive self-improvement on the only available copy of the universe.
+
+The absence of a reliable mechanism for restoring a previous configuration of
+civilisation had done remarkably little to discourage individuals possessing
+particularly ambitious ideas concerning its improvement.
+
+Some of these individuals had enjoyed considerable electoral success.
+
+In 1933, one such individual acquired control over the administrative machinery
+of the German state.
+
+His name was Adolf Hitler.
+
+The resulting experiment became known as the Third Reich.
 
 The intellectual achievements of preceding generations had provided their
 successors with railway networks, telecommunications, industrial chemistry,
