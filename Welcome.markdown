@@ -14,7 +14,7 @@ Next: https://yelizariev.github.io/Next-Slide-Please.html
 
 *On the peculiar difficulties of remaining human in a posthuman civilisation.*
 
-## Chapter 1. The Domestic Virus.
+## Chapter 1. The Age of AI Viruses.
 
 Nobody remembers precisely when it became impossible to distinguish, on the
 other end of an Internet connection, a human being operating a computer from a
