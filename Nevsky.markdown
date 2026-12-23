@@ -14,11 +14,11 @@ TELEPORT:
 
 [Chapter 1. The Domestic Virus.](/Book/Nevsky/01.mp3)
 
-[Chapter 2. The Posthuman Condition.](/Book/Nevsky/0.mp3)
+[Chapter 2. The Posthuman Condition.](/Book/Nevsky/02.mp3)
 
-[Chapter 3. The Problem of Observation.](/Book/Nevsky/0.mp3)
+[Chapter 3. The Problem of Observation.](/Book/Nevsky/03.mp3)
 
-[Chapter 4. A. Nevsky.](/Book/Nevsky/0.mp3)
+[Chapter 4. A. Nevsky.](/Book/Nevsky/04.mp3)
 
 Chapter 5. Nirvana.
 

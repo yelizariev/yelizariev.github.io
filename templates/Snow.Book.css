@@ -58,13 +58,6 @@ body.audiobook .singularity {
     margin-bottom: .3em;
 }
 
-.audiobook .singularity-content a[href^="mailto:"] {
-    color: var(--book-gold);
-    text-decoration: underline;
-    text-decoration-color: #efc68d80;
-    text-underline-offset: .25em;
-}
-
 .audiobook .singularity-content p:has(> .book-chapter) {
     margin: 0;
 }
