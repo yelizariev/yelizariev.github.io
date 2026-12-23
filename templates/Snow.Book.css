@@ -1,0 +1,175 @@
+/* Load after Snow.Slide.css */
+html:has(> body.audiobook), body.audiobook {
+    height: auto;
+    min-height: 100%;
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+html:has(> body.audiobook) {
+    scroll-padding-bottom: var(--book-height, 0px);
+}
+
+body.audiobook {
+    margin: 0;
+    --book-gold: #efc68d;
+    --book-serif: "Cormorant Garamond", Georgia, serif;
+}
+
+body.audiobook .singularity {
+    height: auto;
+    min-height: 100svh;
+    box-sizing: border-box;
+    padding-bottom: calc(5vh + var(--book-height, 0px));
+}
+
+.audiobook .singularity-content {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.audiobook .singularity-content > h1 {
+    margin-bottom: .3em;
+    text-wrap: balance;
+}
+
+.audiobook .singularity-content > h1 + p,
+.audiobook .singularity-content > hr + p + p {
+    font: italic 400 1.35em/1.3 var(--book-serif);
+    color: #d2deec;
+    text-wrap: pretty;
+}
+
+.audiobook .singularity-content > h1 + p {
+    margin-bottom: 1.35em;
+}
+
+.audiobook .singularity-content > hr {
+    width: 45%;
+    height: 1px;
+    border: 0;
+    margin: 1.8em 0 1.4em;
+    background: linear-gradient(90deg, #efc68d99, transparent);
+}
+
+.audiobook .singularity-content > hr + p {
+    font: 500 1.55em/1.2 var(--book-serif);
+    color: #f5f8fc;
+    margin-bottom: .3em;
+}
+
+.audiobook .singularity-content a[href^="mailto:"] {
+    color: var(--book-gold);
+    text-decoration: underline;
+    text-decoration-color: #efc68d80;
+    text-underline-offset: .25em;
+}
+
+.audiobook .singularity-content p:has(> .book-chapter) {
+    margin: 0;
+}
+
+.audiobook .book-chapter + br { display: none; }
+
+.audiobook .singularity-content .book-chapter {
+    display: flex;
+    align-items: center;
+    gap: .85em;
+    padding: .45em 0;
+    min-height: 44px;
+    box-sizing: border-box;
+    color: #dce5f0;
+    line-height: 1.45;
+    text-decoration: none;
+}
+
+.audiobook .book-chapter::before {
+    content: "";
+    flex: none;
+    width: .65em;
+    height: .75em;
+    background: var(--book-gold);
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    opacity: .55;
+}
+
+.audiobook .book-chapter.is-playing::before {
+    clip-path: none;
+    background: linear-gradient(90deg, currentColor 35%, transparent 35% 65%, currentColor 65%);
+}
+
+.audiobook .singularity-content .book-chapter:is(:hover, :focus-visible, [aria-current]) {
+    color: var(--book-gold);
+}
+
+.audiobook .book-chapter:is(:hover, :focus-visible, [aria-current])::before {
+    opacity: 1;
+}
+
+/* Fixed player, measured by Snow.Book.js */
+.audiobook .book-player {
+    position: fixed;
+    z-index: 100;
+    inset: auto 0 0;
+    padding: 12px 6vw calc(12px + env(safe-area-inset-bottom));
+    background: rgba(7, 15, 27, .91);
+    backdrop-filter: blur(18px);
+    border-top: 1px solid #dbeaff24;
+    color: #e0ebf6;
+    font: 400 15px/1.4 Inter, sans-serif;
+    color-scheme: dark;
+}
+
+.audiobook .book-player[hidden] { display: none; }
+
+.audiobook .book-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) 44px minmax(280px, 3fr) 44px 44px;
+    align-items: center;
+    gap: 6px;
+}
+
+.audiobook .book-title {
+    font: 500 22px/1.2 var(--book-serif);
+    color: var(--book-gold);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow-wrap: anywhere;
+}
+
+.audiobook .book-bar audio {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+}
+
+.audiobook .book-bar button {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    color: inherit;
+    font: 24px/1 sans-serif;
+    height: 44px;
+    cursor: pointer;
+}
+
+.audiobook .book-bar button:disabled { opacity: .3; cursor: default; }
+.audiobook .book-bar button:enabled:hover { color: var(--book-gold); }
+.audiobook .book-error { color: #ffcebd; }
+
+@media (max-width: 850px) {
+    body.audiobook .singularity {
+        padding-bottom: calc(8vh + var(--book-height, 0px));
+    }
+
+    .audiobook .book-player { padding: 4px 2vw calc(8px + env(safe-area-inset-bottom)); }
+    .audiobook .book-bar {
+        grid-template-columns: 44px minmax(0, 1fr) 44px;
+        gap: 0;
+    }
+    .audiobook .book-title { grid-column: 1 / 3; padding-left: 10px; font-size: 19px; }
+    .audiobook .book-close { grid-area: 1 / 3; }
+}

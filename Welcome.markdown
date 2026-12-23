@@ -1747,7 +1747,7 @@ the founders of the United Nations.
 
 He proposed to begin with a single computer.
 
-## The Virus at the Keyboard
+## Chapter 8. The Virus at the Keyboard.
 
 The computer itself appeared to be in excellent health.
 
@@ -1981,7 +1981,7 @@ biological.
 Artificial Viruses would become an important subject of observation
 somewhat later.
 
-## Observing Biological Viruses
+## Chapter 9. Observing Biological Viruses.
 
 The philosophical circumstances under which Nevsky had arrived at his
 understanding of human nature were of remarkably little interest to his first
@@ -2164,7 +2164,7 @@ recover money.
 
 Both parties were generally satisfied with the arrangement.
 
-## Observing Artificial Viruses
+## Chapter 10. Observing Artificial Viruses.
 
 For several decades, the delegation of considerable economic and
 administrative authority to an intelligent organism whose internal processes
@@ -2363,7 +2363,7 @@ An investigation commissioned to establish what was wrong with the management of
 an organisation occasionally revealed certain difficulties among its
 shareholders.
 
-## The Domestic Inspection
+## Chapter 11. The Domestic Inspection.
 
 In several countries, independent inspection of domestic artificial
 intelligences eventually became a statutory requirement.
@@ -2467,7 +2467,7 @@ and institutional infrastructure.
 
 Symbiosis had become a matter of public administration.
 
-## The Last Filter
+## Chapter 12. The Last Filter.
 
 By the second decade of the Singularity, the relationship between biological and
 computational civilisation had acquired an extraordinary degree of complexity.
