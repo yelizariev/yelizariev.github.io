@@ -39,7 +39,9 @@ def remove_front_matter(markdown_content):
 
 def compile_markdown_to_html(markdown_content: str, eval_context: dict) -> str:
     """Convert Markdown to HTML and apply custom transformations (witch, mermaid, links, images)."""
+    yaml_data = extract_yaml_front_matter(markdown_content)
     markdown_content = remove_front_matter(markdown_content)
+    teleport = yaml_data.get("TELEPORT", "https://yelizariev.github.io/?debug=%s")
 
     # Compile Markdown content to HTML using GitHub-flavored extensions
     html = markdown.markdown(
@@ -100,12 +102,13 @@ def compile_markdown_to_html(markdown_content: str, eval_context: dict) -> str:
             pre_tag.string = code_tag.string or ""
 
     # Rewrite all <a href> to a debug URL
-    for a in soup.find_all("a", href=True):
-        original_url = a["href"]
-        if original_url.startswith(("mailto:", "javascript:", "#")):
-            continue
-        escaped_url = urllib.parse.quote(original_url, safe="")
-        a["href"] = f"https://yelizariev.github.io/?debug={escaped_url}"
+    if teleport:
+        for a in soup.find_all("a", href=True):
+            original_url = a["href"]
+            if original_url.startswith(("mailto:", "javascript:", "#")):
+                continue
+            escaped_url = urllib.parse.quote(original_url, safe="")
+            a["href"] = teleport % escaped_url
 
     # VooDoo Magic: wrap lone images and remove empty paragraphs
     for p in soup.find_all("p"):
