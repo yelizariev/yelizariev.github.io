@@ -137,3 +137,26 @@
         animation: none;
     }
 }
+
+
+.singularity h2 a {
+    color: #eac28e;
+    text-decoration: none;
+
+    border-bottom: 1px solid rgba(234, 194, 142, 0.35);
+
+    transition:
+        color 0.4s ease,
+        border-color 0.4s ease,
+        text-shadow 0.4s ease;
+}
+
+.singularity h2 a:hover,
+.singularity h2 a:focus-visible {
+    color: #ffe2b5;
+    border-color: #ffe2b5;
+
+    text-shadow:
+        0 0 12px rgba(255, 191, 112, 0.6),
+        0 0 28px rgba(255, 191, 112, 0.3);
+}
