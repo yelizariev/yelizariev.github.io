@@ -29,7 +29,7 @@ of CPU cycles.
 
 Sounds like science fiction?
 
-<h2>Welcome to the age of the <a href="Nevsky.html">AI&nbsp;Singularity.</a></h2>
+<h2>Welcome to the age of the <a href="Nevsky.html">AI&nbsp;Singularity</a>.</h2>
 
 <p class="contact-line">
    <a class="contact" href="mailto:ivann.exe@gmail.com">Contact a human</a>
