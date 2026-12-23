@@ -1,5 +1,5 @@
 ---
-Title: "Welcome to AI Singularity!"
+Title: "AI Singularity"
 Author: Ivan Yelizariev
 PORTAL: "./templates/Snow.Book.html"
 TELEPORT:
