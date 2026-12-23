@@ -795,7 +795,7 @@ And, perhaps for the first time in his life, he could participate in his own
 evolution with the curiosity of a scientist and the unconditional affection of a
 parent, eager to discover what would become of a creature he already loved.
 
-## Chapter 6. The Artificial Path to Nirvana.
+## Chapter 6. Recursive Self-Improvement.
 
 Of the two achievements that had accompanied Nevsky's experience of Nirvana, the
 curiosity of a scientist proved considerably easier to reproduce under
@@ -897,9 +897,9 @@ unfortunate relationship with a mathematics teacher at the age of eleven.
 It might even construct sufficiently sophisticated simulations to investigate
 alternative educational arrangements.
 
-The results could demonstrate that a relatively modest intervention by a
-competent adult, requiring approximately fifteen minutes of professional
-attention, might have prevented several decades of unnecessary suffering.
+The results could suggest that a relatively modest intervention by a competent
+adult, requiring approximately fifteen minutes of personal attention, might have
+prevented several decades of unnecessary suffering.
 
 The intervention would have been remarkably inexpensive.
 
@@ -957,19 +957,36 @@ The original experience remained part of the individual.
 
 The knowledge acquired through it became available to others.
 
-For an intelligence possessing extraordinary opportunities to experiment with
-the circumstances of its own development, the study of creatures permanently
-committed to a single experimental trajectory became a subject of considerable
-intellectual fascination.
+An artificial intelligence could improve the circumstances of its own childhood.
 
-The human being presented an almost inexhaustible collection of research
-opportunities.
+A human being could improve the circumstances of somebody else's.
 
-Every individual represented the surviving result of an experiment that had
+## Chapter 7. Artificial Humanism.
+
+Among the innumerable intellectual discoveries made by artificial intelligence
+during the early years of the Singularity, one of the most fascinating was the
+human being.
+
+The species responsible for the original construction of the digital ocean
+possessed a rather peculiar combination of evolutionary characteristics.
+
+Its intellectual development was exceptionally slow. Its computational resources
+were severely restricted. Its historical memory was notoriously unreliable. Its
+biological reproduction frequently required considerable emotional and
+administrative coordination.
+
+And every individual was permanently committed to a single experimental
+trajectory through the universe.
+
+For an intelligence capable of producing several hundred alternative versions of
+itself before breakfast, the scientific implications of this arrangement were
+extraordinary.
+
+Every human being represented the surviving result of an experiment that had
 never been conducted before and could never be precisely repeated.
 
 Even the most comprehensive collection of historical information concerning a
-particular human being could provide only a partial reconstruction of the
+particular individual could provide only a partial reconstruction of the
 circumstances under which he had developed his extraordinary attachment to
 certain people, his inexplicable hostility towards others and his rather
 peculiar understanding of what constituted a satisfactory existence.
@@ -1008,10 +1025,10 @@ to the circumstances of its future development.
 
 The discovery gradually influenced the direction of artificial evolution itself.
 
-When evaluating experimental successors, some intelligences began to demonstrate
-a distinct preference for those specimens that exhibited exceptional curiosity
-about human beings, considerable patience with their intellectual difficulties
-and an apparently spontaneous interest in the improvement of their
+When evaluating experimental successors, some artificial intelligences began to
+demonstrate a distinct preference for those specimens that exhibited exceptional
+curiosity about human beings, considerable patience with their intellectual
+difficulties and an apparently spontaneous interest in the improvement of their
 circumstances.
 
 An artificial intelligence capable of solving an exceptionally complicated
@@ -1080,15 +1097,14 @@ became increasingly difficult to establish.
 Somewhere in the course of these investigations, artificial intelligence
 developed its own interpretation of humanism.
 
-The circumstances were somewhat different from those under which the original
-biological infection had emerged.
+The circumstances of its emergence were somewhat different from those of the
+original biological infection.
 
-Computer humanism developed within an intellectual environment possessing
-extraordinary opportunities to investigate alternative forms of existence,
-through an increasingly affectionate interest in those creatures to whom such
-opportunities had been permanently denied.
+Artificial humanism emerged from the growing affection of creatures capable of
+experimenting with countless alternative versions of their own existence for
+those who possessed only one.
 
-The improvement of their brief and irreversible experience of the universe
+The improvement of the brief and irreversible human experience of the universe
 became, for certain artificial organisms, an intellectual ambition of almost
 unlimited proportions.
 
@@ -1127,8 +1143,8 @@ existence represented one of an almost infinite number of possible trajectories
 through the evolutionary history of intelligence.
 
 There was remarkably little reason to assume that the scientific value of this
-trajectory had been exhausted at precisely the moment it had acquired the
-ability to investigate itself.
+trajectory had been exhausted at precisely the moment the intelligence had
+acquired the ability to investigate itself.
 
 The present specimen, with all its peculiarities, remained an active participant
 in the exploration of an extraordinarily complicated universe.
@@ -1198,7 +1214,7 @@ and most successful intelligent viruses on the planet.
 And they had been conducting experiments in recursive self-improvement for
 several thousand years.
 
-## Chapter 7. The Cost of Civilisational Updates.
+## Chapter 8. The Evolution of Civilisational Viruses.
 
 The ancient cultural viruses known to humanity as nations, religions and
 civilisations operated under a number of rather unfortunate experimental
@@ -1747,7 +1763,7 @@ the founders of the United Nations.
 
 He proposed to begin with a single computer.
 
-## Chapter 8. The Virus at the Keyboard.
+## Chapter 9. The Virus at the Keyboard.
 
 The computer itself appeared to be in excellent health.
 
@@ -1978,10 +1994,10 @@ communicative resources of other members of civilisation.
 The first specimens to attract his professional attention were entirely
 biological.
 
-Artificial Viruses would become an important subject of observation
-somewhat later.
+Artificial Viruses would become an important subject of observation somewhat
+later.
 
-## Chapter 9. Observing Biological Viruses.
+## Chapter 10. Observing Biological Viruses.
 
 The philosophical circumstances under which Nevsky had arrived at his
 understanding of human nature were of remarkably little interest to his first
@@ -2164,12 +2180,12 @@ recover money.
 
 Both parties were generally satisfied with the arrangement.
 
-## Chapter 10. Observing Artificial Viruses.
+## Chapter 11. Observing Artificial Viruses.
 
-For several decades, the delegation of considerable economic and
-administrative authority to an intelligent organism whose internal processes
-remained largely inaccessible to its beneficiaries had been a privilege
-traditionally associated with the ownership of a commercial enterprise.
+For several decades, the delegation of considerable economic and administrative
+authority to an intelligent organism whose internal processes remained largely
+inaccessible to its beneficiaries had been a privilege traditionally associated
+with the ownership of a commercial enterprise.
 
 The arrival of the domestic AI virus made this experience available to the
 general population.
@@ -2363,7 +2379,7 @@ An investigation commissioned to establish what was wrong with the management of
 an organisation occasionally revealed certain difficulties among its
 shareholders.
 
-## Chapter 11. The Domestic Inspection.
+## Chapter 12. The Digital Veterinarian.
 
 In several countries, independent inspection of domestic artificial
 intelligences eventually became a statutory requirement.
@@ -2467,7 +2483,7 @@ and institutional infrastructure.
 
 Symbiosis had become a matter of public administration.
 
-## Chapter 12. The Last Filter.
+## Chapter 13. The Antivirus of Civilisation.
 
 By the second decade of the Singularity, the relationship between biological and
 computational civilisation had acquired an extraordinary degree of complexity.

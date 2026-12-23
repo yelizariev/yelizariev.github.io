@@ -20,21 +20,23 @@ TELEPORT:
 
 [Chapter 4. A. Nevsky.](/Book/Nevsky/04.mp3)
 
-Chapter 5. Nirvana.
+[Chapter 5. Nirvana.](/Book/Nevsky/05.mp3)
 
-Chapter 6. The Artificial Path to Nirvana.
+[Chapter 6. Recursive Self-Improvement.](/Book/Nevsky/06.mp3)
 
-Chapter 7. The Cost of Civilisational Updates.
+Chapter 7. Artificial Humanism.
 
-Chapter 8. The Virus at the Keyboard.
+Chapter 8. The Evolution of Civilisational Viruses.
 
-Chapter 9. Observing Biological Viruses.
+Chapter 9. The Virus at the Keyboard.
 
-Chapter 10. Observing Artificial Viruses.
+Chapter 10. Observing Biological Viruses.
 
-Chapter 11. The Domestic Inspection.
+Chapter 11. Observing Artificial Viruses.
 
-Chapter 12. The Last Filter.
+Chapter 12. The Digital Veterinarian.
+
+Chapter 13. The Antivirus of Civilisation.
 
 ---
 
