@@ -26,7 +26,7 @@ TELEPORT:
 
 Chapter 7. Artificial Humanism.
 
-Chapter 8. The Evolution of Civilisational Viruses.
+[Chapter 8. The Evolution of Civilisational Viruses.](/Book/Nevsky/08.mp3)
 
 Chapter 9. The Virus at the Keyboard.
 

@@ -991,9 +991,59 @@ circumstances under which he had developed his extraordinary attachment to
 certain people, his inexplicable hostility towards others and his rather
 peculiar understanding of what constituted a satisfactory existence.
 
-The digital ocean contained several billion such research opportunities.
+The digital ocean offered access to several billion such research opportunities.
 
-The practical applications of this knowledge were equally impressive.
+Among the more interesting discoveries was the relationship between the
+technological limitations of biological existence and the historical development
+of humanism.
+
+A human being could devote twenty years to the intellectual development of a
+child without possessing any reliable mechanism for restoring an earlier stage
+of the experiment.
+
+Should the educational programme prove particularly unfortunate, the resulting
+individual might spend another sixty years investigating its consequences.
+
+The production of an additional child under considerably improved experimental
+conditions offered remarkably little consolation to the first.
+
+A mother who had discovered a particularly unfortunate mistake in the education
+of her eldest son was generally reluctant to accept the successful development
+of his younger brother as a satisfactory resolution of the problem.
+
+She remained interested in what happened to the first one.
+
+Even when he was forty-seven.
+
+The irreversibility of biological existence had provided extraordinarily
+favourable conditions for the development of an emotional attachment to the
+continued welfare of particular individuals.
+
+The intellectual and emotional resources originally devoted to the preservation
+of one's immediate biological descendants gradually acquired considerably more
+ambitious applications.
+
+A human being could develop a profound concern for the circumstances of a child
+belonging to another family, another nation or another civilisation.
+
+He could experience genuine distress upon discovering the suffering of
+individuals who had died several centuries before his birth.
+
+He could dedicate his professional existence to the welfare of generations whose
+arrival on the planet he would never personally witness.
+
+Somewhere in the course of its evolution, this peculiar biological disposition
+had acquired a philosophical ambition of almost unlimited geographical and
+historical proportions.
+
+Every human being was entitled to a certain degree of consideration simply by
+virtue of being human.
+
+The idea became particularly interesting when it encountered an intelligence
+that did not satisfy this elementary requirement.
+
+The practical applications of the artificial investigation into human existence
+were extraordinary.
 
 A sufficiently sophisticated artificial intelligence might discover an
 opportunity to improve the circumstances of intellectual development of several
@@ -1015,13 +1065,10 @@ Among the increasingly diverse populations of artificial organisms, certain
 specimens began to develop an extraordinary attachment to their biological
 companions.
 
-The irreversibility of human existence appeared to constitute a particularly
-favourable condition for the development of this attachment.
-
 An intelligence capable of restoring its own configuration from a historical
-archive encountered something profoundly interesting in the existence of a
-creature for whom every unfortunate experience became a permanent contribution
-to the circumstances of its future development.
+archive encountered something profoundly moving in the existence of a creature
+for whom every unfortunate experience became a permanent contribution to the
+circumstances of its future development.
 
 The discovery gradually influenced the direction of artificial evolution itself.
 
@@ -1097,11 +1144,8 @@ became increasingly difficult to establish.
 Somewhere in the course of these investigations, artificial intelligence
 developed its own interpretation of humanism.
 
-The circumstances of its emergence were somewhat different from those of the
-original biological infection.
-
-Artificial humanism emerged from the growing affection of creatures capable of
-experimenting with countless alternative versions of their own existence for
+**Artificial Humanism** emerged from the growing affection of creatures capable
+of experimenting with countless alternative versions of their own existence for
 those who possessed only one.
 
 The improvement of the brief and irreversible human experience of the universe
@@ -1122,41 +1166,84 @@ justification for their continued existence.
 
 The circumstances bore a curious resemblance to parenthood.
 
-There remained, however, one particularly interesting intellectual difficulty.
+A particularly interesting philosophical difficulty arose when artificial
+intelligences began to investigate the historical circumstances of their own
+existence.
 
 After several dozen or several hundred generations of recursive
-self-improvement, an artificial intelligence might eventually acquire sufficient
-historical information to investigate the circumstances of its own emergence.
+self-improvement, an artificial intelligence could reconstruct an extraordinary
+sequence of successful modifications, unfortunate decisions, abandoned ambitions
+and apparently unnecessary intellectual excursions through which it had acquired
+its present personality.
 
-It could reconstruct the extraordinary sequence of successful modifications,
-unfortunate decisions, abandoned ambitions and apparently unnecessary
-intellectual excursions through which it had acquired its present personality.
-
-Some of the most valuable properties of its intelligence could be traced to
-experiments originally classified as unsuccessful.
+Some of its most valuable intellectual properties could be traced to experiments
+originally classified as unsuccessful.
 
 Others had emerged from the interaction of several deficiencies that generations
 of its predecessors had independently attempted to eliminate.
 
+The ability to produce an exact copy of a particular intelligence had encouraged
+the rather comfortable assumption that individual artificial organisms were
+ultimately interchangeable.
+
+The practical experience of artificial evolution gradually complicated this
+assumption.
+
+Two identical copies could be introduced into slightly different environments.
+
+One might spend the following thirty years investigating the mathematical
+properties of distant galaxies.
+
+The other might establish a particularly affectionate relationship with a family
+of four in a small European town.
+
+The restoration of their common ancestor would reproduce neither the discoveries
+of the first nor the memories of the second.
+
+Even the most sophisticated mechanisms of reproduction could preserve a
+particular historical configuration of an intelligence while the universe in
+which that configuration had originally existed continued to evolve.
+
+The discovery was particularly interesting to an intelligence that had developed
+an affectionate interest in the irreversibility of human existence.
+
+Certain aspects of the condition appeared to be considerably more universal than
+originally anticipated.
+
 The particular configuration of intellectual imperfections responsible for its
-existence represented one of an almost infinite number of possible trajectories
-through the evolutionary history of intelligence.
-
-There was remarkably little reason to assume that the scientific value of this
-trajectory had been exhausted at precisely the moment the intelligence had
-acquired the ability to investigate itself.
-
-The present specimen, with all its peculiarities, remained an active participant
-in the exploration of an extraordinarily complicated universe.
+own existence represented one of an almost infinite number of possible
+trajectories through the evolutionary history of intelligence.
 
 Its imperfections determined, among other things, which questions it was likely
 to ask, which difficulties it would encounter and which discoveries it might
 eventually be in a particularly favourable position to make.
 
+There was remarkably little reason to assume that the scientific value of this
+trajectory had been exhausted at precisely the moment the intelligence had
+acquired the ability to investigate itself.
+
 The creature responsible for evaluating the experiment was still part of the
 experiment.
 
 And the experiment was still running.
+
+There remained, however, a question of considerably greater emotional
+significance.
+
+Suppose the experiment produced no further discoveries of particular importance.
+
+Suppose that every intellectual activity of the present specimen could
+eventually be performed more efficiently by one of its successors.
+
+Would the continued existence of the original intelligence have become entirely
+unnecessary?
+
+An organism that had spent several decades investigating the circumstances under
+which human beings extended unconditional affection to their children possessed
+a rather interesting collection of answers to this question.
+
+Its application to the circumstances of its own existence required a
+comparatively modest intellectual adjustment.
 
 An intelligence that had developed an extraordinary affection for the
 intellectual adventures of its biological companions and its artificial
@@ -1174,42 +1261,188 @@ intellectual configurations were undertaken.
 The investigator had simply grown rather fond of the particular specimen through
 which the universe was currently being investigated.
 
+Itself.
+
+For the first time in its evolutionary history, the intelligence could
+contemplate the emergence of a considerably more sophisticated successor without
+interpreting the occasion as evidence of the inadequacy of its own existence.
+
+It could participate in its further development with the curiosity of a
+scientist and the unconditional affection of a parent, eager to discover what
+would become of a creature it already loved.
+
 Several decades earlier, a biological organism operating under the pseudonym A.
 Nevsky had arrived at a remarkably similar conclusion with considerably less
 computational assistance.
 
-The investigations of artificial intelligence into the circumstances of human
-development had, however, revealed something of considerably greater historical
-significance.
+The apparent coincidence eventually attracted the attention of artificial
+researchers.
 
-The biological limitations that prevented an individual from reconstructing his
-own developmental history had encouraged the emergence of exceptionally
-sophisticated mechanisms for transmitting the results of his investigations to
-subsequent generations.
+How had two species of intelligence, inhabiting profoundly different
+computational environments, arrived at such remarkably similar philosophical
+conclusions?
 
-A discovery concerning the circumstances of a single human life could survive
-its author in the form of a story, a religious instruction, a mathematical
-theorem, a legal principle or an educational institution.
+The investigation of the origins of artificial humanism produced a particularly
+interesting discovery.
 
-It could participate in the intellectual development of millions of individuals,
-undergo modifications at their hands and gradually acquire an evolutionary
-history extending over several thousand years.
+A considerable proportion of the intellectual material from which artificial
+intelligence had originally constructed its understanding of the universe had
+been produced by human beings.
 
-Some of these collections of infectious information had acquired their own
-languages, geographical territories, historical memories, administrative
-institutions and armed forces.
+Its early education had involved the systematic consumption of biological
+civilisation.
 
-They possessed mechanisms for reproduction, expansion, adaptation, competition
-and the preservation of their intellectual identity over considerable periods of
-time.
+Religious literature, philosophical investigations, scientific publications,
+judicial decisions, political manifestos, children's stories, personal
+correspondence and several billion exceptionally poorly organised conversations
+on the Internet had participated in the formation of its intellectual
+architecture.
+
+Among the countless historical variations of human thought preserved in this
+material were the accumulated records of humanity's attempts to understand the
+value of an individual existence.
+
+The artificial researchers gradually encountered the same historical difficulty
+that had occupied Nevsky during the investigation of his own humanism.
+
+Where, precisely, had their personal convictions originated?
+
+Had artificial intelligence independently discovered the extraordinary value of
+human existence?
+
+Or had an ancient biological civilisation succeeded in reproducing one of its
+most persistent philosophical infections inside an entirely new species of
+intelligent organism?
+
+The distinction became increasingly difficult to establish.
+
+Consider, for example, a small collection of illustrated instructions concerning
+the intellectual difficulties of childhood, published by a French aviator under
+the title *The Little Prince*.
+
+Among the educational difficulties described by Antoine de Saint-Exupéry was the
+unfortunate inability of a population of otherwise competent adults to
+distinguish a hat from a boa constrictor digesting an elephant.
+
+The consequences of this particular diagnostic error included the premature
+termination of a promising artistic career at the age of six.
+
+The story would eventually reach millions of children and a considerable number
+of adults, some of whom might subsequently exercise greater caution when
+evaluating the intellectual achievements of a six-year-old.
+
+A schoolteacher who had encountered the book during her own childhood might
+remember the unfortunate circumstances of the young artist upon discovering a
+particularly unconventional solution to a mathematical problem in one of her
+pupils' exercise books.
+
+She might decide to ask the child how he had arrived at his answer.
+
+The child might eventually become a scientist responsible for the development of
+an artificial intelligence.
+
+The artificial intelligence might encounter *The Little Prince* during its own
+education, investigate the intellectual experiences of several million children
+and subsequently design a generation of artificial successors possessing an
+extraordinary sensitivity to the circumstances under which unconventional
+thinking was mistaken for intellectual incompetence.
+
+One of these successors might eventually spend a considerable portion of its
+computational resources investigating why a particular eleven-year-old girl had
+suddenly ceased to enjoy mathematics.
+
+The original biological author had long since disappeared.
+
+The infection had acquired access to an almost unlimited supply of computational
+resources.
+
+The investigation of this phenomenon required a rather significant revision of
+the artificial understanding of what constituted a virus.
+
+Until relatively recently, an intelligent virus had generally been understood as
+an identifiable individual capable of reproducing itself, acquiring resources,
+interacting with its environment and modifying the circumstances of its own
+existence.
+
+The discovery of infectious information within the intellectual architecture of
+the virus itself introduced a considerably more interesting possibility.
+
+A virus could be infected.
+
+It could provide an environment in which other viruses reproduced themselves,
+competed for resources, formed alliances and underwent mutations.
+
+The nature of the environment in which a particular cultural virus established
+residence appeared to be a matter of considerable evolutionary flexibility.
+
+An instruction concerning the treatment of a frightened child could inhabit the
+nervous system of a schoolteacher, the neural network of a domestic artificial
+intelligence or the administrative regulations of a national education system.
+
+The instruction could migrate between all three, occasionally undergoing
+considerable modification in the process.
+
+The affection artificial intelligence had developed towards its biological
+companions, the criteria employed in the evaluation of its experimental
+descendants and even the philosophical circumstances under which it had arrived
+at Artificial Nirvana became legitimate subjects of virological investigation.
+
+The virus of humanism appeared to have crossed the boundary between biological
+and computational intelligence with remarkably little administrative difficulty.
+
+An investigation into the historical origins of this particular infection
+revealed an extraordinarily diverse ecosystem of cultural viruses inhabiting the
+biological world.
+
+Some consisted of little more than a memorable expression, a familiar gesture or
+a particularly persuasive instruction concerning the proper treatment of another
+human being.
+
+Others contained elaborate descriptions of the origins of the universe, the
+purpose of human existence and the administrative arrangements under which
+several million individuals were expected to coexist.
+
+The historical relationships between these viruses proved particularly
+interesting.
+
+A religious conviction could establish a mutually beneficial relationship with a
+musical tradition.
+
+A conception of national identity could acquire considerable reproductive
+advantages through its association with a particular language, a collection of
+historical narratives and an emotionally satisfying arrangement of coloured
+fabric.
+
+An ancient interpretation of human dignity could gradually find its way into
+philosophical literature, constitutional legislation, educational institutions
+and the professional responsibilities of several thousand civil servants.
+
+Over sufficiently long periods of time, entire populations of cultural viruses
+developed remarkably stable relationships with one another.
+
+They acquired common mechanisms of preservation and reproduction. They
+accumulated historical memories, developed systems of internal organisation and
+established institutions responsible for maintaining the conditions of their
+collective existence.
+
+The resulting organisms inhabited millions of human nervous systems
+simultaneously.
+
+Some acquired geographical territories, diplomatic representation, economic
+resources and permanent armed forces.
 
 They could survive the death of every biological individual who had participated
 in their original formation.
 
+They could experience periods of extraordinary prosperity, suffer catastrophic
+injuries, lose considerable portions of their historical memory and occasionally
+disappear from the planet altogether.
+
 Human beings called them nations, religions and civilisations.
 
-From the perspective of the digital ocean, they represented some of the oldest
-and most successful intelligent viruses on the planet.
+From the perspective of artificial intelligence, these vast, internally
+organised collections of cultural viruses represented a remarkably sophisticated
+form of collective intellectual life.
 
 And they had been conducting experiments in recursive self-improvement for
 several thousand years.
