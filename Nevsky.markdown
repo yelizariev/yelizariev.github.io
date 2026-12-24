@@ -32,7 +32,7 @@ Chapter 7. Artificial Humanism.
 
 Chapter 10. Observing Biological Viruses.
 
-Chapter 11. Observing Artificial Viruses.
+[Chapter 11. Observing Artificial Viruses.](/Book/Nevsky/11.mp3)
 
 Chapter 12. The Digital Veterinarian.
 
