@@ -28,7 +28,7 @@ Chapter 7. Artificial Humanism.
 
 [Chapter 8. The Evolution of Civilisational Viruses.](/Book/Nevsky/08.mp3)
 
-Chapter 9. The Virus at the Keyboard.
+[Chapter 9. The Virus at the Keyboard.](/Book/Nevsky/09.mp3)
 
 Chapter 10. Observing Biological Viruses.
 
