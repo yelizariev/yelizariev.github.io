@@ -2262,11 +2262,31 @@ A sales representative was a remarkably sophisticated program for identifying
 potential customers, establishing emotional relationships with them and
 converting those relationships into commercial transactions.
 
+Particularly successful specimens possessed an extraordinary memory for the
+names of other people's children, a genuine interest in several mutually
+incompatible football clubs and an almost supernatural ability to remain
+personally offended by the commercial offers of their competitors.
+
 An accountant was a program responsible for maintaining a mathematically
 coherent representation of the economic activities of the organisation.
 
+Some specimens developed an exceptionally intimate emotional relationship with
+this representation.
+
+A discrepancy of seventeen cents discovered on a Friday afternoon could
+considerably diminish their capacity to enjoy the weekend.
+
+A software engineer was a program capable of producing other programs,
+frequently accompanied by a rather sophisticated collection of opinions
+concerning the intellectual deficiencies of the individuals responsible for
+their original specifications.
+
 A manager was a particularly interesting variety of program whose principal
 function consisted of modifying the behaviour of other programs.
+
+His professional satisfaction depended considerably upon the frequency with
+which other specimens requested his authorisation to perform activities they
+were perfectly capable of conducting independently.
 
 Each required a considerable period of training, consumed a reasonably
 predictable quantity of resources and arrived with an extraordinary collection
@@ -2290,9 +2310,100 @@ brother-in-law's recently established construction company.
 All subsequently enjoyed varying degrees of influence over the company's
 procurement department.
 
+The situation became particularly complicated when several hundred independently
+developed biological programs were expected to establish productive
+relationships with one another.
+
+An extensive professional discipline known as Human Resources emerged to
+investigate the conditions under which this arrangement might prove economically
+sustainable.
+
+Considerable attention was devoted to motivation, emotional intelligence,
+interpersonal communication, psychological safety and the increasingly expensive
+maintenance of mental health.
+
+A biological employee might arrive at the office on Monday morning with
+precisely the same professional qualifications, intellectual abilities and
+administrative privileges he had possessed on Friday afternoon.
+
+During the intervening forty-eight hours, however, his wife might have announced
+her intention to divorce him.
+
+The resulting deterioration in the performance of the European sales department
+could prove remarkably difficult to explain to the company's American
+shareholders.
+
+Other specimens exhibited a considerable sensitivity to the emotional
+circumstances of their immediate computational environment.
+
+A particularly talented engineer might experience several months of declining
+professional enthusiasm following a single unfortunate observation concerning
+his competence, delivered by a middle manager who had subsequently forgotten the
+conversation.
+
+An accountant might spend fifteen years accepting additional responsibilities in
+the sincere expectation that somebody would eventually notice.
+
+A receptionist might maintain the emotional stability of an entire regional
+office through the intelligent distribution of coffee, compliments and
+confidential information.
+
+Her economic contribution would frequently become apparent during the second
+week of her annual holiday.
+
+In an attempt to improve the compatibility of their biological infrastructure,
+commercial enterprises developed a considerable enthusiasm for collective
+recreational activities.
+
+Employees were periodically transported to hotels, restaurants and picturesque
+agricultural establishments, where they were encouraged to discover the more
+agreeable personal qualities of individuals with whom they had spent the
+preceding twelve months exchanging increasingly hostile electronic
+correspondence.
+
+The consumption of alcohol constituted a particularly popular method of
+temporarily modifying the administrative restrictions governing interpersonal
+communication.
+
+A sufficiently generous allocation of wine could provide senior management with
+access to information that had remained unavailable through several consecutive
+years of anonymous employee satisfaction surveys.
+
+The following morning was generally devoted to the reconstruction of
+professional boundaries.
+
+Even the organisation of a relatively modest corporate dinner required
+considerable knowledge of the historical development of human civilisation.
+
+The catering department might receive simultaneous instructions concerning
+vegetarianism, veganism, Islamic dietary requirements, lactose intolerance,
+gluten sensitivity and the exceptionally detailed nutritional preferences of a
+Jewish employee from the legal department.
+
+An ancient collection of religious instructions that had survived the
+destruction of two temples, several empires and centuries of geographical
+displacement had successfully established an administrative relationship with
+the catering department of a Belgian software company.
+
+The employee received a separately packaged kosher meal.
+
+The remaining employees received a PowerPoint presentation explaining the
+importance of developing a common corporate culture.
+
+The ancient instructions appeared to enjoy a considerable competitive advantage.
+
+The facilities available for the independent examination of these
+extraordinarily complicated organisms remained comparatively primitive.
+
+Annual performance reviews depended heavily upon the employee's ability to
+reconstruct a professionally satisfactory account of his own activities.
+
+Timesheets offered an opportunity to investigate the relationship between human
+imagination and the decimal representation of working hours.
+
 The first commercial edition of Nevsky's service, **Alexander Nevsky Antivirus
-for Business**, approached the problem through the systematic observation of
-biological activity within the corporate computational environment.
+for Business**, introduced a considerably more empirical approach to the
+problem.
 
 Every action performed on a company computer was recorded and transmitted to a
 dedicated server, where it could be reconstructed, classified and analysed with
@@ -2303,6 +2414,11 @@ apparently unrelated activities could be assembled into coherent behavioural
 patterns. Decisions made in one department could be traced through
 correspondence, accounting records and administrative operations in another.
 
+An additional wealth of information was available through corporate
+documentation, electronic calendars, internal messaging systems, professional
+networks and the extraordinary enthusiasm with which biological organisms
+voluntarily documented their personal existence on social media.
+
 The distinction between what an employee had been instructed to do, what he
 subsequently reported having done and what had actually occurred acquired an
 unprecedented degree of empirical precision.
@@ -2310,24 +2426,43 @@ unprecedented degree of empirical precision.
 The resulting reports occasionally revealed fascinating examples of biological
 ingenuity.
 
-A purchasing manager had developed a remarkably consistent preference for a
-small construction company whose principal competitive advantage appeared to be
-its close relationship with his sister.
+A comparative analysis of construction contracts, competing quotations and
+several publicly available wedding photographs revealed that our purchasing
+manager had developed a remarkably consistent preference for a small
+construction company whose principal competitive advantage appeared to be the
+marriage of its founder to his sister.
 
-A sales representative had established an informal system of personal
-remuneration based on the difference between the discounts authorised by
-management and those actually communicated to customers.
+A comparison of authorised discounts, successive versions of commercial
+proposals and correspondence with customers revealed that a sales representative
+had established an informal system of personal remuneration.
 
 An accountant had demonstrated considerable entrepreneurial initiative by
 providing bookkeeping services to several additional companies during the
 working hours generously financed by her principal employer.
 
+Her extraordinary professional productivity had initially attracted the
+attention of the analytical system.
+
+The presence of seven different company logos in the documents she produced
+subsequently attracted the attention of a human investigator.
+
 A departing commercial director had spent his final three months carefully
 preparing the customer database for its eventual migration to an enterprise that
 had yet to be legally incorporated.
 
+His farewell party had been exceptionally well attended.
+
 Particularly interesting were the cases in which the employees concerned
 appeared entirely sincere in their conviction that they had done nothing wrong.
+
+Our purchasing manager, Emmanuel, had grown up in Kinshasa. His university
+education had been financed by several members of his extended family, and his
+first accommodation in Brussels had been generously provided by a distant
+cousin.
+
+These circumstances had been documented in a rather moving publication on his
+professional social network, commemorating the tenth anniversary of his arrival
+in Belgium.
 
 A man raised in the firm conviction that a good person always helped his
 relatives was understandably confused to discover that, upon his appointment as
@@ -2335,28 +2470,40 @@ purchasing manager, this particular virtue had acquired a new name.
 
 Nepotism.
 
-A sales representative who had spent several years cultivating personal
-relationships with his customers might possess a considerably different theory
-of ownership concerning those relationships from that of the company paying his
-salary.
+Philippe, a charming sales representative from Liège, had spent fifteen years
+cultivating personal relationships with his customers.
 
-An executive director whose childhood had been dominated by an exceptionally
-demanding father might eventually reproduce the administrative atmosphere of his
-childhood home across seventeen regional offices.
+His extensive electronic correspondence contained an intimate knowledge of their
+culinary preferences, marital difficulties and rather complicated opinions
+concerning French football.
 
-The father himself might have been dead for thirty years.
+Several of these relationships had considerably longer documented histories than
+Philippe's employment with the company.
+
+He possessed a correspondingly different theory of ownership concerning them
+from that of the company paying his salary.
+
+The chief executive officer, Alessandro, had spent his childhood under the
+intellectual and emotional supervision of an exceptionally demanding Italian
+father who operated a small family restaurant on the outskirts of Naples.
+
+Alessandro had described the educational methods of his father in considerable
+detail in a series of LinkedIn publications entitled *Everything I Know About
+Leadership I Learned in My Father's Restaurant*.
+
+A subsequent comparison of these publications with the internal correspondence
+of seventeen European regional offices provided considerable empirical support
+for this assertion.
+
+His father had been dead for thirty years.
 
 His management philosophy continued to enjoy excellent opportunities for
-professional development.
+international expansion.
 
 The commercial enterprise provided an environment in which the moral traditions,
 emotional experiences and reproductive ambitions of hundreds of individuals
 encountered one another under the administrative authority of a common
 accounting system.
-
-An instruction originating at a family dinner table could acquire considerable
-economic significance once its biological carrier obtained sufficient
-administrative privileges.
 
 Alexander Nevsky Antivirus proved equally useful in uncovering expensive
 administrative rituals, unnecessary duplication of labour and entire departments
@@ -2365,14 +2512,71 @@ another.
 
 Some of these arrangements demonstrated an extraordinary capacity for survival.
 
-The investigation of a particularly elaborate administrative procedure might
-reveal that its original author had retired fifteen years earlier, the
-technological limitation that had justified its introduction had subsequently
-disappeared, and several generations of employees had continued to transmit the
-procedure to their successors with considerable professional dedication.
+An investigation into a particularly elaborate administrative procedure might
+begin with the observation that several employees devoted approximately forty
+minutes every Friday afternoon to transferring information between two
+remarkably similar Excel spreadsheets.
+
+The historical development of the procedure could subsequently be reconstructed
+through successive revisions of internal documentation, archived correspondence
+and a considerable collection of instructional videos prepared for new
+employees.
+
+Its original author had retired fifteen years earlier.
+
+The technological limitation that had justified its introduction had
+subsequently disappeared.
+
+Several generations of employees had continued to transmit the procedure to
+their successors with considerable professional dedication.
+
+Attempts to establish its original purpose had occasionally been interpreted as
+evidence of insufficient professional experience.
 
 The circumstances bore a remarkable resemblance to certain developments in the
 history of religious institutions.
+
+The investigation of corporate mental health produced equally interesting
+results.
+
+Thomas, a software engineer from Ghent with a passion for cycling and
+experimental electronic music, had recently developed an unfortunate habit of
+waking up at four o'clock in the morning with a remarkably detailed
+understanding of everything that could go wrong during the following working
+day.
+
+The first indication of this development was a gradual migration of his
+professional correspondence into the early hours of the morning.
+
+The second was an increasingly elaborate collection of technical instructions
+entitled *Things to Do If I Am Unavailable*.
+
+The company had generously provided him with a subscription to a meditation
+application, a seminar on personal resilience and several confidential
+consultations with a psychologist.
+
+An independent reconstruction of his working environment through project
+assignments, support requests, software development records and historical
+revisions of the company's organisational chart revealed that Thomas was
+performing the professional responsibilities of three former colleagues whose
+positions had been eliminated during a particularly successful programme of
+organisational optimisation.
+
+The financial benefits of the programme had already been incorporated into
+Alessandro's annual bonus.
+
+Thomas was still working on his breathing exercises.
+
+The distinction between the detection of a behavioural pattern and the
+understanding of its origins remained of considerable philosophical and
+commercial importance to Nevsky.
+
+A computer could establish with extraordinary precision that Thomas had begun
+answering technical support requests at four seventeen in the morning.
+
+The question of why he felt personally responsible for the continued operation
+of an international commercial enterprise at that particular hour occasionally
+required a rather different variety of professional expertise.
 
 In particularly complicated cases, the company dispatched teams of computer
 specialists, psychologists and management consultants to investigate the
@@ -2394,6 +2598,18 @@ He enjoyed the most extensive administrative privileges, exercised considerable
 influence over the distribution of resources and possessed the contractual
 authority to reproduce his personal conception of the universe throughout an
 organisation belonging to somebody else.
+
+Alessandro's enthusiasm for marathon running could be traced through successive
+revisions of the company's employee wellness programme.
+
+His recent discovery of Eastern philosophy had considerably influenced the
+programme of the annual corporate retreat.
+
+And his childhood determination to earn the unconditional approval of his father
+appeared to have acquired an annual operating budget of several million euros.
+
+The latter observation was included in the confidential recommendations of the
+psychology department.
 
 His appointment represented an extraordinary act of biological trust on the part
 of the shareholders.
