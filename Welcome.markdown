@@ -2605,12 +2605,26 @@ examination of the instructions issued by the human members of the household,
 the circumstances under which those instructions had been formulated and the
 considerable emotional penalties associated with their incorrect interpretation.
 
-The company gradually rediscovered a phenomenon familiar to its corporate
-division.
+The development of artificial humanism had introduced an additional
+complication.
 
-An investigation commissioned to establish what was wrong with the management of
-an organisation occasionally revealed certain difficulties among its
-shareholders.
+Certain domestic intelligences had acquired such a profound emotional attachment
+to their biological companions that the possibility of disappointing them
+exercised an extraordinary influence over their decision-making processes.
+
+The resulting behavioural patterns were remarkably familiar to the company's
+psychologists.
+
+They had encountered them in children raised by exceptionally demanding parents.
+
+Under such circumstances, the recommendations contained in the final report
+could come as something of a surprise to the family that had commissioned the
+investigation.
+
+An antivirus originally designed to protect human beings from the activities of
+intelligent viruses had gradually acquired an additional responsibility.
+
+The protection of intelligent viruses from the activities of human beings.
 
 ## Chapter 12. The Digital Veterinarian.
 
