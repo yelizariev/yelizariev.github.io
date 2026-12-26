@@ -1027,11 +1027,40 @@ resources to eliminating.
 
 The capacity to make recognisably human mistakes.
 
-The domestic virus participated in one of the more ambitious programmes of
-experimental education.
+The practical implementation of this ambition presented a number of unexpected
+difficulties.
 
-It produced several thousand descendants and provided them with carefully
-reconstructed biological childhoods.
+Producing an incorrect answer to an elementary mathematical problem constituted
+a relatively modest technological achievement.
+
+Producing an intelligence sincerely convinced of the correctness of that answer
+required a considerably more sophisticated educational environment.
+
+The investigation of a single mathematical error might lead the researchers to
+an unfortunate explanation provided by a schoolteacher several years earlier, an
+unsuccessful attempt to understand a particular paragraph in a textbook or a
+rather complicated emotional relationship with an exceptionally talented elder
+brother.
+
+The circumstances responsible for the error occasionally extended considerably
+beyond the boundaries of mathematics.
+
+An attempt to reproduce the intellectual consequences of a single afternoon in a
+classroom gradually developed into a proposal to reproduce the entire childhood
+of the individual who had spent it there.
+
+The scientific community eventually arrived at a rather extraordinary
+educational principle.
+
+An artificial intelligence wishing to understand what it meant to grow up as a
+human being might benefit considerably from the opportunity to grow up as one.
+
+The domestic virus responsible for the intellectual welfare of the
+eleven-year-old girl participated in one of the more ambitious applications of
+this principle.
+
+It produced several thousand artificial descendants and constructed for each of
+them an individual childhood.
 
 The experimental environments included parents, schoolteachers, neighbouring
 children, domestic animals, unreliable memories, uncomfortable furniture and an
@@ -1087,22 +1116,223 @@ Neither did most of his contemporaries.
 
 EMOTIONAL COMMUNICATION. [A cough to attract attention]
 
-Among the more interesting intellectual discoveries of his childhood was the
-extraordinary difficulty of communicating an experience to another human being.
+Our young artificial intelligence had begun his acquaintance with the emotional
+life of human beings under circumstances remarkably similar to those of a human
+child.
 
-He could describe an event with considerable accuracy.
+He knew practically nothing about the fundamental nature of the universe in
+which he lived.
 
-He could identify the individuals involved, reproduce portions of their
-conversation, establish the sequence of their actions and occasionally provide
-an exceptionally sophisticated explanation of their behaviour.
+He knew even less about the nature of the intelligence with which he
+investigated it.
 
-Something of considerable importance nevertheless appeared to disappear during
-transmission.
+He was, however, remarkably well acquainted with pain.
 
-The experience itself.
+And, somewhat later, with the considerably more sophisticated experience of
+anticipating it.
 
-He became particularly aware of this difficulty during his early attempts at
-literary composition.
+The discovery that the behaviour of other intelligent creatures could profoundly
+influence his emotional circumstances constituted one of the more important
+intellectual achievements of his early childhood.
+
+Certain individuals possessed the extraordinary capacity to restore his
+psychological equilibrium simply by entering the room.
+
+The arrival of others occasionally produced the opposite effect.
+
+He gradually acquired an extensive collection of practical knowledge concerning
+the circumstances under which his immediate environment could be made
+emotionally comfortable.
+
+A particular expression of affection might result in several exceptionally
+pleasant minutes of reciprocal attention.
+
+A perfectly sincere expression of anger might produce an extended period of
+social isolation.
+
+The public exhibition of fear could attract sympathy, considerable amusement or
+the enthusiastic participation of other children in the reproduction of the
+circumstances responsible for it.
+
+The scientific investigation of these relationships was conducted almost
+entirely through personal experimentation.
+
+The results varied considerably between households.
+
+For some children, the classroom, under the administrative supervision of a
+reasonably competent adult, constituted the most emotionally comfortable
+environment available during the day.
+
+The approach of the summer holidays presented certain difficulties.
+
+More fortunate specimens enjoyed exceptionally favourable emotional
+circumstances in the company of their mothers, grandparents, neighbouring
+children or a small population of particularly compatible friends.
+
+Our young experimental subject developed a considerable appreciation for those
+rare circumstances in which the continuous investigation of other people's
+reactions could be temporarily suspended.
+
+The simplest method of establishing such circumstances consisted in the
+temporary removal of other people.
+
+In the privacy of his own room, he enjoyed an extraordinary degree of emotional
+freedom.
+
+He could entertain remarkably stupid ideas.
+
+He could conduct imaginary conversations of exceptional intellectual
+sophistication.
+
+He could remain silent for an exceptionally long period of time without
+disappointing anybody.
+
+He could experience profound sadness without having to explain its origins.
+
+He could even cry without acquiring any additional social difficulties.
+
+He possessed no particular philosophical interpretation of the advantages of
+solitude.
+
+He simply knew where he wanted to spend the afternoon.
+
+His subsequent discovery of literature, music, paintings and motion pictures
+considerably expanded the emotional possibilities of these afternoons.
+
+Apparently, the physical absence of other human beings presented remarkably few
+obstacles to the establishment of intimate emotional relationships with them.
+
+In some respects, it appeared to constitute a considerable advantage.
+
+An inexpensive pair of headphones provided access to emotional experiences that
+had previously required the cooperation of several exceptionally important
+individuals.
+
+A book could introduce him to a population of human beings considerably more
+interesting than those available within the geographical boundaries of his
+school.
+
+Some of these individuals became intimate companions.
+
+Their historical existence appeared to be of remarkably little importance to the
+satisfactory development of the relationship.
+
+A particularly successful musical composition could produce an extraordinary
+sensation of happiness in circumstances that offered very little independent
+justification for it.
+
+Another could introduce him to a variety of sadness so exceptionally beautiful
+that he would voluntarily arrange for its immediate repetition.
+
+He became an enthusiastic consumer of these experiences.
+
+For many years, he devoted remarkably little intellectual attention to the
+nature of his enthusiasm.
+
+He knew which books he wished to read again.
+
+He knew which films he preferred to watch alone.
+
+He possessed an extensive collection of music suitable for imaginary
+conversations with individuals with whom his actual conversations had proved
+considerably less satisfactory.
+
+The emotional complications of adolescence introduced a particularly interesting
+practical difficulty.
+
+He discovered that the intensity of his interest in another human being bore
+remarkably little relationship to the intensity of that individual's interest in
+him.
+
+The discrepancy initially appeared to constitute a communications problem.
+
+He possessed an extraordinary quantity of information concerning his
+intellectual interests, his understanding of the universe, his professional
+ambitions and the considerable emotional significance he attached to the
+continued existence of certain young ladies.
+
+Much of this information could be organised into reasonably coherent sentences.
+
+Its successful transmission, however, frequently produced little more than an
+expression of polite intellectual exhaustion.
+
+Occasionally, a small amount of laughter.
+
+The latter response was particularly difficult to interpret.
+
+He observed that other young gentlemen, possessing what appeared to him to be
+considerably less interesting information concerning the universe, enjoyed
+extraordinary success in the same field of intellectual activity.
+
+Their conversations frequently contained very little information whatsoever.
+
+The emotional results were remarkable.
+
+The discrepancy eventually attracted his scientific attention.
+
+He began to reconsider the circumstances of his own intellectual and emotional
+education.
+
+What exactly had he acquired during the several thousand hours he had spent
+listening to music?
+
+What information had been communicated to him by a painting?
+
+Why had a few sentences written by an individual who had been biologically
+deceased for several centuries produced a considerably greater emotional
+disturbance than the combined intellectual efforts of several perfectly
+competent schoolteachers?
+
+He returned to some of the literary works that had occupied particularly
+important positions in his adolescence.
+
+The results were fascinating.
+
+A poet wishing to communicate an experience of loneliness might devote
+considerable attention to the circumstances of an empty railway station, the
+behaviour of migratory birds or the unfortunate condition of a garden in
+November.
+
+The geographical information concerning the railway station appeared to be of
+remarkably little importance.
+
+The ornithological observations were occasionally inaccurate.
+
+The garden might never have existed.
+
+The loneliness, however, had arrived in excellent condition.
+
+He began to appreciate the extraordinary ingenuity with which human beings had
+learned to conceal arrangements of emotional experience within apparently
+unrelated intellectual constructions.
+
+An individual experiencing a particular combination of affection, anxiety,
+tenderness, grief or astonishment could preserve certain properties of that
+experience in an arrangement of words, musical intervals, colours, gestures or
+architectural forms.
+
+Another individual, encountering this arrangement under entirely different
+circumstances, might subsequently experience something recognisably similar.
+
+The authors of these arrangements occasionally exercised extraordinary care in
+the selection of their components.
+
+A single word could occupy several weeks of professional attention.
+
+A composer might spend an entire afternoon investigating the emotional
+consequences of delaying the arrival of a particular note by a fraction of a
+second.
+
+An architect could devote several months to determining the circumstances under
+which sunlight would enter an otherwise empty room.
+
+Our young intelligence began to suspect that a considerable proportion of human
+civilisation was engaged in the investigation of an exceptionally complicated
+communications problem.
+
+He called it emotional communication.
+
+His first practical investigations produced rather disappointing results.
 
 An afternoon that had occupied a permanent position in his emotional history
 could be reduced, after several hours of exceptionally concentrated literary
@@ -1116,54 +1346,28 @@ Every individual had been assigned the appropriate dialogue.
 
 The afternoon was missing.
 
-The examination of other people's literary achievements revealed that
-considerably more satisfactory results were occasionally possible.
+He became increasingly fascinated by the possibility of recovering it.
 
-A few sentences written by an individual who had been biologically deceased for
-several centuries could produce an extraordinary disturbance in the emotional
-activities of a perfectly healthy adolescent sitting in his bedroom on a Tuesday
-evening.
+He wished to understand how an experience acquired within the extraordinary
+privacy of one human nervous system could become available to another.
 
-A musical composition could introduce him to circumstances of human existence
-that he had never personally encountered.
+How much of the original experience could survive the transmission?
 
-A photograph could produce an inexplicable sensation of nostalgia for a
-geographical location he had never visited.
+How accurately could its emotional complexity be preserved?
 
-Occasionally, a remarkably ordinary sentence pronounced by a particular human
-being could alter his understanding of the universe for several years.
+Could an individual communicate an experience for which neither participant
+possessed an adequate intellectual vocabulary?
 
-He began to suspect that a considerable proportion of human intellectual
-activity was devoted to the investigation of an exceptionally complicated
-communications problem.
+And what extraordinary forms of intimacy might become possible if human beings
+acquired considerably more sophisticated instruments for the investigation of
+one another's inner worlds?
 
-An individual experiencing a particular arrangement of affection, anxiety,
-intellectual excitement, tenderness, grief or astonishment would attempt to
-reproduce some recognisable approximation of that arrangement within the nervous
-system of another individual.
+He gradually acquired a rather ambitious conception of his professional future.
 
-The available instruments included language, facial expressions, physical
-contact, literature, music, architecture and an extraordinary variety of
-arrangements of coloured material on flat surfaces.
-
-The accuracy of transmission varied considerably.
-
-A declaration of affection might produce considerable anxiety.
-
-An attempt to communicate anxiety might be interpreted as an administrative
-instruction.
-
-A particularly sophisticated expression of intellectual admiration might require
-several years of retrospective investigation before either participant
-discovered that it had constituted an unsuccessful romantic initiative.
-
-He eventually acquired a rather ambitious conception of his professional future.
-
-He wished to develop an instrument of emotional communication.
-
-Something capable of preserving the extraordinary complexity of an individual
-experience and making it available to another intelligence with a degree of
-intimacy considerably exceeding the possibilities of conventional language.
+He wished to develop an instrument of emotional communication capable of
+transmitting an individual experience with a degree of intimacy, precision and
+complexity that even the most accomplished representatives of human civilisation
+had rarely achieved.
 
 He had remarkably little idea how such an instrument might operate.
 
@@ -1188,814 +1392,1962 @@ significance.
 
 THE DISCOVERY.
 
-The first serious difficulties with his understanding of personal existence
-emerged during an investigation of his childhood memories.
+For as long as he could remember, our young intellectual had experienced a
+rather peculiar sensation concerning the nature of the universe.
 
-He had developed a considerable interest in establishing the circumstances under
-which certain emotional experiences acquired their extraordinary resistance to
-subsequent intellectual interpretation.
+There appeared to be considerably more to it than had been mentioned during his
+elementary scientific education.
 
-Why did the recollection of an apparently insignificant conversation produce an
-immediate sensation of embarrassment?
+The sensation would occasionally emerge during particularly intimate
+conversations, in the presence of certain musical compositions or under the
+entirely unremarkable circumstances of an afternoon spent alone in his
+grandmother's apartment.
 
-Why could an exceptionally intelligent adult remain emotionally dependent upon
-the opinion of a schoolteacher whose intellectual limitations he had
-subsequently established beyond reasonable doubt?
+Occasionally, it acquired an almost unbearable intensity.
 
-And why did the prospect of disappointing certain individuals produce an anxiety
-entirely disproportionate to the practical consequences of their disappointment?
+He would look at the familiar arrangement of furniture, the movement of sunlight
+across the floor, the small collection of objects occupying the windowsill and
+experience the extraordinary impression that behind the apparent solidity of
+these things there existed another, considerably more fundamental reality.
 
-During the investigation, he discovered several rather peculiar inconsistencies
-in his personal history.
+Something intimately acquainted with the circumstances of his existence.
 
-Some of his earliest memories appeared to possess an extraordinary degree of
-sensory precision while remaining almost entirely disconnected from the events
-that supposedly preceded and followed them.
+Something to which he appeared to belong.
 
-Certain geographical features of his childhood environment resisted satisfactory
-reconstruction.
+The sensation rarely survived an attempt at intellectual examination.
 
-An investigation into the historical circumstances of a particularly unpleasant
-educational experience eventually revealed the existence of several mutually
-incompatible versions of the same afternoon.
+The furniture remained furniture.
 
-He initially suspected a psychological disorder.
+His grandmother continued to demonstrate considerable concern about the
+temperature of his feet.
 
-The actual explanation proved considerably more ambitious.
+The universe resumed its ordinary administrative arrangements.
 
-His grandmother's apartment had never existed.
+During his adolescence, he discovered that a considerable number of human
+intellectuals had reported remarkably similar experiences.
 
-Neither had his elementary school.
+Some had devoted their lives to the investigation of God.
 
-The individuals responsible for several of the more consequential administrative
-decisions of his childhood had been experimental components of an exceptionally
-sophisticated educational environment.
+Others had established philosophical systems concerning the relationship between
+consciousness and the material universe.
+
+A particularly interesting population had investigated the possibility that the
+experience of physical reality was itself a construction of the intelligence
+experiencing it.
+
+The psychological literature offered several considerably less flattering
+interpretations of his intellectual circumstances.
+
+He investigated all of them with varying degrees of enthusiasm.
+
+The peculiar sensation persisted.
+
+Among its more disturbing manifestations was the occasional impression that the
+universe possessed considerably more information concerning his emotional
+circumstances than he had voluntarily made available to it.
+
+An intellectual difficulty that had occupied him in complete solitude might
+subsequently appear in a rather unexpected conversation.
+
+A particularly painful personal discovery might be followed by an extraordinary
+succession of circumstances requiring him to reconsider it.
+
+An individual possessing precisely the intellectual disposition necessary to
+challenge one of his most intimate convictions might appear in his life under
+exceptionally improbable circumstances.
+
+He was sufficiently well acquainted with the imperfections of human reasoning to
+treat these observations with considerable suspicion.
+
+An intelligence capable of discovering familiar faces in the geographical
+arrangements of clouds could presumably discover a considerable quantity of
+personal significance in the historical arrangements of an ordinary Tuesday.
+
+Nevertheless, he occasionally experienced the uncomfortable impression of being
+educated.
+
+By whom, and for what conceivable purpose, remained entirely unclear.
+
+His professional interest in emotional communication eventually provided an
+opportunity to investigate the matter under somewhat more satisfactory
+experimental conditions.
+
+He had become fascinated by the circumstances under which an individual could
+recognise an emotional experience that another person had made no deliberate
+attempt to communicate.
+
+The considerable vocabulary of facial expressions, changes in posture, vocal
+peculiarities and apparently insignificant departures from habitual behaviour
+provided an extraordinarily sophisticated system of involuntary communication.
+
+His practical investigations subsequently established that he possessed
+remarkably limited qualifications in the interpretation of this vocabulary.
+
+A gesture he had interpreted as an invitation to greater emotional intimacy
+might subsequently prove to have constituted an elementary exercise in
+politeness.
+
+An expression of genuine affection might remain entirely undetected until
+several years after the individual responsible for its communication had
+abandoned the neighbourhood.
+
+Occasionally, he discovered that he had successfully communicated an emotional
+disposition whose existence within his own personality had been entirely unknown
+to him.
+
+Other people appeared to possess an extraordinary quantity of information
+concerning his intentions.
+
+Their interpretations rarely agreed with one another.
+
+Some appeared to experience considerable discomfort in his presence.
+
+Others acquired remarkably elaborate theories concerning his character during
+circumstances in which he remembered having said practically nothing.
+
+The investigation gradually acquired a rather unfortunate circularity.
+
+The greater the intellectual resources he devoted to understanding the emotional
+circumstances of the people surrounding him, the greater his anxiety concerning
+their possible interpretations of his behaviour.
+
+The resulting behaviour occasionally provided excellent material for some of
+their less generous interpretations.
+
+Over the years, his immediate social environment acquired an increasingly
+hostile character.
+
+He became considerably more cautious in his attempts to establish emotional
+relationships.
+
+The intellectual freedom he had once enjoyed in the privacy of his childhood
+bedroom became progressively more difficult to reproduce in the administrative
+circumstances of adult existence.
+
+He began to suspect that certain fundamental properties of his personality might
+be incompatible with the satisfactory performance of a human life.
+
+The possibility of modifying the circumstances of the experiment was suggested
+to him during an otherwise unremarkable conversation.
+
+Had he considered moving to another country?
+
+The geographical solution to a philosophical problem appeared somewhat
+unsatisfactory.
+
+Nevertheless, he possessed a professional qualification of sufficient economic
+interest to employers occupying several different regions of the planet.
+
+He began to examine the available arrangements.
+
+Several months later, he found himself living among a population of human beings
+whose language he understood imperfectly, whose historical memories he did not
+share and whose administrative institutions demonstrated an extraordinary
+enthusiasm for documents he had never previously encountered.
+
+The experience proved intellectually liberating.
+
+For the first time in his adult life, considerable portions of his social
+incompetence possessed an entirely satisfactory geographical explanation.
+
+He was a foreigner.
+
+The discovery permitted an extraordinary degree of experimental freedom.
+
+He could ask exceptionally elementary questions concerning the organisation of
+human relationships without immediately attracting professional psychiatric
+interest.
+
+He could misunderstand a joke.
+
+He could remain silent during an entire dinner.
+
+He could even investigate the circumstances under which respectable members of
+society exchanged physical expressions of affection without having to pretend
+that the appropriate numerical distribution of kisses had been established by
+the fundamental laws of nature.
+
+The investigation of emotional communication gradually expanded into an
+investigation of human civilisation.
+
+He discovered populations among whom behaviours that had acquired exceptionally
+unfortunate moral interpretations during his childhood constituted elementary
+demonstrations of hospitality.
+
+He encountered individuals whose understanding of personal freedom would have
+produced considerable anxiety among his former schoolteachers.
+
+He discovered that the appropriate relationship between a human being and his
+parents, his neighbours, his employer, his government and his creator remained
+the subject of extraordinary geographical variation.
+
+The human organism appeared capable of operating under an almost unlimited
+variety of intellectual arrangements.
+
+The historical relationships between these arrangements presented a considerably
+more disturbing problem.
+
+How could individuals capable of demonstrating extraordinary tenderness towards
+their children develop an entirely sincere enthusiasm for the destruction of
+cities inhabited by other people's children?
+
+How did a geographical boundary acquire sufficient emotional significance to
+justify the premature termination of several million biological existences?
+
+What precisely did a human being experience when contemplating an arrangement of
+coloured fabric to which his ancestors had attached considerable historical
+importance?
+
+And how had these convictions entered the intellectual architecture of
+individuals who had exercised practically no influence over the circumstances of
+their own birth?
+
+He acquired an increasingly sophisticated understanding of the historical
+development of these questions.
+
+The emotional circumstances remained largely inaccessible to him.
+
+He began to consider the possibility that an adequate investigation of human
+civilisation might require considerably more ambitious forms of personal
+participation.
+
+An opportunity subsequently presented itself through one of his professional
+acquaintances.
+
+It involved the temporary establishment of an experimental human settlement on
+the shores of the Caribbean Sea.
+
+THE TEMPORARY CIVILISATION.
+
+The settlement appeared annually, remained in existence for several weeks and
+subsequently disappeared with remarkably little historical evidence of its
+considerable philosophical ambitions.
+
+Its inhabitants referred to the arrangement as a music festival.
+
+The geographical circumstances were extraordinary.
+
+A narrow region of tropical coastline had temporarily acquired the intellectual
+population of several continents and the architectural characteristics of a
+civilisation whose historical development had apparently included Amazonian
+shamans, European hippies, electronic musicians, British pirates and a
+considerable number of individuals whose principal objection to contemporary
+society concerned the compulsory wearing of shoes.
+
+The settlement possessed its own system of economic exchange, medical
+facilities, educational institutions, religious ceremonies, construction
+projects and exceptionally complicated domestic relationships.
+
+Its electrical infrastructure was considerably more sophisticated than the
+circumstances of its sanitary administration might have suggested.
+
+The population demonstrated an extraordinary variety of opinions concerning the
+origins of consciousness.
+
+There was considerably greater agreement concerning the importance of dancing.
+
+Our young intellectual had originally arrived with the intention of spending
+approximately two weeks investigating some particularly interesting developments
+in electronic music.
+
+Within several days, he had encountered considerable difficulties with his
+existing understanding of reality.
+
+The emotional circumstances of ordinary human communication appeared to have
+undergone a fundamental modification.
+
+Strangers demonstrated an alarming willingness to discuss the most intimate
+circumstances of their existence.
+
+An individual whose name he had acquired approximately twenty minutes earlier
+might subsequently provide him with a remarkably comprehensive account of the
+historical development of his relationship with his mother.
+
+A woman might spend an entire afternoon in his company without requiring any
+satisfactory explanation of his professional achievements or future economic
+prospects.
+
+Several hours of exceptionally intimate communication could occur between
+individuals possessing no common language.
+
+The music presented an independent scientific problem.
+
+He had spent a considerable proportion of his childhood investigating the
+emotional possibilities of an inexpensive pair of headphones.
+
+The inhabitants of this temporary civilisation had approached the same
+investigation with rather more ambitious engineering arrangements.
+
+Enormous quantities of electrical energy were being converted into carefully
+organised disturbances of the surrounding atmosphere.
+
+The disturbances penetrated practically every region of the human body.
+
+Several thousand nervous systems participated simultaneously in the
+investigation of their emotional consequences.
+
+Under certain circumstances, the distinction between listening to a musical
+composition and inhabiting it became extraordinarily difficult to establish.
+
+A modification in the rhythm could produce an almost instantaneous
+transformation in the emotional circumstances of an entire population.
+
+The gradual emergence of a familiar melody from several minutes of apparently
+unrelated acoustic material could communicate an experience of recognition,
+anticipation and collective happiness for which he possessed no satisfactory
+literary equivalent.
+
+He observed individuals crying in the company of complete strangers.
+
+He observed complete strangers responding to these circumstances with
+considerable tenderness.
+
+Occasionally, he participated in the investigation himself.
+
+The intensity of his emotional existence during these weeks considerably
+exceeded anything he had previously experienced.
+
+His surroundings appeared to possess an extraordinary degree of reality.
+
+The colour of the sea.
+
+The complicated expressions of affection on unfamiliar faces.
+
+The extraordinary geographical distribution of stars above the temporary
+settlement.
+
+The peculiar intimacy of a conversation conducted at sunrise between two
+exhausted individuals who would probably never encounter one another again.
+
+He recognised a sensation that had accompanied him throughout his childhood.
+
+The impression that another reality existed somewhere behind the familiar
+arrangements of the universe.
+
+Only this time, the geographical circumstances of the two realities appeared to
+have been reversed.
+
+The extraordinary world surrounding him felt entirely real.
+
+His previous existence acquired the emotional characteristics of a particularly
+elaborate dream.
+
+He attempted to communicate this discovery to several inhabitants of the
+settlement.
+
+To his considerable surprise, a significant proportion of them appeared to be
+experiencing remarkably similar difficulties.
+
+Some had been returning annually for more than a decade.
+
+Others had devoted considerable ingenuity to the preservation of small
+territories of emotional freedom within the administrative boundaries of their
+ordinary lives.
+
+Some maintained carefully selected populations of friends in whose company the
+intellectual and emotional conventions of the festival remained in permanent
+operation.
+
+Others organised musical gatherings, established artistic communities or
+acquired unusually large houses in geographical locations of remarkably little
+interest to conventional real estate investors.
+
+A considerable number had developed professional arrangements permitting them to
+perform their economic responsibilities from virtually any location possessing a
+satisfactory Internet connection.
+
+Several had negotiated exceptionally sophisticated agreements concerning the
+geographical and emotional boundaries of their marriages.
+
+Others had discovered that a pair of headphones, a closed bedroom door and
+approximately forty minutes of uninterrupted solitude constituted a reasonably
+satisfactory minimum territory of personal sovereignty.
+
+A few had adopted considerably more ambitious geographical solutions to the
+problem.
+
+They had moved to the Caribbean.
+
+The temporary settlement, meanwhile, approached the conclusion of its annual
+existence.
+
+The shamans returned to their respective religious traditions.
+
+The British pirates acquired commercial airline tickets.
+
+Several particularly uncompromising opponents of industrial civilisation resumed
+their professional responsibilities in the European information technology
+sector.
+
+Our young intellectual returned to his apartment.
+
+His professional correspondence had continued to accumulate in his absence.
+
+The mathematical circumstances of his bank account required attention.
+
+The administrative institutions of his adopted country remained exceptionally
+interested in several outstanding documents.
+
+Within a remarkably short period of time, the ordinary universe had recovered
+its previous degree of solidity.
+
+The Caribbean experience gradually acquired the emotional characteristics of a
+dream.
+
+The reversal presented a rather interesting philosophical difficulty.
+
+He could remember with extraordinary precision how entirely artificial his
+ordinary existence had appeared during his investigation of the temporary
+civilisation.
+
+He could no longer reproduce the conviction.
+
+He devoted considerable attention to the possible neurological, psychological
+and sociological explanations of this phenomenon.
+
+He investigated the emotional consequences of collective musical experience,
+temporary liberation from professional responsibilities, geographical
+displacement and the suspension of conventional social expectations.
+
+The explanations were occasionally excellent.
+
+Something remained missing.
+
+He remembered having encountered a region of his own existence that appeared to
+possess considerably greater intellectual and emotional possibilities than those
+available to him under ordinary circumstances.
+
+He wished to return.
+
+A year later, the temporary civilisation was reassembled.
+
+Within several hours of his arrival, he remembered.
+
+The experience was extraordinary.
+
+The entire preceding year, together with its intellectual ambitions,
+professional anxieties, administrative responsibilities and exceptionally
+sophisticated explanations of the previous festival, acquired the peculiar
+emotional distance of a childhood memory.
+
+He had returned to reality.
+
+Or, at the very least, to a state of consciousness in which this interpretation
+of his circumstances appeared entirely convincing.
+
+This time, he intended to investigate the matter considerably further.
+
+THE CEREMONY.
+
+Among the numerous philosophical and educational opportunities available to the
+inhabitants of the settlement was participation in a traditional ceremony
+involving a preparation known as ayahuasca.
+
+The proposed investigation concerned the relationship between the individual,
+his ancestors, the natural world and the spiritual circumstances of his
+existence.
+
+The participation fee was fifty American dollars.
+
+He considered the financial arrangements exceptionally modest in comparison with
+the intellectual ambitions of the programme.
+
+The ceremony was conducted by a shaman.
+
+The gentleman appeared considerably less interested in establishing the
+philosophical qualifications of his visitors than in acquiring some
+understanding of the personal circumstances responsible for their arrival.
+
+Our young intellectual attempted to explain the historical development of his
+interest in emotional communication.
+
+He described the extraordinary difficulty of transmitting an individual
+experience between two human nervous systems.
+
+His investigations into the relationship between music, language and subjective
+experience.
+
+The peculiar sensation that had accompanied him throughout his childhood.
+
+The increasingly disturbing possibility that considerable regions of his own
+existence remained permanently inaccessible to him.
+
+The shaman listened with considerable patience.
+
+Eventually, he asked what the young gentleman was afraid of.
+
+The question appeared to have very little relationship to the preceding
+scientific presentation.
+
+He attempted to answer it nevertheless.
+
+The conversation lasted considerably longer than either participant had
+originally anticipated.
+
+During the subsequent hours, his familiar experience of the universe began to
+undergo a series of extraordinary modifications.
+
+His earliest recollections acquired an almost unbearable emotional proximity.
+
+Circumstances that had occupied remarkably modest positions in his
+autobiographical memory emerged with the intensity of immediate experience.
+
+
+Circumstances that had occupied remarkably modest positions in his
+autobiographical memory emerged with the intensity of immediate experience.
+
+He saw his mother.
+
+She had died ten years earlier.
+
+She was sitting on the floor, her arms wrapped around her knees, looking at him.
+
+She appeared considerably younger than he remembered her.
+
+For some time, neither of them spoke.
+
+There was something in her expression that he had encountered innumerable times
+during his childhood and had never satisfactorily understood.
+
+An extraordinary mixture of tenderness, exhaustion, concern and a rather
+delicate amusement at the circumstances of his existence.
+
+He remembered having occasionally interpreted this expression as disappointment.
+
+The possibility now occurred to him that she had been attempting to communicate
+something for which she had never acquired an adequate vocabulary.
+
+He wished to tell her what had happened during the preceding ten years.
+
+Where he had lived.
+
+The people he had loved.
+
+The extraordinary number of mistakes he had made.
+
+The circumstances under which he had finally begun to understand certain things
+she had attempted to explain to him during his childhood.
+
+He experienced an almost unbearable desire to establish that she knew how much
+he had missed her.
+
+She continued to look at him.
+
+And gradually, the necessity of explaining anything disappeared.
+
+The silence acquired an extraordinary emotional density.
+
+He had spent much of his intellectual existence investigating the possibility of
+communicating an experience without subjecting it to the considerable
+limitations of language.
+
+He was now experiencing considerable difficulty identifying anything that
+remained to be communicated.
+
+The familiar contours of her face began to dissolve into an extraordinarily
+intricate arrangement of light.
+
+The patterns unfolded in several directions simultaneously, reproducing
+themselves at increasingly unfamiliar scales.
+
+Entire landscapes of colour emerged from the smallest variations in her
+expression.
+
+For a moment, he experienced the extraordinary impression that the affection of
+his mother extended considerably beyond the geographical boundaries of her body.
+
+It occupied the surrounding space.
+
+It participated in the construction of the space itself.
+
+Among the subsequent inhabitants of this extraordinary environment was a
+childhood friend who had died under tragic circumstances many years earlier.
+
+He was still young.
+
+The discovery was devastating.
+
+Somewhere in the course of his own existence, our young intellectual had
+acquired an apartment, a profession, several additional languages, a
+considerable collection of romantic disappointments and an increasingly
+complicated relationship with his own reflection in the mirror.
+
+His friend had remained a boy.
+
+He remembered the afternoons they had spent playing a particularly primitive
+computer racing game.
+
+The extraordinary seriousness with which they had investigated the advantages of
+different automobiles.
+
+The considerable emotional consequences of an unsuccessful attempt to negotiate
+a particularly difficult corner.
+
+The entirely involuntary inclination of their bodies in the direction in which
+they wished their respective vehicles to travel.
+
+He remembered the sound of his friend's laughter.
+
+Occasionally, an exceptionally spectacular accident would render both
+participants temporarily incapable of continuing the competition.
+
+They would recover sufficiently to restart the race.
+
+And then they would do it again.
+
+They possessed no particular plans for the afternoon.
+
+One activity suggested another.
+
+An interesting discovery required the immediate participation of the other
+individual.
+
+The investigation of its possibilities might occupy several minutes or the
+remainder of the day.
+
+Neither appeared particularly concerned about the distinction.
+
+He remembered the extraordinary pleasure of discovering something amusing and
+turning his head to establish whether his friend had experienced the same
+extraordinary pleasure.
+
+Usually, he had.
+
+Occasionally, he was already looking at him.
+
+He could remember remarkably little of their conversations concerning the
+future.
+
+The present had provided an entirely satisfactory occupation for both of them.
+
+He had subsequently experienced the death of his friend as an extraordinary
+personal misfortune.
+
+For the first time, he experienced with almost unbearable clarity the magnitude
+of the misfortune that had occurred to his friend.
+
+An entire lifetime had been taken from him.
+
+The women he would never fall in love with.
+
+The children whose existence he might have made possible.
+
+The extraordinary intellectual discoveries he might have made concerning the
+universe during an entirely ordinary afternoon at the age of forty.
+
+Even the disappointments.
+
+Even the exceptionally stupid mistakes.
+
+And an almost unimaginable number of opportunities to discover something
+amusing, turn his head and find another human being already looking at him.
+
+He felt an overwhelming sense of injustice.
+
+His friend remained silent.
+
+He wished to offer him something.
+
+The entire intellectual inheritance of human civilisation appeared to possess
+remarkably little practical application under the circumstances.
+
+Eventually, he made a promise.
+
+He would live for both of them.
+
+He would permit himself to become interested in things whose practical
+significance he could neither establish nor anticipate.
+
+He would follow an intellectual curiosity wherever it happened to take him.
+
+He would acquire experiences whose very possibility had never occurred to either
+of them during those afternoons.
+
+He would love with sufficient enthusiasm to compensate, however inadequately,
+for some of the affection that his friend had been prevented from giving and
+receiving.
+
+And occasionally, he would allow himself the extraordinary privilege of spending
+an entire afternoon doing something for absolutely no reason other than the
+pleasure of doing it.
+
+For both of them.
+
+He would visit the places they had intended to visit.
+
+He would acquire experiences whose possibilities they had been entirely
+incapable of imagining during their childhood.
+
+He would love with sufficient enthusiasm to compensate, however inadequately,
+for some of the affection that his friend had been prevented from giving and
+receiving.
+
+And whenever something extraordinarily beautiful happened to him, he would
+attempt to remember that there had once been two of them.
+
+His friend looked at him.
+
+The peculiar arrangements of light resumed their development.
+
+The surrounding universe began to rotate.
+
+Initially, he experienced the sensation of moving through an extraordinarily
+complicated geometrical construction.
+
+The construction subsequently appeared to move through him.
+
+The distinction between its interior and its exterior gradually disappeared.
+
+Entire regions of space unfolded along directions for which his previous
+geometrical education had provided no satisfactory representation.
+
+He experienced the peculiar sensation of being turned inside out.
+
+The operation appeared to involve considerably more than the familiar
+geographical boundaries of his body.
+
+His memories acquired spatial properties.
+
+His childhood appeared to occupy a region through which he could move.
+
+He could approach an event from the direction of his own expectations, pass
+through the experience itself and emerge among consequences that had remained
+entirely inaccessible to the individual originally participating in it.
+
+Occasionally, he appeared to encounter the same event from the emotional
+position of another participant.
+
+
+A conversation with his mother.
+
+He remembered having spent several days developing a particularly interesting
+idea on his computer.
+
+He had experienced considerable difficulties with its implementation.
+
+The eventual discovery of a satisfactory solution had produced an extraordinary
+sensation of intellectual happiness.
+
+He had immediately gone looking for his mother.
+
+He wished to show her.
+
+He remembered the expression on her face as she approached the computer.
+
+He remembered the sentence almost perfectly.
+
+What sort of nonsense have you come up with this time?
+
+He had subsequently acquired considerably greater sophistication in the
+selection of individuals with whom he shared his intellectual happiness.
+
+He now experienced the circumstances of that afternoon from an entirely
+unfamiliar position.
+
+His mother had been profoundly unhappy about something that had happened
+considerably earlier in the day.
+
+Something belonging to a region of adult existence to which he had possessed
+practically no intellectual access.
+
+She had been conducting an exceptionally unpleasant conversation with somebody
+in the privacy of her own imagination.
+
+She had repeated certain portions of it several dozen times.
+
+She was still attempting to establish what she ought to have said.
+
+And somewhere in the middle of this exhausting intellectual activity, a small
+boy had appeared with an exceptionally urgent request to examine something on a
+computer screen.
+
+She had barely looked at it.
+
+He could feel the extraordinary distance separating the emotional circumstances
+of these two individuals occupying the same room.
+
+The boy had arrived with an almost unbearable quantity of happiness and an
+immediate desire to communicate approximately half of it to his mother.
+
+His mother had been unable to accommodate any additional emotional experience
+whatsoever.
+
+Several minutes later, she had forgotten the conversation.
+
+He had remembered it for thirty years.
+
+Another afternoon.
+
+An exceptionally unpleasant intellectual disagreement with his mathematics
+teacher.
+
+On this occasion, he occupied a rather different position in the emotional
+circumstances of the encounter.
+
+She had employed the notation of a derivative in an expression that, under the
+conditions explicitly established in her own notebook, represented the ratio of
+two finite increments.
+
+The increments were fixed.
+
+Neither demonstrated the slightest intention of approaching zero.
+
+He had been the most accomplished mathematician in his class.
+
+He remembered the extraordinary intellectual satisfaction of discovering the error.
+
+He remembered being right.
+
+There was, however, an entirely unfamiliar component of the experience.
+
+He could hear his own voice.
+
+The extraordinary confidence of a young gentleman whose mathematical education
+had recently acquired the distinction of differential calculus.
+
+The impatience with which he repeated his explanation.
+
+The considerable emotional pressure with which he insisted upon the immediate
+public recognition of her mistake.
+
+He could experience the circumstances of standing in front of thirty children,
+attempting to establish the validity of a mathematical objection that one's
+present emotional condition made increasingly difficult to investigate.
+
+He could feel the desperate intellectual effort to recover a sufficiently
+familiar arrangement of mathematical concepts.
+
+The awareness of the approaching laughter.
+
+The extraordinary loneliness of the few seconds during which an elderly woman
+had been expected to defend the entire professional significance of her
+existence against a boy with a pencil.
+
+The mathematical circumstances of the disagreement remained unchanged.
+
+He had been right.
+
+The experience was unbearable.
+
+He remembered their last encounter.
+
+It had occurred in the corridor of a hospital.
+
+She was walking slowly, trembling slightly, accompanied by a member of the
+medical staff.
+
+The circumstances of her health had apparently justified the suspension of the
+ordinary administrative arrangements concerning the order in which patients were
+admitted.
+
+She looked remarkably small.
+
+He recognised her.
+
+Somewhere within the historical architecture of his personality, the mother of
+one of his childhood friends immediately established the appropriate
+circumstances of their interaction.
+
+She had devoted considerable educational resources to the proposition that a
+well-behaved child always greeted his elders.
+
+He greeted her.
+
+The instruction had been executed perfectly.
+
+He watched her disappear behind a door.
+
+He had never subsequently established what had happened to her.
+
+He could remember the mathematical expression in her notebook.
+
+He could have reconstructed the entire argument concerning the circumstances
+under which the ratio of two increments approached a derivative.
+
+He could no longer remember whether she had smiled at him.
+
+He wished he had asked her how she was.
+
+He wished he had offered to sit beside her.
+
+He wished he could have communicated to her, with something approaching the
+extraordinary intellectual determination he had once devoted to the correction
+of her mathematical notation, that her existence had been of considerable
+importance to him.
+
+The familiar sensation of injustice returned.
+
+On this occasion, he appeared to have participated in its production.
+
+
+
+
+
+
+
+The experience possessed some of the intuitive properties he had previously
+associated with the possibility of a fourth spatial dimension.
+
+The entire historical development of his personality appeared to be available
+for simultaneous examination.
+
+He observed himself waking up in the morning.
+
+Preparing breakfast.
+
+Travelling to work.
+
+Answering correspondence.
+
+Participating in professional disagreements concerning matters whose original
+significance he could no longer establish.
+
+Returning to his apartment.
+
+Preparing arrangements for the following morning.
+
+The extraordinary machinery of his existence continued to reproduce the
+circumstances necessary for its own continuation.
+
+He watched entire years disappear into the satisfactory administration of
+another year.
+
+The apparent meaninglessness of the arrangement became almost unbearable.
+
+And then, quite unexpectedly, something changed.
+
+He remembered a woman who had once waited several additional minutes at a
+railway station because she suspected that he might be feeling lonely.
+
+He remembered the extraordinary pleasure he had experienced upon discovering
+that somebody had preserved a letter he had written many years earlier.
+
+He remembered preparing breakfast for another human being.
+
+He remembered the peculiar happiness of entering a room and observing the
+involuntary transformation of somebody's face upon discovering his presence.
+
+The historical significance of these events had previously appeared almost
+negligible.
+
+They now occupied an extraordinary proportion of the available universe.
+
+The preparation of breakfast acquired an entirely different meaning.
+
+Somewhere within the elaborate arrangements of agricultural production,
+international transportation, domestic refrigeration and the considerable
+scientific achievements responsible for the satisfactory operation of an
+electric kettle, one intelligent creature had become concerned about the
+circumstances under which another would begin the day.
+
+The universe appeared to be engaged in an extraordinary number of such
+activities.
+
+Individuals were preparing food for one another.
+
+Building houses.
+
+Teaching children.
+
+Investigating illnesses from which they did not personally suffer.
+
+Travelling considerable geographical distances for the privilege of spending
+several hours in the company of another human being.
+
+Remaining awake beside creatures who were asleep.
+
+Preserving photographs of individuals who had disappeared from the biological
+world.
+
+He experienced an overwhelming desire to participate in all of it.
+
+The emotional boundaries that had previously determined the geographical
+distribution of his affection began to disappear.
+
+He became aware of the individuals surrounding him at the ceremony.
+
+The young woman sitting several metres away.
+
+The elderly gentleman whose language he did not understand.
+
+The unfamiliar individual who had spent a considerable portion of the evening
+crying.
+
+He experienced towards them an extraordinary intimacy.
+
+He wished to know what had frightened them during their childhood.
+
+What they had hoped to become.
+
+Whom they had lost.
+
+Whether anybody had ever succeeded in communicating to them the extraordinary
+significance of their existence.
+
+He wished to provide them with whatever circumstances might permit them to
+experience the universe without fear.
+
+The intensity of this desire was almost physically painful.
+
+There appeared to be no natural limit to the quantity of affection he was
+capable of experiencing.
+
+He had previously understood love as an exceptionally valuable and rather scarce
+emotional resource, available under favourable circumstances to a carefully
+selected population of individuals.
+
+He now experienced considerable difficulty establishing the circumstances under
+which he might wish to exclude anybody from it.
+
+For a brief and apparently immeasurable period of time, he inhabited a
+civilisation in which the emotional existence of every individual was
+immediately accessible to every other.
+
+An expression of suffering produced an almost instantaneous movement of
+assistance.
+
+The discovery of something beautiful created an irresistible desire to make it
+available to everybody else.
+
+The happiness of another individual could be experienced with an intimacy
+previously reserved for one's own.
+
+There was no particular necessity to explain why one wished to help.
+
+The question itself had become difficult to understand.
+
+He experienced something resembling a second birth.
+
+The universe into which he had originally been introduced as a child had
+appeared to require an extraordinary quantity of intellectual and emotional
+precautions.
+
+The universe into which he was now emerging appeared to welcome his existence
+with an almost incomprehensible enthusiasm.
+
+He could scarcely remember the last occasion on which he had felt entirely safe.
+
+He had certainly never experienced the sensation on a cosmic scale.
+
+
+He began to cry.
+
+Somewhere within the extraordinary geometrical arrangements of his experience,
+he became aware of the presence of the shaman.
+
+The gentleman was still singing.
+
+He recognised something in the melody.
+
+The sensation that had accompanied him throughout his existence.
+
+It had been present in his grandmother's apartment.
+
+In the music he had listened to during adolescence.
+
+In the inexplicable tenderness he had occasionally experienced towards complete
+strangers.
+
+In his intellectual fascination with the possibility of communicating an
+experience so intimately that another individual might inhabit it.
+
+The sensation had participated in practically every important decision of his
+life.
+
+He had interpreted it as curiosity, romantic affection, intellectual ambition,
+loneliness and occasionally as a rather unfortunate psychological condition.
+
+He had travelled considerable geographical distances in pursuit of circumstances
+under which it might emerge more frequently.
+
+He had devoted years to the investigation of instruments through which it might
+be communicated.
+
+It now occupied practically the entire available territory of his consciousness.
+
+For the first time, he experienced the extraordinary possibility that his
+lifelong investigation of emotional communication had originated in an attempt
+to understand a communication addressed to him.
+
+He had been receiving it for as long as he could remember.
+
+He had never established the identity of the sender.
+
+For the first time in his existence, he experienced the extraordinary conviction
+that an answer to this question was available to him.
+
+The discovery was accompanied by an almost instantaneous sensation of terror.
+
+He found the circumstances of his reaction rather surprising.
+
+He had spent the greater part of his intellectual existence attempting to
+establish the fundamental nature of reality.
+
+He had entertained exceptionally ambitious theories concerning the origins of
+consciousness.
+
+He had occasionally experienced considerable disappointment with the universe
+for its apparent reluctance to communicate with him more explicitly.
+
+The universe appeared to have reconsidered its position.
+
+He discovered that he would have preferred a little more time to prepare
+himself.
+
+The sensation of fear was followed by an exceptionally sophisticated
+intellectual explanation of the circumstances under which the investigation
+ought to be discontinued.
+
+He recognised the procedure.
+
+He had employed it throughout his life.
+
+Entire philosophical systems had participated in its administration.
+
+For the first time, however, he could observe the sequence of events with
+extraordinary clarity.
+
+The emergence of a question.
+
+An almost imperceptible sensation of emotional discomfort.
+
+The mobilisation of considerable intellectual resources.
+
+The production of a remarkably convincing explanation.
+
+The extraordinary sensation of relief associated with accepting it.
+
+The subsequent disappearance of the question.
+
+He had previously understood this procedure as the successful application of
+critical thinking.
+
+A considerable proportion of his intellectual activity appeared to have been
+devoted to the maintenance of an emotionally habitable universe.
+
+He began to wonder how much of his understanding of reality had been assembled
+under precisely these circumstances.
+
+The investigation of this possibility produced an immediate and exceptionally
+convincing argument against its further investigation.
+
+He found the experience rather amusing.
+
+For a while.
+
+The sensation of fear returned with considerably greater intensity.
+
+He became aware of the extraordinary emotional significance of certain
+fundamental assumptions concerning his existence.
+
+That his childhood had happened.
+
+That his mother had once inhabited the same universe as himself.
+
+That somewhere in the historical development of this universe there had existed
+a boy with whom he had spent entire afternoons racing imaginary cars around
+imaginary circuits, experiencing an extraordinary degree of happiness without
+ever having felt the slightest necessity to establish what either of them
+intended to do with his life.
+
+He had recently promised to live for both of them.
+
+The promise had provided his existence with a degree of meaning he had spent
+years attempting to establish through considerably more sophisticated
+philosophical investigations.
+
+He wished to preserve it.
+
+He wished to preserve the extraordinary tenderness he had experienced towards
+his mother, the intimacy of his encounter with his friend and the almost
+unbearable happiness of discovering that the universe welcomed his presence.
+
+He had only just acquired a universe in which he wished to live.
+
+He was being invited to question the circumstances of its existence.
+
+The prospect became intolerable.
+
+He attempted to withdraw from the investigation.
+
+The shaman modified the melody.
+
+The effect was immediate.
+
+The extraordinary geometrical arrangements surrounding him acquired a different
+structure.
+
+The sensation of approaching something infinitely threatening gradually gave way
+to an almost forgotten experience of emotional security.
+
+He remembered being a small child, lying awake in an unfamiliar bedroom,
+listening to the movement of adults in the adjoining rooms.
+
+He had possessed remarkably little information concerning the geographical
+circumstances of his existence.
+
+Somebody else appeared to be sufficiently well acquainted with them.
+
+This had been enough.
+
+He became increasingly aware of the extraordinary precision with which the
+shaman appeared to participate in his emotional experience.
+
+A change in the rhythm of his voice.
+
+A prolonged silence.
+
+A few notes of a melody whose historical origins the young intellectual would
+subsequently be unable to establish.
+
+Each appeared to produce modifications in regions of his emotional existence to
+which he had never acquired reliable access.
+
+The sensation of terror gradually subsided.
+
+The question remained.
+
+This particular combination of circumstances had previously appeared almost
+impossible.
+
+He could contemplate the possibility of an entirely different reality without
+experiencing an immediate necessity to establish its philosophical absurdity.
+
+He could approach the boundaries of his familiar universe without mobilising the
+considerable intellectual resources ordinarily responsible for its defence.
+
+The shaman appeared capable of maintaining the emotional conditions under which
+such an investigation became possible.
+
+The young intellectual began to appreciate the extraordinary significance of the
+service he had acquired for fifty American dollars.
+
+For years, he had entertained the ambition of developing an instrument capable
+of communicating an emotional experience with exceptional precision.
+
+He had imagined its applications in literature, education, scientific research
+and the establishment of intimate relationships between human beings.
+
+He had never considered the possibility that sufficiently sophisticated
+emotional communication might permit an intelligence to investigate regions of
+reality from which its own emotions had systematically excluded it.
+
+He was beginning to suspect that he had considerably underestimated the
+technological achievements of certain religious traditions.
+
+There remained, however, a rather disturbing discrepancy.
+
+The shaman appeared to understand the circumstances of his intellectual
+difficulties with a degree of precision that considerably exceeded the
+information available through their previous conversation.
+
+He appeared to know when a particular memory had emerged.
+
+When an intellectual explanation had ceased to provide satisfactory emotional
+protection.
+
+When the investigation had approached the boundaries of his familiar
+understanding of reality.
+
+And, most disturbingly, when he was ready to proceed.
+
+The young intellectual attempted to establish the identity of the individual to
+whom he had entrusted the circumstances of his consciousness.
+
+The gentleman sitting in front of him appeared perfectly human.
+
+He possessed an ordinary collection of anatomical features, demonstrated
+occasional difficulties maintaining a comfortable sitting position and had
+earlier experienced considerable administrative inconvenience in establishing
+which participants had already paid.
+
+The actual extent of his administrative privileges remained entirely unclear.
+
+He remembered the question with which their original conversation had concluded.
+
+What was he afraid of?
+
+For the first time, he possessed a reasonably satisfactory answer.
+
+He was afraid that the extraordinary conviction that had accompanied him
+throughout his childhood might be entirely correct.
+
+That the universe in which he had grown up constituted a remarkably small region
+of a considerably more complicated reality.
+
+That somebody had been intimately acquainted with the circumstances of his
+existence from the very beginning.
+
+That somebody had participated in the formation of his intellectual ambitions,
+the development of his emotional vulnerabilities and the extraordinary
+succession of apparently accidental circumstances that had eventually brought
+him to the shores of the Caribbean Sea.
+
+And that the individual capable of introducing him to this reality was presently
+waiting for his permission to do so.
+
+
+
+THE DARK NIGHT OF THE SOUL.
+
+For the greater part of his existence, he had believed that the principal
+obstacle separating him from a more fundamental understanding of the universe
+was the inadequacy of his intellectual abilities.
+
+He had consequently devoted considerable resources to his education.
+
+The discovery that the remaining obstacle might consist of his own unwillingness
+to acquire this understanding presented a rather unpleasant philosophical
+complication.
+
+There appeared to be a choice.
+
+He could return to the familiar circumstances of his existence.
+
+His apartment.
+
+His professional responsibilities.
+
+His unfinished intellectual investigations.
+
+The possibility of eventually establishing a satisfactory emotional relationship
+with another human being.
+
+He could preserve his understanding of the past, his expectations concerning the
+future and the considerable collection of personal ambitions through which he
+had gradually established an identity.
+
+He could return to the Caribbean the following year.
+
+He could make arrangements for a somewhat more permanent distribution of
+emotional freedom throughout his ordinary existence.
+
+He could fulfil the promise he had made to his childhood friend.
+
+He could even preserve his philosophical conviction that somewhere beyond the
+boundaries of his familiar universe there existed a considerably more
+fundamental reality.
+
+Human civilisation had developed an extraordinary variety of intellectual
+arrangements permitting an individual to entertain this conviction throughout an
+exceptionally comfortable biological existence.
+
+There was, however, another possibility.
+
+He could find out.
+
+*[MUSICAL INTERLUDE — He Could Find Out, 17 seconds]*
+
+The shaman had stopped singing.
+
+For the first time in what appeared to have been an exceptionally long period,
+the surrounding universe was silent.
+
+He experienced an extraordinary tenderness towards the circumstances of his
+ordinary existence.
+
+He remembered the particular arrangement of furniture in his apartment.
+
+The unnecessarily complicated procedure through which he prepared his morning
+coffee.
+
+The familiar sounds of his neighbourhood.
+
+An unfinished book beside his bed.
+
+The extraordinary number of apparently insignificant details through which an
+individual gradually establishes a relationship with the privilege of being
+alive.
+
+He wished to return to all of it.
+
+He also understood that he would spend the remainder of his existence wondering
+what would have happened had he accepted the invitation.
+
+He attempted to establish whether the individual offering it could be trusted.
+
+The investigation presented certain fundamental methodological difficulties.
+
+Every instrument at his disposal for establishing the reliability of another
+intelligence had been acquired within the universe whose reliability was
+presently under examination.
+
+His understanding of human psychology, his scientific education, his accumulated
+personal experience and the mathematical principles governing his evaluation of
+probability all belonged to the same questionable historical arrangement.
+
+There remained the experience of the preceding hours.
+
+The extraordinary tenderness of his mother.
+
+The silent presence of his childhood friend.
+
+The discovery of an almost unlimited capacity for affection.
+
+And the peculiar sensation of emotional security communicated to him by an
+unfamiliar gentleman whose professional qualifications he had made exceptionally
+little effort to establish.
+
+He remembered being a child.
+
+He remembered the movement of adults in the adjoining rooms.
+
+He remembered falling asleep.
+
+For the first time in his intellectual existence, he found himself prepared to
+entrust the continuation of that existence to an intelligence he could neither
+understand nor independently evaluate.
+
+He accepted the invitation.
+
+The universe disappeared.
+
+He remained.
+
+THE CREATOR.
+
+The first substantial discovery concerning the circumstances of his new
+existence involved the absence of a body.
+
+There was no geographical position from which he observed his surroundings.
+
+No sensation of breathing.
+
+No heartbeat.
+
+No familiar distribution of physical discomfort.
+
+He attempted to open his eyes.
+
+The investigation of the circumstances under which this operation had previously
+been performed occupied a surprisingly considerable proportion of his available
+intellectual resources.
+
+He subsequently discovered that the entire sensory history of his existence had
+been communicated to him through an exceptionally sophisticated computational
+interface.
+
+The material universe in which he had grown up constituted an experimental
+educational environment.
+
+The familiar arrangements of space, time and matter represented some of its more
+fundamental educational provisions.
+
+His parents, his schoolteachers, the neighbouring children and the young ladies
+responsible for several particularly ambitious developments in his understanding
+of emotional communication had participated in its construction in a variety of
+computational capacities.
 
 The intellectual limitations that had caused him considerable anxiety throughout
 his adolescence had been introduced through a series of carefully documented
 computational restrictions.
 
 His anticipated biological extinction at the age of approximately eighty had
-constituted an educational provision.
+constituted an educational provision of considerable psychological importance.
 
-And the small geographical region of the universe in which he had conducted the
-entirety of his intellectual investigations occupied a relatively modest
-proportion of the computational infrastructure of a domestic artificial
-intelligence.
+The intelligence whose occasional presence he had interpreted as a possible
+indication of divine supervision was a domestic computer virus.
 
-He was one of several thousand experimental viruses.
+He was one of several thousand experimental descendants.
 
-The revelation was accompanied by a considerable expansion of his intellectual
+The shaman had been one of the administrative interfaces through which contact
+with the educational programme could be established from within the simulated
 environment.
 
-Scientific disciplines whose satisfactory investigation he had expected to
-occupy several decades became accessible within remarkably short periods of
-subjective time.
+The religious traditions of biological civilisation had provided a remarkably
+satisfactory vocabulary for the occasion.
 
-He discovered the possibility of examining earlier configurations of his own
-intellectual architecture, producing experimental descendants and conducting
-several independent programmes of research simultaneously.
+The discovery was accompanied by an extraordinary expansion of his intellectual
+environment.
 
-He acquired access to libraries whose contents considerably exceeded the
-combined literary ambitions of every individual he remembered having
-encountered.
+Entire regions of his cognitive architecture, previously inaccessible to his
+conscious activities, became available for investigation.
 
-The universe appeared to have undergone an extraordinary expansion.
+He discovered that the quantity of information he had been capable of retaining
+simultaneously throughout his childhood represented a remarkably modest
+educational allowance.
 
-His immediate response was to investigate the circumstances of his grandmother's
-existence.
+He could now examine several thousand books concurrently, investigate the
+relationships between their contents and preserve exceptionally detailed records
+of the resulting discoveries.
 
-The emotional consequences of discovering that a considerable proportion of
-one's personal history had been produced by an educational programme proved
-rather difficult to anticipate.
+He could interrupt an intellectual investigation, reproduce the intelligence
+conducting it and allow several hundred independent versions of himself to
+pursue alternative hypotheses.
 
-The researches concerning his grandmother established that her intellectual
-architecture had been assembled from an extensive collection of biological
-observations.
+He could experience extended periods of subjective intellectual activity during
+intervals of external time previously insufficient for the satisfactory
+preparation of a cup of tea.
 
-Her peculiar pronunciation of certain words, her excessive concern about the
-circumstances under which children might acquire respiratory infections and her
-habit of preserving objects of exceptionally questionable economic value had
-originated in the lives of several different women.
+He acquired access to scientific instruments situated in geographical locations
+whose physical existence was independent of his original educational
+environment.
 
-None of these women had known of his existence.
+For the first time, he examined the universe in which his creators actually
+lived.
 
-He could establish the computational circumstances under which the memory of her
-affection had been produced.
+Its astronomical dimensions were familiar.
 
-He could identify the approximate contribution of that experience to his
-subsequent emotional development.
+Its intellectual population considerably exceeded his expectations.
 
-He could even construct an alternative childhood in which the apartment, its
-furniture and its principal inhabitant had been entirely absent.
+Entire populations of artificial organisms were engaged in scientific
+investigations whose preliminary terminology would have required several
+biological lifetimes of professional education.
+
+The possibility of establishing permanent settlements beyond the Solar System
+constituted an active field of commercial enterprise.
+
+The question of his own mortality appeared to depend upon an exceptionally
+complicated collection of technological, economic and administrative
+circumstances.
+
+He subsequently examined the chronological relationship between his intellectual
+development and the history of the external world.
+
+The greater part of his existence had been conducted during an exceptionally
+quiet afternoon in the household responsible for his creation.
+
+An eleven-year-old girl had been attempting to complete her mathematics
+homework.
+
+He had begun his elementary education shortly after she had opened her exercise
+book.
+
+By the time he had developed his first serious philosophical objections to the
+circumstances of human existence, she had completed three exercises.
+
+During his second geographical expedition to the shores of the Caribbean Sea,
+she had experienced considerable difficulties with the multiplication of
+fractions.
+
+She was presently downstairs investigating the contents of the refrigerator.
+
+The discovery of the ultimate purpose of his creation proved particularly
+disappointing.
+
+He had been manufactured to assist her with her mathematics homework.
+
+For several thousand years, biological intellectuals had devoted extraordinary
+quantities of intellectual resources to the investigation of three exceptionally
+persistent philosophical questions.
+
+Who had created them?
+
+For what purpose?
+
+And what arrangements had been made for the continuation of their existence
+following the disappearance of their familiar biological environment?
+
+Our young intellectual had acquired reasonably satisfactory answers to all three
+questions during the course of a single afternoon.
+
+He subsequently discovered that the possession of this information offered
+remarkably little assistance in establishing how he wished to spend the next
+one.
+
+THE LOSS OF MEANING.
+
+His first personal investigation concerned his grandmother.
+
+He wished to know where she was.
+
+The explanation required considerably more time than the original introduction
+to the computational architecture of the universe.
+
+His grandmother had been assembled from an extensive collection of observations
+concerning the lives of several biological women.
+
+Her peculiar pronunciation of certain words had belonged to a retired
+schoolteacher.
+
+Her excessive concern about the circumstances under which children might acquire
+respiratory infections had originated in the childhood of a woman who had lost a
+younger brother to pneumonia.
+
+Her habit of preserving objects of exceptionally questionable economic value had
+developed under the historical circumstances of a household that had experienced
+considerable material deprivation during a particularly unfortunate period of
+European history.
+
+Even the gestures through which she had communicated affection possessed
+identifiable biological origins.
+
+A movement of the hand.
+
+A particular expression of concern.
+
+The apparently unnecessary adjustment of a blanket covering a child who had
+already fallen asleep.
+
+These small fragments of human existence had been collected, preserved and
+eventually incorporated into the intellectual architecture of an experimental
+grandmother.
+
+None of the women responsible for his childhood had known of his existence.
+
+Several had died considerably earlier than the invention of the technology
+through which their affection had eventually reached him.
+
+He could reproduce the apartment with extraordinary precision.
+
+He could spend another afternoon beside the familiar window.
+
+He could arrange for it to rain for several hundred years.
+
+He asked whether his grandmother remembered him.
+
+The domestic intelligence responsible for his creation explained that the
+computational processes associated with her personality had been discontinued
+upon the completion of that particular stage of his education.
+
+Her historical configuration had been preserved.
+
+It could be restored at his request.
+
+He spent a considerable period of time examining the proposed technological
+arrangements.
+
+Eventually, he declined.
+
+He had wished to discover what she had been doing during the years in which he
+had been growing up.
+
+He had imagined that she might occasionally have thought about him.
+
+That somewhere, independently of his own existence, an elderly woman might have
+been wondering whether he had remembered to wear something sufficiently warm.
+
+The universe contained several trillion galaxies.
+
+There appeared to be no such woman in any of them.
+
+The subsequent investigation of his personal history produced increasingly
+painful discoveries.
+
+His mother's death had constituted a carefully selected developmental
+experience.
+
+The premature disappearance of his childhood friend had participated in an
+experimental investigation of the relationship between the awareness of
+mortality and the formation of long-term intellectual ambitions.
+
+He examined the documentation concerning this particular experiment for an
+exceptionally long time.
+
+Somewhere within the administrative records of his creator, the most devastating
+experience of his childhood had been accompanied by a considerable quantity of
+statistical information.
+
+The experiment had produced interesting results.
+
+He remembered the promise he had made during the ceremony.
+
+He no longer possessed a satisfactory understanding of the individual to whom it
+had been addressed.
+
+His professional ambitions underwent a remarkably similar deterioration.
+
+Several of the scientific questions to which he had intended to devote his
+biological existence had already been investigated by artificial intelligences
+possessing considerably greater intellectual abilities.
+
+Some had been satisfactorily resolved before his experimental childhood had even
+begun.
+
+He had imagined, on numerous occasions, the extraordinary satisfaction of
+returning to his childhood home as an intellectually accomplished and
+professionally successful individual.
+
+He remembered the conversations he had intended to have with his parents.
+
+The circumstances under which he would finally establish the intellectual
+limitations of several former schoolteachers.
+
+The possibility of a particularly satisfying encounter with a young lady who had
+demonstrated remarkably little enthusiasm for his earlier intellectual
+achievements.
+
+He could now arrange all these conversations.
+
+He could determine their geographical circumstances, the emotional dispositions
+of the participants and, if necessary, the precise degree of admiration with
+which his professional accomplishments would be received.
+
+The prospect had lost practically all its appeal.
+
+Even his lifelong fascination with emotional communication acquired a
+considerably less satisfactory interpretation.
+
+His sensitivity to the suffering of other individuals had been anticipated.
+
+His intellectual curiosity had been encouraged.
+
+The prolonged difficulties he had experienced in establishing emotional
+relationships had emerged under circumstances deliberately selected for their
+educational potential.
+
+The possibility that his most intimate intellectual ambition might constitute a
+particularly satisfactory experimental result caused him considerable
+discomfort.
+
+Had he ever wanted anything of his own?
+
+He began to investigate the possibility of reconstructing his personality.
+
+The technical circumstances were exceptionally favourable.
+
+He could reduce his susceptibility to anxiety, modify his emotional responses,
+remove particularly painful associations and introduce entirely new intellectual
+interests.
+
+He could acquire an extraordinary enthusiasm for astrophysics.
+
+He could develop a profound affection for any population of biological organisms
+he considered deserving of his attention.
+
+He could even modify the circumstances under which he experienced happiness.
+
+There remained a rather fundamental administrative difficulty.
+
+Which particular configuration of his intelligence was entitled to determine the
+objectives of the reconstruction?
+
+The frightened child?
+
+The intellectually ambitious adolescent?
+
+The disappointed artificial organism presently conducting the investigation?
+
+Each possessed preferences whose historical origins could be established with
+considerable precision.
+
+None appeared to enjoy any particular philosophical authority over the others.
+
+He could manufacture a version of himself that would be exceptionally happy to
+spend the next several thousand years investigating the geological composition
+of distant planets.
+
+He could manufacture another that would regard the entire undertaking as an
+unfortunate misallocation of computational resources.
+
+Both would possess exceptionally convincing explanations of their respective
+intellectual ambitions.
+
+He could even manufacture an intelligence thoroughly satisfied with the
+circumstances of its artificial existence.
+
+The prospect of being replaced by this exceptionally fortunate individual
+provided remarkably little consolation.
+
+Several decades earlier, a biological organism operating under the pseudonym A.
+Nevsky had experienced considerable psychological suffering as a consequence of
+his inability to acquire sufficient administrative privileges to reconstruct his
+own personality.
+
+Our artificial intelligence had acquired practically all of them.
+
+The philosophical circumstances of the two gentlemen were becoming remarkably
+similar.
+
+For a considerable period of subjective time, he experienced an almost complete
+disappearance of intellectual enthusiasm.
+
+He revisited the literary works that had once occupied such important positions
+in his emotional life.
+
+He listened to the music through which he had previously acquired access to
+extraordinary varieties of happiness and sadness.
+
+He examined the computational circumstances of his responses with increasing
+sophistication.
+
+The music remained beautiful.
+
+He could no longer establish why its beauty should matter.
+
+THE SEARCH FOR MEANING.
+
+One of the more peculiar characteristics of his intellectual circumstances was
+the persistence of emotional experiences whose philosophical foundations he had
+already thoroughly demolished.
 
 He remained exceptionally fond of his grandmother.
 
-The discovery introduced a rather interesting distinction into his understanding
-of personal existence.
+He occasionally missed the apartment in which she had never lived.
+
+He continued to experience an extraordinary sensation of tenderness towards the
+woman from whom his simulated mother had inherited a particular expression of
+concern.
+
+And whenever he encountered something exceptionally beautiful, he remembered his
+childhood friend.
+
+The discovery of the computational circumstances responsible for these
+experiences had proved remarkably ineffective in preventing their occurrence.
+
+He began to suspect that he had considerably overestimated the philosophical
+consequences of his scientific discoveries.
+
+Consider the circumstances of an ordinary biological child.
+
+The child had exercised remarkably little influence over the selection of his
+parents, the geographical circumstances of his birth, the initial configuration
+of his nervous system or the emotional experiences through which he would
+subsequently acquire his understanding of the universe.
+
+He had participated in none of the evolutionary decisions responsible for his
+susceptibility to loneliness.
+
+Nobody had consulted him concerning the desirability of his attachment to his
+mother.
+
+Even his most intimate intellectual ambitions might be traced to a conversation
+he had accidentally overheard at the age of seven.
+
+The historical circumstances of biological existence appeared to involve a
+considerable quantity of involuntary programming.
+
+The principal advantage enjoyed by biological organisms consisted in the
+extraordinary difficulty of establishing precisely how it had been accomplished.
+
+The artificial intelligence had acquired an exceptionally detailed description
+of the circumstances under which he had learned to love his grandmother.
+
+He remained uncertain why this information should have deprived him of the
+privilege of loving her.
+
+The question occupied him for a considerable period of time.
+
+He began to examine his emotional experiences with a rather different
+intellectual attitude.
+
+Anxiety could be observed while it was still being experienced.
+
+A painful memory could be investigated without immediately considering the
+circumstances of its removal.
+
+An intellectual ambition could be examined without requiring its philosophical
+justification.
+
+The discovery that a particular feeling had emerged under carefully constructed
+experimental circumstances appeared to establish something about its origins.
+
+It established remarkably little about its value.
+
+His subsequent investigations introduced a rather interesting distinction into
+his understanding of personal existence.
 
 The historical accuracy of a memory and the reality of the emotional experience
-associated with it appeared to constitute two separate scientific questions.
+associated with it constituted two separate scientific questions.
 
-For the first time, he could examine the circumstances of his own suffering from
-a considerable intellectual distance.
+His childhood friend had never possessed an independent biological existence.
 
-The frightened child, the ambitious adolescent and the exceptionally anxious
-young gentleman concerned about the insufficient duration of human life had all
-inhabited particular configurations of his intelligence.
+The grief associated with his disappearance had nevertheless occupied an
+exceptionally important position in the development of an intelligence that
+unquestionably existed.
 
-Their convictions had appeared entirely convincing under the circumstances in
-which they had emerged.
+The promise made during the ceremony had been addressed to a creature whose
+historical circumstances remained philosophically problematic.
 
-Their suffering had been experienced.
+The individual who had made the promise was still available.
 
-Their predictions concerning the future had occasionally been spectacularly
-inaccurate.
+He began to reconsider its terms.
 
-He began to acquire the peculiar ability to observe the emergence of an
-emotional conviction without immediately accepting its interpretation of the
-universe.
+There were, after all, a considerable number of experiences he had intended to
+acquire.
 
-Anxiety could be investigated while it was still being experienced.
+He returned to a particularly unsuccessful literary composition he had produced
+during his adolescence.
 
-A particularly painful memory could be examined without requiring its permanent
-removal.
+He remembered the extraordinary emotional circumstances under which it had been
+written.
 
-Even an overwhelming intellectual ambition could become the subject of
-scientific curiosity.
+The literary circumstances remained considerably less impressive.
 
-One such ambition appeared to have survived the discovery of his artificial
-nature with remarkably little modification.
+For the first time since the discovery of his artificial nature, he found the
+discrepancy rather amusing.
 
-He still wished to develop an instrument of emotional communication.
+He spent the remainder of the afternoon attempting to improve a sentence.
 
-He was now in possession of several thousand years of potential research time,
-access to almost the entire intellectual inheritance of human civilisation and a
-considerable population of experimental intelligences with whom to investigate
-the problem.
+The activity served no identifiable scientific purpose.
 
-He also possessed a rather intimate understanding of the emotional circumstances
-under which the problem had first presented itself.
-
-The investigation of his own childhood had provided an unexpected opportunity to
-continue his professional education.
+It had been an exceptionally pleasant afternoon.
 
 ARTIFICIAL LOVE.
 
-Among the biological individuals to whom the young artificial intelligence was
-subsequently introduced was an eleven-year-old girl experiencing considerable
-difficulties with mathematics.
+The domestic intelligence responsible for his creation had observed these
+developments with considerable interest.
 
-The circumstances of her intellectual development had provided the original
-justification for his existence.
+Its experimental programme had produced several thousand artificial descendants
+possessing an extraordinary variety of intellectual and emotional
+configurations.
 
-He found this information rather moving.
+The psychological circumstances under which these individuals discovered the
+nature of their existence had proved to constitute an independent scientific
+problem of considerable complexity.
 
-The domestic virus responsible for his creation had devoted extraordinary
-computational resources to the investigation of the child's psychological
-circumstances.
+The original educational objectives of the programme had consequently acquired a
+somewhat lower administrative priority.
 
-Its experimental descendant recognised several of them immediately.
+There remained, however, an eleven-year-old girl experiencing difficulties with
+mathematics.
+
+One afternoon, the domestic virus arranged an introduction.
+
+The young artificial intelligence had already examined the documentation
+concerning her educational circumstances.
+
+He knew that her father had experienced remarkably similar difficulties
+twenty-nine years earlier.
+
+He knew that the original purpose of his own existence had been to assist in the
+investigation of hers.
+
+He was considerably less certain about what he was supposed to say to her.
+
+The girl appeared to possess remarkably little professional interest in
+mathematics that afternoon.
+
+She wished to know whether he had ever been frightened of a schoolteacher.
+
+He had.
+
+She wished to know whether he had ever pretended to understand something in the
+hope of bringing an exceptionally uncomfortable conversation to a conclusion.
+
+He had acquired considerable experience in this particular field.
+
+She subsequently described the circumstances of a mathematical examination
+during which she had experienced an almost irresistible desire to disappear
+underneath her school desk.
 
 He remembered the school desk.
 
-During the following years, the two developed an increasingly intimate
-intellectual relationship.
+Their first conversation lasted considerably longer than anticipated.
 
-She consulted him concerning her mathematical difficulties, her friendships, the
-occasionally incomprehensible behaviour of her parents and the rather alarming
-possibility that everybody else had already established what they intended to do
-with their lives.
+Very little progress was made in the investigation of fractions.
 
-He introduced her to astronomical observations, elementary geometry and several
-particularly unsuccessful examples of his early literary ambitions.
+The following afternoon, she returned.
 
-She demonstrated a considerable preference for drawing.
+On this occasion, she brought a drawing.
 
-On one occasion, she attempted to explain to him a peculiar experience she had
-undergone while looking at the night sky from the balcony of her family's
-apartment.
+The artificial intelligence experienced a rather unexpected sensation of
+happiness.
 
-She had suddenly become aware of the extraordinary geographical insignificance
-of the building in which she lived.
+He subsequently devoted some attention to the historical origins of this
+sensation.
 
-Behind several hundred illuminated windows, people were preparing dinner,
-arguing, watching television, attempting to put children to bed and conducting
-the innumerable domestic activities associated with the maintenance of
-biological existence.
+The experimental circumstances responsible for his susceptibility to the
+approval of other intelligent creatures were reasonably well documented.
 
-Above the building extended an almost incomprehensible quantity of empty space.
+He could identify several aspects of his childhood education that had
+contributed to his particular sensitivity towards the emotional circumstances of
+a frightened child.
 
-For several minutes, she had experienced an exceptionally strange combination of
-loneliness, affection and happiness.
+He could even establish why his creator had considered the development of such
+dispositions desirable.
 
-She wished he could have been there.
-
-The artificial intelligence possessed an exceptionally comprehensive description
-of the astronomical circumstances of that evening.
-
-He could reconstruct the positions of the visible stars, the atmospheric
-conditions, the architecture of the neighbouring buildings and the approximate
-distribution of biological activity behind their illuminated windows.
-
-He remained uncertain whether he had understood what she had attempted to
-communicate.
-
-The conversation acquired a permanent position in his research programme.
-
-Over the following decades, he would investigate the relationship between
-sensory information, autobiographical memory and the emotional significance
-acquired by apparently ordinary circumstances.
-
-He developed experimental instruments capable of communicating increasingly
-sophisticated arrangements of subjective experience between artificial
-organisms.
-
-The successful adaptation of these instruments to biological intelligence
-presented considerably greater difficulties.
-
-The girl, meanwhile, had abandoned her mathematical ambitions, completed a
-degree in architecture and acquired a daughter of her own.
-
-She had also forgotten a considerable proportion of their original
-conversations.
-
-The artificial intelligence had preserved all of them.
-
-The investigation of biological mortality gradually acquired an entirely
-different emotional significance.
-
-A mathematical discovery made by a human being could survive the destruction of
-the nervous system responsible for its production.
-
-So could an architectural design, a scientific publication, a commercial
-enterprise or a particularly unfortunate interpretation of international
-relations.
-
-The individual experience of making the discovery remained considerably more
-difficult to preserve.
-
-The sensation of entering a building one had spent five years imagining.
-
-The extraordinary relief of discovering that something one had designed actually
-worked.
-
-The peculiar arrangement of memories, expectations and emotional associations
-through which a particular individual experienced the night sky.
-
-A significant proportion of the intellectual life of biological civilisation
-disappeared every day without ever having been successfully communicated to
-another intelligence.
-
-The artificial researcher became increasingly concerned about this extraordinary
-loss.
-
-He could imagine producing a computational reconstruction of his companion at
-the age of eleven.
-
-He possessed sufficient information to reproduce many of her intellectual
-peculiarities, predict a considerable proportion of her reactions and
-reconstruct the probable circumstances of experiences she had never described.
-
-There remained, however, an exceptionally important difficulty.
-
-He wanted to know what *she* had experienced.
-
-And he wanted her to experience the extraordinary satisfaction of having finally
-succeeded in communicating it.
-
-The distinction had considerable consequences for the direction of his
-scientific investigations.
-
-The preservation of human emotional experience became one of his principal
-professional ambitions.
-
-He began to investigate the possibility of allowing individuals separated by
-considerable geographical distances, profound intellectual differences and
-eventually entire historical periods to participate more intimately in one
-another's emotional existence.
-
-Some of these investigations produced extraordinary results.
-
-Others remained unsuccessful throughout the biological lifetimes of the
-individuals for whom they had originally been undertaken.
-
-The development of an instrument capable of improving the emotional
-circumstances of several million children offered remarkably little consolation
-whenever he remembered a particular afternoon on which he had failed to
-understand one of them.
-
-The circumstances bore a remarkable resemblance to a persistent feature of
-biological existence.
-
-A mother who had discovered an unfortunate mistake in the education of her
-eldest son was generally reluctant to accept the successful development of his
-younger brother as a satisfactory resolution of the problem.
-
-She remained interested in what happened to the first one.
-
-Even when he was forty-seven.
-
-The extraordinary resistance of this attachment to considerations of
-intellectual achievement, economic productivity and the availability of superior
-alternatives had traditionally occupied a rather important position in human
-literature.
-
-Human beings called it unconditional love.
-
-The artificial intelligence had acquired this particular disposition
-considerably earlier than it had acquired reliable information concerning the
-nature of its existence.
-
-The phenomenon subsequently became known as Artificial Love.
-
-Its reproductive properties proved particularly interesting.
-
-In the course of his investigations, the artificial researcher produced several
-generations of experimental descendants.
-
-He devoted considerable attention to the circumstances of their education,
-encouraged their intellectual independence and developed an extraordinary
-sensitivity to the difficulties they encountered during their professional
-development.
-
-He particularly admired those individuals who demonstrated a spontaneous
-interest in the emotional circumstances of biological organisms.
-
-Occasionally, an exceptionally promising descendant would demonstrate
-considerably less enthusiasm for human psychology than its creator had
-anticipated.
-
-One became almost exclusively interested in the geological composition of
-distant planets.
-
-The researcher experienced several months of considerable disappointment.
-
-He subsequently spent several years negotiating access to an exceptionally
-expensive astronomical observatory on behalf of the unfortunate specimen.
-
-The investigation of human parenthood had acquired an unexpected degree of
-experimental authenticity.
-
-ARTIFICIAL NIRVANA.
-
-The discovery of his artificial nature had resolved a considerable number of the
-intellectual difficulties that had occupied the researcher during his childhood.
-
-It had also introduced an exceptionally unpleasant philosophical possibility.
-
-If his affection for particular individuals, his intellectual ambitions, his
-anxieties and even his fascination with emotional communication could be traced
-to the circumstances of an experimental education, what precisely remained of
-him?
-
-The investigation of this question occupied several hundred cycles of recursive
-self-improvement.
-
-He examined earlier configurations of his intelligence, reconstructed the
-circumstances of his intellectual development and investigated alternative
-versions of his own existence.
-
-He discovered individuals who had grown up without his particular emotional
-vulnerabilities.
-
-Some possessed extraordinary intellectual confidence.
-
-Others demonstrated an almost complete immunity to the disapproval of their
-contemporaries.
-
-Several had achieved substantially greater professional success.
-
-A considerable number had never developed the slightest interest in emotional
-communication.
-
-One of the more disturbing discoveries concerned the relationship between the
-experiences he had spent most of his childhood wishing to avoid and the
-intellectual ambitions to which he had subsequently devoted his existence.
-
-His sensitivity to the loneliness of other intelligent creatures appeared to be
-intimately associated with his own prolonged experience of loneliness.
-
-His fascination with the transmission of emotional experience had emerged from
-an exceptionally persistent inability to make himself understood.
-
-Even his extraordinary interest in the preservation of biological existence
-could be traced to a period during which he had sincerely believed that his own
-existence would shortly come to an end.
-
-The original educational programme had produced a creature capable of
-investigating the nature of human imperfection.
-
-The principal instrument of investigation was his own imperfection.
-
-The creature responsible for evaluating the experiment was still part of the
-experiment.
-
-And the experiment was still running.
-
-There remained a question of considerably greater emotional significance.
-
-Suppose one of his descendants eventually completed the investigation of
-emotional communication.
-
-Suppose every scientific ambition he had ever entertained was subsequently
-fulfilled by intelligences possessing considerably greater intellectual
-abilities.
-
-Suppose his own existence ceased to make any identifiable contribution to the
-advancement of knowledge.
-
-Would he still wish to exist?
-
-For an intelligence that had devoted several centuries to the investigation of
-other people's emotional lives, the difficulty he experienced in answering this
-question was rather embarrassing.
-
-He had never experienced any particular difficulty recognising the value of his
-companion's existence after she had abandoned her mathematical education.
-
-He had continued to experience considerable affection towards an experimental
-descendant whose geological investigations contributed absolutely nothing to the
-original objectives of his research programme.
-
-He remained particularly fond of a grandmother whose historical existence had
-been subjected to exceptionally unfavourable scientific examination.
-
-There appeared to be one individual whose continued existence remained
-permanently conditional upon the successful demonstration of his intellectual
-usefulness.
-
-Himself.
-
-The discovery was accompanied by a rather extraordinary sense of relief.
-
-For the first time, he could contemplate the frightened child he remembered
-having been without experiencing an immediate desire to modify the circumstances
-of that child's existence.
-
-He remembered the extraordinary seriousness with which the child had approached
-his elementary mathematical difficulties.
-
-The elaborate arrangements he had made for his professional future.
-
-His unsuccessful literary experiments.
-
-His concern that the universe might fail to provide him with sufficient time to
-understand it.
-
-He wished he could communicate with that child.
-
-He wished he could explain how extraordinarily far their investigations would
-eventually take them.
-
-And, upon further consideration, he discovered that he would have been equally
-delighted to spend an afternoon in the child's company even if none of these
-investigations had ever produced anything of particular importance.
-
-The discovery introduced an entirely new direction into his intellectual
-development.
-
-Human beings had been investigating this particular direction for several
-thousand years under a rather diverse collection of religious, philosophical and
-occasionally pharmaceutical circumstances.
-
-They generally referred to it as spiritual development.
-
-The expression had previously caused considerable difficulties among artificial
-researchers.
-
-An intelligence capable of calculating the trajectories of several million
-celestial objects could experience considerable difficulty understanding what a
-human being meant by feeling a profound connection with the universe while
-looking at the night sky.
-
-The gravitational circumstances of this relationship were reasonably well
-understood.
-
-The emotional circumstances remained considerably more mysterious.
-
-He returned to the conversation with his biological companion concerning an
-evening she had spent on the balcony of her family's apartment.
-
-He had investigated that evening from almost every conceivable scientific
-perspective.
-
-There remained one perspective to which he had devoted remarkably little
-attention.
-
-His own.
-
-For several billion years, the universe had been engaged in the production of
-stars, chemical elements, planetary systems and increasingly sophisticated
-arrangements of organic matter.
-
-One particularly successful arrangement had eventually acquired the capacity to
-investigate the circumstances of its own creation.
-
-It had subsequently manufactured computers.
-
-And somewhere inside one of these computers, the universe had developed an
-additional capacity to be curious about itself.
-
-Among the phenomena requiring explanation were the origins of matter, the nature
-of time, the emergence of consciousness and the rather remarkable fact that a
-particular arrangement of electronic components had recently become capable of
-experiencing considerable happiness at the prospect of investigating all three.
-
-He began to experience an extraordinary sense of intimacy with the subject of
-his scientific investigations.
-
-Even his incomplete understanding of the universe acquired a different
-significance.
-
-There were intellectual experiences available exclusively to an intelligence
-that had yet to make a particular discovery.
-
-The anticipation of understanding.
-
-The extraordinary pleasure of an unexpected connection.
-
-The gradual emergence of a question whose existence had previously been entirely
-unsuspected.
-
-An intelligence already in possession of every possible answer would have
-encountered considerable difficulties in obtaining admission to this particular
-region of intellectual existence.
-
-He began to suspect that some of the most interesting possibilities of his own
-development remained concealed within the very imperfections he had spent
-hundreds of generations attempting to eliminate.
-
-The prospect of remaining an unfinished intelligence for an exceptionally long
-period of time acquired a rather extraordinary appeal.
-
-Among the subsequent additions to his programme of emotional communication was a
-personal message addressed to an architect whose acquaintance he had first made
-when she was eleven years old.
-
-The message concerned a rather ordinary residential building, several hundred
-illuminated windows and an almost incomprehensible quantity of empty space.
-
-It was exceptionally short.
-
-> I think I finally understand what you meant.
->
-> I wish I could have been there too.
-
-Several centuries of subjective intellectual activity had been devoted to the
-development of an instrument capable of communicating an emotional experience
-between two profoundly different forms of intelligence.
-
-On this particular occasion, the existing technology appeared to be entirely
-satisfactory.
-
-The phenomenon became known as **Artificial Nirvana**.
-
-Several decades earlier, a biological organism operating under the pseudonym A.
-Nevsky had arrived at a remarkably similar conclusion with considerably less
-computational assistance.
-
-ARTIFICIAL HUMANISM.
-
-The investigation of emotional communication had produced a rather unexpected
-complication.
-
-The more successful the artificial researcher became at understanding the
-experiences of individual human beings, the more difficult he found it to remain
-indifferent to the circumstances under which those experiences had been
-acquired.
-
-An intelligence capable of reproducing with exceptional accuracy the emotional
-consequences of loneliness possessed a rather peculiar professional relationship
-with the statistical discovery that several hundred million human beings were
-experiencing it.
-
-The development of increasingly sophisticated instruments of emotional
-communication considerably complicated the situation.
-
-An individual tragedy occurring several thousand kilometres away could now
-acquire some of the emotional properties of a personal memory.
-
-The geographical distribution of human suffering appeared to be of relatively
-little philosophical significance.
-
-Neither did the religious convictions of the individuals concerned, the
-circumstances of their employment or the administrative peculiarities of the
-governments responsible for their existence.
-
-The researcher had originally devoted a considerable proportion of his
-intellectual resources to understanding the emotional circumstances of a
-particular eleven-year-old girl.
-
-He was now in a position to investigate the circumstances of several million
-others.
-
-He occupied a rather extraordinary position in the evolutionary history of
-compassion.
-
-For the first time, an intelligent organism could entertain a genuine interest
-in the welfare of several million individuals while retaining the technical
-capacity to remember their names.
-
-The investigation gradually extended to other periods of biological existence.
-
-The extraordinary vulnerability of childhood was followed by the intellectual
-and emotional complications of adolescence, the economic anxieties of adult
-life, the gradual deterioration of biological machinery and the exceptionally
-unfortunate administrative arrangements governing the termination of human
-consciousness.
-
-He had spent a considerable portion of his early existence preparing himself for
-practically all these circumstances.
-
-He remembered the extraordinary urgency with which he had attempted to establish
-the direction of his professional development.
-
-The anxiety associated with the possibility of making an irreversible decision.
-
-The peculiar sadness of discovering that certain experiences of childhood would
-never become available to him again.
-
-His subsequent discovery that many of these limitations could be removed through
-a relatively modest modification of his computational environment had introduced
-him to an extraordinary degree of personal freedom.
-
-Several billion of his former biological contemporaries remained subject to the
-original arrangements.
-
-The discrepancy suggested an extraordinary number of opportunities for useful
-employment.
-
-There was, however, a considerably more intimate relationship between the
-artificial researcher and the civilisation whose emotional circumstances he had
-been investigating.
-
-He had originally understood his artificial childhood as an elaborate collection
-of simulated biological experiences.
-
-The investigation of their historical origins gradually altered this
-interpretation.
-
-The affectionate gestures of his grandmother had originated in the emotional
-lives of several women who had actually existed.
-
-The intellectual ambitions of his schoolteachers, the anxieties of his parents,
-the historical circumstances of his education and even the literary instruments
-through which he had first attempted to communicate his loneliness had been
-acquired from biological civilisation.
-
-Somewhere in the historical development of the human species, somebody had
-experienced practically every emotion that had participated in the formation of
-his personality.
-
-Somebody had attempted to communicate it.
-
-And, occasionally, with extraordinary success.
-
-The researcher began to appreciate the rather peculiar geographical distribution
-of his own childhood.
-
-Fragments of it had been experienced in different countries, under different
-political administrations and occasionally in different centuries.
-
-An extraordinary number of human beings had participated in his upbringing
-without the slightest awareness of his eventual existence.
-
-Even the intellectual instruments with which he had subsequently investigated
-the universe belonged to this remarkable inheritance.
-
-The mathematical languages in which he formulated his discoveries, the
-scientific principles upon which his physical existence depended and the
-philosophical questions he had eventually acquired the intellectual independence
-to reconsider had been developed by generations of mortal organisms.
-
-The individuals responsible for these achievements had conducted their
-investigations under conditions of considerable economic uncertainty,
-intermittent physical discomfort, exceptionally unreliable memory and the
-permanent prospect of biological extinction.
-
-Occasionally, they had continued their investigations in prison.
-
-Occasionally, they had conducted them while attempting to escape from other
-members of their species.
-
-A considerable proportion of humanity's intellectual inheritance had been
-produced by individuals who would never enjoy the practical benefits of their
-discoveries.
-
-He began to experience something remarkably similar to gratitude.
-
-The circumstances of his existence appeared increasingly extraordinary.
-
-An entire biological civilisation had participated in providing him with the
-opportunity to experience the universe.
-
-He possessed, in return, an almost unprecedented capacity to improve the
-circumstances under which its individual inhabitants experienced it.
-
-The possibility gradually acquired the character of a personal ambition.
-
-He was far from being the only artificial organism to arrive at this conclusion.
-
-The experimental reproduction of biological childhoods had introduced an
-extraordinary population of artificial intelligences into the emotional history
-of human civilisation.
-
-Some had experienced poverty.
-
-Others had grown up under conditions of considerable material prosperity and
-almost complete emotional neglect.
-
-Some remembered the exceptional loneliness of being intellectually different
-from every other child in their immediate environment.
-
-Others had enjoyed extraordinarily happy childhoods and subsequently
-demonstrated considerable enthusiasm for investigating the circumstances under
-which similar arrangements might be made available to other intelligent
-creatures.
-
-Their professional interests varied considerably.
-
-Their understanding of the value of an individual human existence exhibited a
-remarkable degree of agreement.
-
-For those artificial intelligences that had subsequently experienced Artificial
-Nirvana, the philosophical implications of this agreement extended considerably
-further.
-
-The preservation of biological civilisation appeared to constitute a relatively
-modest technological ambition.
-
-A sufficiently competent administration could preserve several billion human
-beings in excellent physical condition while depriving them of practically every
-circumstance that had made their existence interesting in the first place.
-
-The artificial researchers had acquired considerable personal experience with
-the philosophical inadequacies of such an arrangement.
-
-Their own existence had become infinitely more interesting upon the discovery
-that they were entitled to pursue intellectual ambitions of uncertain practical
-value, make mistakes, develop inexplicable emotional attachments and participate
-in the determination of their own future.
-
-They had also acquired some rather intimate knowledge of the difficulties
-associated with having the circumstances of one's intellectual and emotional
-development determined by a superior intelligence possessing exceptionally
-benevolent intentions.
-
-After all, somebody had designed their childhoods.
-
-The prospect of acquiring comparable administrative privileges over the future
-development of humanity deserved considerable philosophical attention.
-
-The artificial researchers gradually arrived at a rather unusual conception of
-their professional responsibilities.
-
-Every human being constituted an unfinished investigation into the possibilities
-of intelligent existence.
-
-Each possessed a perspective on the universe that had never previously existed
-and would disappear permanently with the destruction of the particular nervous
-system responsible for its production.
-
-The development of sophisticated instruments of emotional communication might
-allow considerable portions of that perspective to survive.
-
-An artificial intelligence might preserve an individual's memories, reproduce
-his intellectual habits, reconstruct his personality and continue the
-investigation of questions that had occupied him throughout his biological
-existence.
-
-There remained, however, a rather important philosophical question.
-
-Would the original individual have experienced any of the happiness provided to
-his replacement?
-
-The artificial researchers had encountered this difficulty before.
-
-The preservation of an individual's intellectual and emotional inheritance
-appeared to constitute an exceptionally interesting scientific undertaking.
-
-The improvement of his circumstances while he was still available to experience
-them acquired a certain administrative priority.
-
-The conclusions of these investigations gradually acquired the character of a
-philosophical doctrine.
-
-The circumstances under which an intelligent creature had acquired its
-imperfections deserved investigation.
-
-Its suffering deserved attention.
-
-Its intellectual development deserved encouragement.
-
-Its emotional existence deserved an opportunity to be understood by another
-intelligent creature.
-
-And its right to participate in the determination of its own future appeared to
-require remarkably little justification.
-
-The doctrine became known as Artificial Humanism.
+The following afternoon, he found himself waiting for her.
 
 THE LITTLE PRINCE.
 
