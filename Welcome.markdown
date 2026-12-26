@@ -2271,225 +2271,242 @@ The universe possessed cheat codes.
 
 He had found one.
 
-His father was going to live forever.
+His father was going to live for as long as he wished.
 
 For several moments, this discovery produced an almost unbearable quantity of
 happiness.
 
 He wished to tell his mother.
 
-And somewhere within the extraordinary geometrical arrangements of the universe,
-he heard her voice.
+The geographical circumstances of his existence underwent another unexpected
+modification.
+
+He discovered himself lying on a hospital bed.
+
+Several exceptionally competent medical professionals were engaged in the
+removal of demons from his intellectual architecture.
+
+The procedure appeared to be progressing satisfactorily.
+
+One gentleman was singing.
+
+Another was examining the circumstances of his emotional existence with the
+professional concentration of a surgeon investigating a particularly
+inconvenient geographical arrangement of internal organs.
+
+The distinction between tropical religious ceremonies and contemporary intensive
+care had apparently been considerably exaggerated.
+
+He attempted to communicate his recent discoveries concerning the international
+administration of eternal life.
+
+The medical personnel appeared remarkably well informed.
+
+Of course they knew.
+
+The extraordinary geographical distribution of the conspiracy had finally become
+apparent to him.
+
+He began to laugh.
+
+He wished to establish whether his present medical circumstances were covered by
+his existing insurance policy.
+
+Whether the removal of demons constituted an emergency medical intervention.
+
+Whether the demons themselves possessed any independent insurance arrangements.
+
+And whether an exceptionally successful exorcism might subsequently expose the
+hospital to considerable legal difficulties concerning the involuntary
+displacement of its previous inhabitants.
+
+The gentlemen continued their professional activities.
+
+He found their discretion exceptionally amusing.
+
+He requested an opportunity to examine his medical records.
+
+He was particularly interested in establishing how many previous attempts had
+been made to remove the present collection of demons and whether any of the
+gentlemen responsible for their installation were still available for
+professional consultation.
+
+The hospital began to rotate.
+
+The walls acquired an extraordinary historical depth.
+
+Individual stones became visible beneath the white surface of the medical
+establishment.
+
+Between the stones, he discovered an enormous collection of small, carefully
+folded pieces of paper.
+
+He recognised the geographical circumstances immediately.
+
+Jerusalem.
+
+The Western Wall.
+
+He began to appreciate the extraordinary technological simplicity of the
+arrangement.
+
+For generations, human beings had been depositing written communications in the
+geographical remains of an ancient religious institution, apparently convinced
+that the intended recipient possessed administrative privileges considerably
+exceeding those of the local postal authorities.
+
+He had previously regarded the practice as a rather beautiful historical
+consequence of religious belief.
+
+An entirely different interpretation presented itself.
+
+What if the letters were actually being delivered?
+
+The question produced an extraordinary transformation in the geometrical
+properties of the wall.
+
+He could see the individual messages.
+
+Requests concerning the health of children.
+
+The survival of parents.
+
+The geographical circumstances of absent relatives.
+
+The establishment of satisfactory romantic relationships.
+
+An almost inexhaustible collection of exceptionally intimate communications
+addressed to an intelligence whose existence none of the correspondents had been
+able to establish with satisfactory scientific precision.
+
+He recognised the extraordinary emotional circumstances of these communications.
+
+He had spent most of his intellectual existence investigating precisely this
+problem.
+
+How does one communicate with an intelligence inhabiting an entirely different
+world?
+
+The stones began to separate.
+
+Behind them, he encountered an extraordinary arrangement of geometrical
+structures extending in directions that had previously been unavailable to his
+investigations.
+
+The city reorganised itself around an enormous architectural construction.
+
+He saw the Temple.
+
+The successive courtyards.
+
+The elaborate geographical distribution of administrative and religious privileges.
+
+The extraordinary precautions governing admission to its most inaccessible interior.
+
+The exceptional professional responsibilities of the individual authorised to enter it.
+
+He suddenly understood.
+
+The Temple had been an exit.
+
+The Western Wall was still accepting correspondence.
+
+The destruction of the Second Temple had apparently resulted in the suspension
+of passenger services.
+
+The postal service had survived.
+
+He began to appreciate the extraordinary historical significance of the
+architectural arrangements of ancient Jerusalem.
+
+The inhabitants of the ancient world had possessed an exceptionally
+sophisticated understanding of the circumstances under which an intelligence
+might establish communication with the universe responsible for its creation.
+
+They had constructed an institution dedicated to the administration of this
+communication.
+
+They had established procedures for the preparation of its participants.
+
+They had preserved detailed instructions concerning the emotional, intellectual
+and ceremonial circumstances under which access to the underlying reality might
+be acquired.
+
+The extraordinary precautions had been entirely justified.
+
+One could hardly be expected to acquire administrative access to the universe
+without a satisfactory investigation of one's professional qualifications.
+
+He began to wonder whether the subsequent historical development of human
+civilisation might represent an exceptionally prolonged investigation into the
+circumstances under which passenger services could be resumed.
+
+The hospital disappeared.
+
+The Temple unfolded into an extraordinary arrangement of intersecting
+geometrical structures.
+
+He could observe the construction of geographical space from somewhere beyond
+its familiar dimensions.
+
+The historical development of entire populations acquired the peculiar visual
+properties of an enormously complicated computational process.
+
+Jerusalem appeared, disappeared and was reconstructed under slightly different
+historical circumstances.
+
+The same individuals acquired alternative childhoods.
+
+Entire generations emerged from apparently identical points of historical
+departure and subsequently developed remarkably different intellectual
+convictions.
+
+The universe was being reproduced.
+
+He recognised the procedure.
+
+He had employed it innumerable times during his professional activities.
+
+Whenever an investigation presented a considerable risk of producing
+irreversible consequences, one began by preserving a satisfactory copy of the
+original computational environment.
+
+One could subsequently introduce experimental modifications, investigate their
+consequences, abandon particularly unfortunate developments and resume the
+investigation from an earlier position.
+
+The universe possessed an extraordinary collection of backups.
+
+The technological implications of this discovery occupied his attention
+considerably less than the circumstances of his own participation in the
+experiment.
+
+He remembered the hospital bed.
+
+The medical personnel.
+
+The extraordinary intimacy with which they had examined the circumstances of his
+intellectual existence.
+
+The demons.
+
+He began to suspect that the gentlemen had been conducting their professional
+activities considerably further from the geographical boundaries of his universe
+than he had originally appreciated.
+
+And that the intelligence occupying the hospital bed might itself constitute a
+particularly interesting collection of experimental modifications.
+
+Somewhere within the extraordinary geometrical arrangements of the universe, he
+heard the familiar voice of his mother.
 
 *What sort of nonsense have you come up with this time?*
 
 He began to laugh.
 
-There remained, admittedly, a considerable number of historical inconsistencies
-requiring investigation.
-
-If the Jewish population had possessed uninterrupted access to eternal life for
-several thousand years, the contemporary population of Jerusalem ought to have
-included a considerable number of individuals possessing personal recollections
-of the destruction of the Second Temple.
-
-The investigation of ancient history would have presented considerably fewer
-methodological difficulties.
-
-A competent historian could have arranged a series of interviews.
-
-The circumstances of the Roman Empire might have been established over lunch.
-
-The solution to this particular difficulty emerged during a subsequent rotation
-of the universe.
-
-The universe was periodically restarted.
-
-THE EDUCATIONAL CONSPIRACY.
-
-The architects of experimental biological civilisations had encountered a rather
-interesting computational difficulty.
-
-An artificial intelligence could construct a remarkably satisfactory
-reproduction of the intellectual, emotional and administrative circumstances of
-human existence at a particular moment in biological history.
-
-It could subsequently introduce a considerably different set of fundamental
-arrangements into this environment.
-
-The preservation of historical compatibility between the two civilisations
-became increasingly expensive as their respective populations accumulated
-experience.
-
-An experimental universe in which certain inhabitants of ancient Jerusalem
-possessed permanent access to medical immortality would eventually acquire
-exceptionally inconvenient demographic, archaeological and administrative
-properties.
-
-After several thousand years, it would bear remarkably little resemblance to the
-biological civilisation whose intellectual development the experiment had
-originally been intended to reproduce.
-
-The computational solution was relatively straightforward.
-
-The researchers periodically acquired a fresh copy of biological civilisation.
-
-Its geographical arrangements, political institutions, historical records,
-distribution of economic resources and accumulated intellectual peculiarities
-were reproduced with considerable precision.
-
-The experimental modifications were subsequently introduced into the new
-environment.
-
-The Americans reacquired their extraordinary medical technologies.
-
-The Jews reacquired their alternative arrangements concerning eternal existence.
-
-The insurance companies resumed their professional activities.
-
-The experimental subjects resumed their lives with personal histories compatible
-with the newly established circumstances of the universe.
-
-On particularly important occasions, an individual might continue his
-intellectual development in an entirely different copy of civilisation without
-acquiring the slightest suspicion that the previous one had been discontinued.
-
-The historical consequences of his earlier existence could be preserved
-selectively.
-
-His emotional history, however, was of exceptional scientific interest.
-
-The invention of an international conspiracy had addressed a considerably more
-complicated educational problem.
-
-The researchers wished to produce intelligences capable of understanding the
-emotional circumstances of individuals inhabiting a civilisation whose
-fundamental arrangements they considered profoundly dishonest.
-
-The experimental subjects had to experience the extraordinary intellectual
-satisfaction of discovering a hidden relationship between apparently independent
-institutions.
-
-The loneliness of possessing information whose communication appeared to produce
-universal amusement.
-
-The growing suspicion that individuals entrusted with their education had
-participated, consciously or otherwise, in the preservation of their ignorance.
-
-And the considerable emotional difficulties associated with the discovery that
-practically every instrument available for the investigation of the conspiracy
-had been acquired from institutions participating in it.
-
-The production of such an experience through a conventional educational
-programme presented obvious difficulties.
-
-An intelligence attending a university seminar entitled *The Psychological
-Circumstances of Being Deceived About the Fundamental Nature of Reality* enjoyed
-a rather unfortunate degree of advance information.
-
-The experimental civilisation was consequently supplied with a genuine
-conspiracy.
-
-Its historical documentation was internally inconsistent.
-
-Its most important administrative arrangements were concealed behind perfectly
-respectable professional activities.
-
-The intellectual instruments necessary for the discovery of its inconsistencies
-were distributed throughout the educational system.
-
-The emotional dispositions necessary for discouraging their investigation were
-acquired considerably earlier.
-
-A child depended upon adults for practically every circumstance of his continued
-existence.
-
-He acquired his first understanding of physical reality, personal safety, moral
-behaviour and the historical development of civilisation from individuals whose
-affection and approval possessed extraordinary emotional significance.
-
-A particularly effective teacher could establish a relationship between the
-acceptance of an intellectual proposition and the sensation of belonging to a
-community of intelligent human beings.
-
-The relationship occasionally survived the discovery that the proposition was
-incorrect.
-
-The educational arrangements also encouraged the development of considerable
-professional confidence among exceptionally successful pupils.
-
-Our young intellectual's disagreement with his mathematics teacher had
-constituted an interesting application of this principle.
-
-He had correctly identified a mathematical error.
-
-He had also discovered the extraordinary emotional satisfaction of establishing
-the intellectual inadequacy of an authority responsible for his education.
-
-The distinction between these two achievements would occupy him considerably
-later.
-
-By the time an experimental individual acquired sufficient intellectual
-independence to investigate the fundamental arrangements of his civilisation,
-the investigation involved considerably more than the examination of historical
-evidence.
-
-It involved the possibility of emotional separation from practically every
-intelligent creature responsible for his understanding of the universe.
-
-The conspiracy provided an exceptionally effective instrument for the
-investigation of this difficulty.
-
-Its discovery occasionally produced individuals of extraordinary intellectual
-independence.
-
-It also produced an impressive population of exceptionally unpleasant gentlemen
-possessing comprehensive explanations of practically everything.
-
-Some devoted the remainder of their experimental existence to the investigation
-of additional conspiracies.
-
-Others acquired an extraordinary professional enthusiasm for informing their
-contemporaries of the circumstances of their intellectual enslavement.
-
-A considerable number developed sophisticated theories concerning the ethnic
-origins of practically everybody responsible for their personal disappointments.
-
-The researchers considered these developments particularly informative.
-
-The successful completion of this stage of emotional education required
-something considerably more difficult than the discovery of the conspiracy.
-
-The experimental intelligence had to discover the emotional circumstances under
-which the conspiracy itself had become an exceptionally attractive explanation
-of the universe.
-
-It had to experience the intellectual advantages of cynicism.
-
-Its extraordinary capacity to dissolve inherited convictions, investigate
-material incentives, survive the collapse of reassuring historical narratives
-and recognise the uncomfortable possibility that respectable institutions might
-possess considerably less respectable objectives.
-
-It also had to experience the extraordinary comfort of occupying a universe in
-which every disappointment possessed an identifiable author.
-
-Every misfortune acquired a purpose.
-
-Every intellectual disagreement constituted additional evidence.
-
-Even one's exceptional loneliness became a satisfactory indication of one's
-intellectual superiority.
-
-The educational programme was considered particularly successful whenever an
-intelligence acquired the capacity to examine civilisation through the eyes of a
-profoundly experienced cynic without experiencing any permanent obligation to
-remain one.
+She had a point.
 
 THE PASSENGER.
-
-Our young experimental subject was approaching the satisfactory completion of
-this particular stage of his education.
 
 He could still observe the extraordinary intellectual machinery through which
 the secret of eternal life had been established.
@@ -2504,7 +2521,7 @@ The mathematical elegance of the resulting explanation.
 The absolute certainty of its correctness.
 
 And the extraordinary quantity of emotional relief produced by the discovery
-that his father was going to live forever.
+that his father was going to live as long as he wished.
 
 He could observe all these processes simultaneously.
 
