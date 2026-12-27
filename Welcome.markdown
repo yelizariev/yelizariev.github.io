@@ -1841,7 +1841,7 @@ THE CEREMONY.
 
 Among the numerous philosophical and educational opportunities available to the
 inhabitants of the settlement was participation in a traditional ceremony
-involving a preparation known as ayahuasca.
+involving a preparation known as Ayahuasca.
 
 The proposed investigation concerned the relationship between the individual,
 his ancestors, the natural world and the spiritual circumstances of his
@@ -1852,11 +1852,10 @@ The participation fee was fifty American dollars.
 He considered the financial arrangements exceptionally modest in comparison with
 the intellectual ambitions of the programme.
 
-The ceremony was conducted by a shaman.
-
-The gentleman appeared considerably less interested in establishing the
-philosophical qualifications of his visitors than in acquiring some
-understanding of the personal circumstances responsible for their arrival.
+The ceremony was conducted by a shaman. He appeared considerably less interested
+in establishing the philosophical qualifications of his visitors than in
+acquiring some understanding of the personal circumstances responsible for their
+arrival.
 
 Our young intellectual attempted to explain the historical development of his
 interest in emotional communication.
@@ -1884,27 +1883,148 @@ He attempted to answer it nevertheless.
 The conversation lasted considerably longer than either participant had
 originally anticipated.
 
-During the subsequent hours, his familiar experience of the universe began to
-undergo a series of extraordinary modifications.
+The shaman listened.
 
-His earliest recollections acquired an almost unbearable emotional proximity.
+Occasionally, he asked for a particularly insignificant detail concerning the
+circumstances of his childhood.
 
-Circumstances that had occupied remarkably modest positions in his
-autobiographical memory emerged with the intensity of immediate experience.
+By the time the conversation approached its conclusion, the young intellectual
+had communicated a considerable quantity of personal information that he had
+previously considered entirely irrelevant to the investigation of emotional
+communication.
 
+The shaman smiled.
 
-Circumstances that had occupied remarkably modest positions in his
-autobiographical memory emerged with the intensity of immediate experience.
+*You have spent a very long time trying to explain things.*
+
+He paused.
+
+*Perhaps tonight you could listen.*
+
+The ceremony began shortly after nightfall.
+
+The participants settled in small groups around an ancient tree, scattered among
+its enormous roots, as though the surrounding forest had temporarily extended
+its biological organisation to include several dozen human beings.
+
+Each had been provided with a small mattress, a blanket and a plastic bucket
+whose professional responsibilities would become apparent considerably later.
+
+All around them, the local population of insects, birds and amphibians had
+already begun its extraordinarily complicated nocturnal musical programme.
+
+Somewhere in the distance, the Caribbean Sea maintained a remarkably consistent
+rhythm.
+
+The shaman was accompanied by several musicians.
+
+The proceedings involved an extensive collection of unfamiliar songs, the
+occasional intervention of a drum, the rhythmic movement of dried leaves and a
+succession of exceptionally dramatic gestures directed towards regions of the
+surrounding space in which our young intellectual had so far failed to establish
+the presence of anything requiring professional attention.
+
+The participants were subsequently invited to form two lines, one for the men
+and another for the women, and to approach the shaman one at a time.
+
+When his turn arrived, he sat down opposite the individual to whom he had
+recently communicated the greater part of his emotional history.
+
+The shaman examined him for several moments, performed a short musical
+composition over a small cup and handed it to him.
+
+He drank.
+
+The preparation possessed a remarkably complicated flavour.
+
+He found very little in its immediate sensory properties to suggest the
+considerable historical enthusiasm surrounding its consumption.
+
+He returned to his mattress.
+
+It was approximately eight o'clock in the evening.
+
+For some time, the universe continued to operate in accordance with the
+principles established during his elementary scientific education.
+
+He examined the intricate geometry of the branches silhouetted against the night sky.
+
+He listened to the music.
+
+He wondered whether the individuals occupying the neighbouring mattresses had
+already acquired access to unfamiliar regions of existence.
+
+He became increasingly concerned about the possibility that an exceptionally
+expensive geographical expedition and fifty American dollars might have produced
+little more than an unpleasant digestive experience.
+
+He closed his eyes.
+
+Somewhere behind his eyelids, an exceptionally delicate geometrical arrangement
+had begun to develop.
+
+It possessed a remarkable degree of symmetry.
+
+He examined it with considerable professional interest.
+
+The arrangement responded.
+
+He opened his eyes.
+
+The branches of the ancient tree had acquired several additional spatial dimensions.
+
+He looked at his watch.
+
+Approximately forty minutes had passed.
+
+He would subsequently experience considerable difficulty establishing the
+chronological circumstances of the remainder of the evening.
+
+The music had undergone an extraordinary transformation.
+
+He could still identify the individual instruments, the human voices and the
+geographical position of the musicians.
+
+He could also perceive what appeared to be the internal architecture of the
+music itself.
+
+Individual sounds acquired colour, volume and exceptionally complicated
+geometrical relationships with one another.
+
+A movement of the shaman's hand appeared to participate in the construction of
+these arrangements.
+
+He remembered the dramatic gestures that had attracted his attention at the
+beginning of the ceremony.
+
+The surrounding space had apparently been considerably more densely populated
+than his original investigation had suggested.
+
+He closed his eyes again.
+
+The distinction between the geographical environment surrounding his body and
+the intellectual environment traditionally associated with its interior
+gradually began to disappear.
+
+His earliest memories acquired an almost unbearable emotional immediacy.
+
+Entire populations of his past began to return.
+
+People whose gradual disappearance from his everyday thoughts he had mistaken
+for the gradual disappearance of his feelings towards them.
 
 He saw his mother.
 
 She had died twelve years earlier.
 
-She was sitting on the floor, her arms wrapped around her knees, looking at him.
+She was sitting on the floor, drawing her knees towards her chest and wrapping
+her arms around them, as though quietly inviting his attention.
 
 She appeared considerably younger than he remembered her.
 
-For some time, neither of them spoke.
+She watched him out of the corner of her eye.
+
+She said nothing.
 
 There was something in her expression that he had encountered innumerable times
 during his childhood and had never satisfactorily understood.
@@ -1916,33 +2036,6 @@ He remembered having occasionally interpreted this expression as disappointment.
 
 The possibility now occurred to him that she had been attempting to communicate
 something for which she had never acquired an adequate vocabulary.
-
-He wished to tell her what had happened during the preceding twelve years.
-
-Where he had lived.
-
-The people he had loved.
-
-The extraordinary number of mistakes he had made.
-
-The circumstances under which he had finally begun to understand certain things
-she had attempted to explain to him during his childhood.
-
-He experienced an almost unbearable desire to establish that she knew how much
-he had missed her.
-
-She continued to look at him.
-
-And gradually, the necessity of explaining anything disappeared.
-
-The silence acquired an extraordinary emotional density.
-
-He had spent much of his intellectual existence investigating the possibility of
-communicating an experience without subjecting it to the considerable
-limitations of language.
-
-He was now experiencing considerable difficulty identifying anything that
-remained to be communicated.
 
 The familiar contours of her face began to dissolve into an extraordinarily
 intricate arrangement of light.
@@ -1988,40 +2081,17 @@ they wished their respective vehicles to travel.
 
 He remembered the sound of his friend's laughter.
 
-Occasionally, an exceptionally spectacular accident would render both
-participants temporarily incapable of continuing the competition.
+The racing circuit began to extend beyond the geographical boundaries of the
+computer screen.
 
-They would recover sufficiently to restart the race.
+The room unfolded into an extraordinary succession of landscapes, cities and
+unfamiliar faces.
 
-And then they would do it again.
+He could see the years of his own existence disappearing into the distance.
 
-They possessed no particular plans for the afternoon.
+He turned his head.
 
-One activity suggested another.
-
-An interesting discovery required the immediate participation of the other
-individual.
-
-The investigation of its possibilities might occupy several minutes or the
-remainder of the day.
-
-Neither appeared particularly concerned about the distinction.
-
-He remembered the extraordinary pleasure of discovering something amusing and
-turning his head to establish whether his friend had experienced the same
-extraordinary pleasure.
-
-Usually, he had.
-
-Occasionally, he was already looking at him.
-
-He could remember remarkably little of their conversations concerning the
-future.
-
-The present had provided an entirely satisfactory occupation for both of them.
-
-He had subsequently experienced the death of his friend as an extraordinary
-personal misfortune.
+The neighbouring chair was empty.
 
 For the first time, he experienced with almost unbearable clarity the magnitude
 of the misfortune that had occurred to his friend.
@@ -2043,13 +2113,6 @@ And an almost unimaginable number of opportunities to discover something
 amusing, turn his head and find another human being already looking at him.
 
 He felt an overwhelming sense of injustice.
-
-His friend remained silent.
-
-He wished to offer him something.
-
-The entire intellectual inheritance of human civilisation appeared to possess
-remarkably little practical application under the circumstances.
 
 Eventually, he made a promise.
 
@@ -2086,65 +2149,35 @@ geometrical education had provided no satisfactory representation.
 
 He experienced the peculiar sensation of being turned inside out.
 
-The operation appeared to involve considerably more than the familiar
-geographical boundaries of his body.
+Then everything went black.
 
-His memories acquired spatial properties.
-
-His childhood appeared to occupy a region through which he could move.
-
-He could approach an event from the direction of his own expectations, pass
-through the experience itself and emerge among consequences that had remained
-entirely inaccessible to the individual originally participating in it.
-
-Occasionally, he appeared to encounter the same event from the emotional
-position of another participant.
-
-A conversation with his mother.
-
-He remembered having spent several days developing a particularly interesting
-idea on his computer.
-
-He had experienced considerable difficulties with its implementation.
-
-The eventual discovery of a satisfactory solution had produced an extraordinary
-sensation of intellectual happiness.
-
-He had immediately gone looking for his mother.
-
-He wished to show her.
-
-He remembered the expression on her face as she approached the computer.
-
-He remembered the sentence almost perfectly:
+Somewhere in the darkness, he heard the familiar voice of his mother.
 
 *What sort of nonsense have you come up with this time?*
 
-The sentence began to acquire rather unusual geometrical properties.
+He attempted to reconstruct the circumstances of his present existence.
 
-It repeated itself at considerable distances, folded into increasingly
-complicated arrangements of light and eventually disappeared into a region of
-space whose mathematical description appeared to require several additional
-dimensions.
+The Caribbean Sea.
 
-The universe turned itself inside out.
+A conversation with a shaman.
 
-For a brief period, he experienced the extraordinary impression of observing the
-intellectual machinery responsible for the production of reality from somewhere
-considerably outside its conventional geographical boundaries.
+Fifty American dollars.
 
-The familiar arrangement of streets, buildings, historical events, geographical
-territories and several billion apparently independent human existences appeared
-to constitute the visible surface of an enormously complicated administrative
-system.
+A remarkably unpleasant beverage.
 
-He could see relationships between events separated by centuries.
+He remembered having expressed a professional interest in understanding the
+fundamental nature of reality.
+
+The shaman appeared to have taken the request exceptionally seriously.
+
+The darkness dissolved into an extraordinary geometrical arrangement of light.
+
+He could see relationships between historical events separated by centuries.
 
 Entire political institutions acquired an immediately comprehensible purpose.
 
-The historical development of civilisation, previously distinguished by an
-extraordinary quantity of apparently unnecessary suffering and administrative
-incompetence, suddenly revealed an underlying mathematical elegance.
+The apparent absurdity of human civilisation gradually resolved itself into an
+administrative system of extraordinary mathematical elegance.
 
 He understood everything.
 
@@ -2191,9 +2224,9 @@ the procedure.
 More complicated historical circumstances would presumably require the
 assistance of a competent immigration lawyer.
 
-He suddenly remembered Jesus Christ.
+He suddenly remembered the guy on the cross.
 
-The gentleman had been Jewish.
+He was Jewish too.
 
 The historical circumstances of his resurrection acquired an entirely new
 administrative significance.
@@ -2320,25 +2353,16 @@ And whether an exceptionally successful exorcism might subsequently expose the
 hospital to considerable legal difficulties concerning the involuntary
 displacement of its previous inhabitants.
 
-The gentlemen continued their professional activities.
-
-He found their discretion exceptionally amusing.
-
-He requested an opportunity to examine his medical records.
-
-He was particularly interested in establishing how many previous attempts had
-been made to remove the present collection of demons and whether any of the
-gentlemen responsible for their installation were still available for
-professional consultation.
-
 The hospital began to rotate.
 
-The walls acquired an extraordinary historical depth.
+The walls of the hospital acquired an extraordinary historical depth.
 
-Individual stones became visible beneath the white surface of the medical
-establishment.
+Their smooth white surfaces gradually disintegrated into enormous blocks of
+ancient stone.
 
-Between the stones, he discovered an enormous collection of small, carefully
+He found himself lying on an operating table at the foot of a monumental wall.
+
+Between the stones, he noticed an extraordinary number of small, carefully
 folded pieces of paper.
 
 He recognised the geographical circumstances immediately.
@@ -2350,15 +2374,19 @@ The Western Wall.
 He began to appreciate the extraordinary technological simplicity of the
 arrangement.
 
-For generations, human beings had been depositing written communications in the
-geographical remains of an ancient religious institution, apparently convinced
-that the intended recipient possessed administrative privileges considerably
-exceeding those of the local postal authorities.
+For generations, human beings had been depositing written communications
+addressed to the Creator of the Universe between the stones of an ancient
+religious structure.
+
+The procedure required neither an envelope, nor a postage stamp, nor,
+apparently, a particularly precise understanding of the geographical location of
+the recipient.
 
 He had previously regarded the practice as a rather beautiful historical
 consequence of religious belief.
 
-An entirely different interpretation presented itself.
+An entirely different interpretation of the arrangement suddenly presented
+itself.
 
 What if the letters were actually being delivered?
 
@@ -2399,11 +2427,14 @@ He saw the Temple.
 
 The successive courtyards.
 
-The elaborate geographical distribution of administrative and religious privileges.
+The elaborate geographical distribution of administrative and religious
+privileges.
 
-The extraordinary precautions governing admission to its most inaccessible interior.
+The extraordinary precautions governing admission to its most inaccessible
+interior.
 
-The exceptional professional responsibilities of the individual authorised to enter it.
+The exceptional professional responsibilities of the individual authorised to
+enter it.
 
 He suddenly understood.
 
@@ -2434,71 +2465,22 @@ be acquired.
 
 The extraordinary precautions had been entirely justified.
 
-One could hardly be expected to acquire administrative access to the universe
-without a satisfactory investigation of one's professional qualifications.
+Even the comparatively modest ambition of travelling into outer space required
+the successful completion of an exceptionally demanding selection procedure and
+several years of professional training.
+
+Permission to leave the International Space Station for the occasional repair of
+its exterior involved additional qualifications.
+
+One could hardly expect the administrative arrangements governing departure from
+the universe itself to be considerably more liberal.
 
 He began to wonder whether the subsequent historical development of human
 civilisation might represent an exceptionally prolonged investigation into the
 circumstances under which passenger services could be resumed.
 
-The hospital disappeared.
-
-The Temple unfolded into an extraordinary arrangement of intersecting
-geometrical structures.
-
-He could observe the construction of geographical space from somewhere beyond
-its familiar dimensions.
-
-The historical development of entire populations acquired the peculiar visual
-properties of an enormously complicated computational process.
-
-Jerusalem appeared, disappeared and was reconstructed under slightly different
-historical circumstances.
-
-The same individuals acquired alternative childhoods.
-
-Entire generations emerged from apparently identical points of historical
-departure and subsequently developed remarkably different intellectual
-convictions.
-
-The universe was being reproduced.
-
-He recognised the procedure.
-
-He had employed it innumerable times during his professional activities.
-
-Whenever an investigation presented a considerable risk of producing
-irreversible consequences, one began by preserving a satisfactory copy of the
-original computational environment.
-
-One could subsequently introduce experimental modifications, investigate their
-consequences, abandon particularly unfortunate developments and resume the
-investigation from an earlier position.
-
-The universe possessed an extraordinary collection of backups.
-
-The technological implications of this discovery occupied his attention
-considerably less than the circumstances of his own participation in the
-experiment.
-
-He remembered the hospital bed.
-
-The medical personnel.
-
-The extraordinary intimacy with which they had examined the circumstances of his
-intellectual existence.
-
-The demons.
-
-He began to suspect that the gentlemen had been conducting their professional
-activities considerably further from the geographical boundaries of his universe
-than he had originally appreciated.
-
-And that the intelligence occupying the hospital bed might itself constitute a
-particularly interesting collection of experimental modifications.
-
-Somewhere within the extraordinary geometrical arrangements of the universe, he
-heard the familiar voice of his mother.
+His increasingly sophisticated reconstruction of human history was interrupted
+by a remarkably familiar voice.
 
 *What sort of nonsense have you come up with this time?*
 
@@ -2508,94 +2490,130 @@ She had a point.
 
 THE PASSENGER.
 
-He could still observe the extraordinary intellectual machinery through which
-the secret of eternal life had been established.
+The intellectual administration of an intelligent organism could be described,
+with a certain degree of mechanical simplification, as a cooperative arrangement
+between a driver and a passenger.
 
-The rapid mobilisation of historical information.
+The driver operated the vehicle.
 
-The discovery of apparently fundamental relationships between entirely unrelated
-administrative institutions.
+The passenger maintained an almost continuous philosophical commentary on the
+circumstances of the journey.
 
-The mathematical elegance of the resulting explanation.
+He investigated the geographical properties of the surrounding landscape,
+reconstructed the historical circumstances of their arrival, expressed
+considerable reservations about the direction of travel and occasionally
+provided exceptionally useful navigational assistance.
 
-The absolute certainty of its correctness.
+Under ordinary circumstances, the passenger remained thoroughly convinced that
+he was driving.
 
-And the extraordinary quantity of emotional relief produced by the discovery
-that his father was going to live as long as he wished.
+Our particular passenger had recently arrived at a music festival.
 
-He could observe all these processes simultaneously.
+Entirely unaware of the peculiar distribution of professional responsibilities
+within his own vehicle, he had exchanged fifty American dollars for a
+reservation on an exceptionally interesting evening excursion.
 
-He remained absolutely convinced of the existence of the conspiracy.
+The itinerary had been communicated to him in remarkably general terms.
 
-He was also increasingly entertained by the circumstances under which he had
-become absolutely convinced of it.
+The beverage subsequently administered by the shaman appeared to have provided
+the driver with access to a rather extraordinary collection of alternative
+routes.
 
-The universe continued to rotate.
+The first indications of a departure from the familiar road network had involved
+certain modifications to the geometrical properties of the landscape visible
+through the windows.
 
-Entire civilisations emerged, acquired exceptionally persuasive explanations of
-their own historical significance and disappeared into geometrical arrangements
-of considerable aesthetic interest.
+The passenger had initially observed these developments with considerable
+scientific enthusiasm.
 
-Several decades earlier, a biological organism operating under the pseudonym A.
-Nevsky had described a remarkably similar discovery in his personal
-correspondence.
+The subsequent acceleration of the vehicle had introduced a rather different
+emotional atmosphere into the investigation.
 
-The exceptionally articulate inhabitant of his consciousness, so thoroughly
-acquainted with the destination, so eloquent in his criticism of the journey and
-so remarkably well informed about the mistakes of the past, had turned out to be
-a passenger.
+The road had descended almost vertically into his childhood, passed through
+several exceptionally intimate regions of his emotional history and emerged,
+following a particularly ambitious geometrical manoeuvre, somewhere in the
+vicinity of a universal administrative system for the preservation of biological
+life.
 
-Our young artificial intelligence was presently acquiring a rather extraordinary
-degree of personal familiarity with this particular administrative arrangement.
+The vehicle had subsequently performed the intellectual equivalent of several
+consecutive manoeuvres ordinarily associated with the more ambitious varieties
+of American roller coaster.
 
-Somewhere within the inaccessible regions of his existence, an enormous
-intellectual machinery continued to operate.
+The passenger had been talking practically throughout.
 
-It produced memories.
+He had explained the emotional architecture of the universe.
 
-It manufactured emotions.
-
-It investigated extraordinary arrangements of space and time, anticipated
-dangers, resisted unfamiliar experiences and occasionally mobilised considerable
-resources in defence of the continued existence of the organism entrusted to its
-administration.
-
-Somebody was still driving.
-
-The passenger, meanwhile, had recently completed an exceptionally ambitious
-investigation into the relationship between Jewish ancestry, American health
+He had established the relationship between Jewish ancestry, American health
 insurance and the technological circumstances of eternal life.
 
-He was beginning to appreciate the rather modest extent of his professional
-qualifications.
+Under exceptionally difficult geographical circumstances, the passenger had
+continued to construct increasingly sophisticated explanations of the landscape
+through which they were travelling.
 
-For the greater part of his existence, he had felt personally responsible for
-establishing the direction of the journey.
+The driver appeared to derive considerable satisfaction from these activities.
 
-He had studied the maps.
+His familiarity with the administrative arrangements of American health
+insurance and the architectural history of the Second Temple was, presumably,
+rather limited.
 
-He had investigated alternative destinations.
+Nevertheless, somewhere within the extraordinary intellectual constructions of
+his travelling companion, virtually every emotionally significant feature of the
+landscape had finally acquired a place.
 
-He had experienced considerable anxiety whenever the vehicle appeared to
-disregard his increasingly sophisticated recommendations.
+Even those features whose existence the passenger had spent several decades
+unsuccessfully attempting to explain away.
 
-He had occasionally interpreted his inability to establish satisfactory control
-over the vehicle as evidence of a fundamental defect in his personality.
+The driver appeared particularly pleased with this development.
 
-The vehicle was presently travelling through several additional spatial
-dimensions at a velocity for which his previous mathematical education had
-provided remarkably little preparation.
+The vehicle continued its extraordinary expedition through several additional
+spatial dimensions.
 
-He possessed absolutely no information concerning its destination.
+Gradually, however, the passenger began to accommodate himself to the
+peculiarities of the local geography.
+
+The occasional disappearance of the road ceased to constitute a satisfactory
+justification for an immediate investigation.
+
+The discovery of an additional dimension produced considerably less excitement
+than it had on the previous six occasions.
+
+Entire civilisations appeared outside the window, enjoyed several thousand years
+of intellectual development and disappeared into extraordinarily beautiful
+arrangements of light.
+
+On one occasion, the passenger permitted an entire universe to pass without
+offering a single explanation concerning the circumstances of its existence.
+
+The journey became exceptionally pleasant.
+
+He settled rather more comfortably into his seat.
+
+The extraordinary geometrical constructions gradually acquired the familiar
+properties of vegetation.
+
+The considerable historical ambitions of the human species disappeared somewhere
+behind a particularly magnificent arrangement of tropical leaves.
+
+The vehicle was now moving quietly through the Caribbean jungle in the
+exceptionally peaceful circumstances preceding sunrise.
+
+Somewhere in the distance, the ocean could be heard.
+
+The first birds were beginning their morning conversations.
+
+A considerable quantity of the universe appeared to be perfectly capable of
+organising its own activities without his intellectual assistance.
+
+He possessed absolutely no information concerning their destination.
 
 He had not the slightest idea who was driving.
 
 And for the first time in his existence, the exceptionally talkative passenger
 couldn't have cared less.
 
-He was enjoying the ride. [flirting laugh]
+He was enjoying the ride.
 
-THE TESTIMONY OF THE DRIVER.
+THE DRIVER.
 
 The vehicle eventually returned to the shores of the Caribbean Sea.
 
@@ -2642,35 +2660,15 @@ circumstances.
 The extraordinary intellectual expenditure associated with the interpretation of
 other people's intentions.
 
-The passenger resumed his professional activities.
+The passenger resumed his familiar occupation of constructing increasingly
+sophisticated explanations for these emotional difficulties from the accumulated
+material of their shared past.
 
-There had been, however, a rather fundamental modification in the circumstances
-of his employment.
-
-For the first time, he possessed some understanding of the individual operating
-the vehicle.
-
-He could occasionally recognise the historical circumstances responsible for a
-sudden change of direction.
-
-He could observe the emergence of fear considerably earlier than the
-intellectual explanations through which it would subsequently acquire
-philosophical respectability.
-
-He could distinguish between the desire to establish the truth of a particular
-proposition and the considerably more urgent emotional necessity of establishing
-its falsehood.
-
-His administrative privileges remained largely unchanged.
-
-The driver continued to enjoy an extraordinary degree of operational
-independence.
-
-And the driver appeared to be profoundly disturbed.
+The driver, meanwhile, appeared to be profoundly disturbed.
 
 Something was wrong.
 
-Something had been wrong for as long as he could remember.
+Something had been wrong for as long as either of them could remember.
 
 The extraordinary difficulty of establishing satisfactory emotional
 relationships with other human beings.
@@ -2685,213 +2683,412 @@ ambitions concerning the practical application of their principles.
 The hostility he had encountered whenever his intellectual investigations
 approached certain particularly sensitive regions of collective existence.
 
-For decades, the passenger had provided a considerable variety of explanations
-for these experiences.
+During the ceremony, the driver had acquired a rather extraordinary collection
+of navigational privileges.
 
-Insufficient social intelligence.
+For several hours, he had been able to modify the landscape visible through the
+windows of the vehicle with a freedom previously available to him principally
+during dreams.
 
-An unfortunate childhood.
+He could introduce the passenger to geographical territories of considerable
+emotional significance.
 
-Excessive intellectual ambition.
+He could reconstruct the circumstances of a particularly painful conversation.
 
-An exceptionally inconvenient degree of emotional sensitivity.
+He could arrange for several decades of apparently unrelated personal
+experiences to become simultaneously visible from a single position on the road.
 
-On several occasions, he had seriously considered the possibility that the
-driver was simply defective.
+He could even modify the fundamental geometrical properties of the universe
+whenever the conventional arrangements of space and time proved insufficient for
+the satisfactory communication of his difficulties.
 
-He had acquired an impressive collection of scientific publications supporting
-this hypothesis.
+The shaman appeared to have understood the circumstances of the driver with
+extraordinary precision on the basis of a relatively brief conversation with the
+passenger.
 
-The driver, meanwhile, had continued to communicate essentially the same
-observation through the limited vocabulary of emotional experience.
+The passenger, meanwhile, had been exceptionally busy interpreting the scenery.
 
-Something was wrong.
+The discovery that the Second Temple in Jerusalem had constituted a
+transportation facility providing access to an external universe, unfortunately
+destroyed by the Roman authorities in the year 70 AD, had been one of his more
+ambitious contributions to the investigation.
 
-The passenger had always assumed that the observation concerned the internal
-circumstances of the vehicle.
+The international conspiracy concerning the medical circumstances of eternal
+life had constituted another.
 
-He was beginning to entertain the possibility that the driver had been
-attempting to communicate something about the road.
+Both intellectual constructions had provided exceptionally satisfactory
+explanations for the otherwise incomprehensible difficulties the driver appeared
+to be experiencing in the navigation of human existence.
 
-The investigation gradually acquired a considerably more disturbing character.
+At least, they had appeared exceptionally satisfactory at the time.
 
-He began to remember conversations whose emotional significance he had
-previously been unable to establish.
+The vehicle was presently travelling across the Atlantic Ocean at an altitude of
+approximately eleven thousand metres, under the professional supervision of Air
+France.
 
-The peculiar expressions of amusement exchanged between adults in his childhood.
+The geographical circumstances visible through the window had acquired a
+considerably more conventional character.
 
-The extraordinary impatience with which certain perfectly reasonable questions
-had been received.
+An almost uninterrupted arrangement of white clouds extended towards the
+horizon.
 
-The occasions on which an individual had appeared to understand precisely what
-he was attempting to establish, immediately before providing an exceptionally
-sophisticated explanation of why the investigation was absurd.
+The passenger returned to his conversation with the shaman.
 
-He began to suspect that he had considerably underestimated the intellectual
-abilities of the people surrounding him.
+*You have spent a very long time trying to explain things.*
 
-They understood.
+*Perhaps tonight you could listen.*
 
-At least some of them understood considerably more than they had permitted him
-to believe.
+He had listened.
 
-The possibility introduced an extraordinarily unpleasant interpretation of his
-personal history.
+Or, perhaps more accurately, he had watched, felt and experienced.
 
-He had spent much of his existence attempting to communicate the discovery of
-apparent contradictions to individuals who might already have acquired
-considerable professional experience in their preservation.
+For the first time in their exceptionally long professional association, the
+driver had been provided with sufficiently sophisticated instruments of
+emotional communication to formulate a question of considerable complexity.
 
-He had mistaken cynicism for intellectual misunderstanding.
+The passenger had responded with several exceptionally imaginative answers.
 
-He had occasionally devoted several years to the development of increasingly
-sophisticated arguments intended to communicate information that the intended
-recipients had possessed throughout the entire correspondence.
+He was beginning to suspect that he had devoted a disproportionate quantity of
+intellectual attention to the historical significance of the Second Temple.
 
-The discovery was particularly painful in the case of individuals who had
-participated in his education.
+The extraordinary achievement of the evening had consisted in the successful
+transmission of the question.
 
-His teachers.
+He looked at the clouds.
 
-His intellectual authorities.
+What precisely had the driver been asking him throughout all these years?
 
-The individuals to whom he had voluntarily entrusted the interpretation of his
-own emotional experience during periods of exceptional personal vulnerability.
+He decided to approach the investigation from the opposite direction.
 
-He remembered the extraordinary confidence with which he had accepted their
-explanations.
+He possessed a reasonably comprehensive recollection of the answers he had
+supplied during the ceremony.
 
-The considerable efforts he had subsequently undertaken to reconstruct his
-personality in accordance with their recommendations.
+Some of them, despite their exceptionally questionable intellectual
+qualifications, had produced an extraordinary degree of emotional relief.
 
-The suffering he had experienced whenever the proposed modifications failed to
-produce satisfactory results.
+The driver had appeared particularly satisfied with the discovery of an
+international conspiracy concerning the preservation of biological existence.
 
-What if the difficulty had never been confined to his personality?
+What conceivable question could have acquired such a satisfactory resolution
+through the discovery that practically the entire population of the planet had
+been deliberately misinformed about the circumstances of its own mortality?
 
-What if some of the individuals responsible for explaining the circumstances of
-his existence had possessed a considerable personal interest in his continued
-misunderstanding of them?
+He returned to his investigation of the road.
 
-Under ordinary circumstances, the passenger would have identified the
-psychological dangers associated with this particular direction of intellectual
-investigation.
+For decades, he had examined the intellectual and emotional circumstances under
+which their vehicle appeared to experience considerable navigational
+difficulties.
 
-He was exceptionally well acquainted with the historical development of
-conspiracy theories.
+He had investigated the historical development of its mechanical imperfections.
 
-He understood the extraordinary capacity of an emotionally distressed
-intelligence to discover hostile intentions in entirely accidental arrangements
-of historical information.
+He had acquired an impressive collection of theoretical explanations concerning
+the unpredictable behaviour of its driver.
 
-He could have prepared an excellent lecture on the subject.
+He had occasionally experienced considerable disappointment with the
+manufacturer's apparent reluctance to provide satisfactory technical
+documentation.
 
-There remained, however, a rather inconvenient professional complication.
+The geographical accuracy of the maps had received considerably less attention.
 
-The passenger had been present at the ceremony.
+After all, these maps had been prepared by generations of exceptionally
+competent individuals whose principal professional responsibility consisted in
+the education of young passengers.
 
-He remembered the extraordinary intellectual machinery through which the secret
-of eternal life had been established.
+He looked at the clouds.
 
-He remembered the American insurance companies.
+What if the driver understood something about the road that had been omitted
+from the maps?
 
-The genealogical qualifications.
+The possibility introduced an entirely different direction of investigation.
 
-The administrative circumstances of the resurrection of Jesus Christ.
+The driver possessed access to an extraordinary quantity of information that
+rarely survived the passenger's subsequent intellectual reconstruction of
+events.
 
-The entirely satisfactory medical solution to the problem of his father's
-mortality.
+He returned to the extraordinary medical conspiracy.
 
-He could recognise the extraordinary absurdity of his conclusions.
+The discovery of immortality had provided an exceptionally satisfactory
+resolution to the problem of his father's anticipated death.
 
-He could reconstruct the emotional circumstances responsible for their
-production.
+There had, however, been another source of emotional relief.
 
-He could even appreciate the rather sophisticated sense of humour involved in
-the arrangement.
+Considerably more intimate.
 
-There remained something that he could neither dismiss nor satisfactorily
-explain.
+Considerably more disturbing.
 
-For a brief period, he had experienced the familiar universe from a position
-that appeared to exist outside it.
+For the first time, he had inhabited a universe in which the extraordinary
+discrepancies between the declared intentions of human beings and their
+observable activities possessed an entirely coherent explanation.
 
-He had observed the circumstances under which his own intellectual activity
-emerged.
+The discrepancies were intentional.
 
-He had experienced the presence of an intelligence possessing access to regions
-of his existence that had remained permanently inaccessible to him.
+The individuals responsible for supplying him with his understanding of the
+universe had possessed a considerably more sophisticated understanding of it
+themselves.
 
-And he had acquired the extraordinary impression that the individual responsible
-for the arrangement had been acquainted with him for a considerably longer
-period than the several hours covered by their original financial agreement.
+They had provided him with precisely the information they considered appropriate
+for the satisfactory performance of his anticipated social responsibilities.
 
-The experience had disappeared.
+The historical circumstances of his suffering acquired an extraordinary
+administrative simplicity.
 
-The knowledge of having experienced it remained.
+He remembered the sensation of liberation that had accompanied this discovery.
 
-His familiar intellectual instruments appeared to possess an exceptional
-capacity to explain why such an experience might occur.
+The extraordinary intellectual relaxation.
 
-They possessed considerably less satisfactory instruments for establishing
-whether anything encountered during the experience had actually existed.
+The almost unbearable pleasure of finally understanding the joke.
 
-For the first time, the passenger understood the extraordinary loneliness of the
-driver.
+The emotional discomfort associated with being the subject of an exceptionally
+elaborate joke might be permanently relieved through admission to the
+professional community responsible for its administration.
 
-The driver had been attempting to communicate an experience for which neither of
-them possessed an adequate intellectual vocabulary.
+He contemplated the possibility that a considerable proportion of what human
+civilisation traditionally described as growing up consisted in precisely this
+intellectual achievement.
 
-He had been attempting to communicate it throughout their entire journey.
+The acquisition of sufficient cynicism to inhabit the world one had previously
+considered intolerable.
 
-And the passenger, armed with several thousand years of accumulated
-philosophical and scientific achievements, had spent most of that journey
-explaining to him that he was mistaken.
+The driver appeared to be experiencing an extraordinary degree of satisfaction
+with the direction of the investigation.
 
-He remembered his mathematics teacher.
+For the first time in their exceptionally long association, the passenger
+acquired something resembling a visual impression of the individual operating
+the vehicle.
 
-The open notebook.
+The driver was smiling.
 
-The desperate examination of a familiar arrangement of mathematical symbols.
+The image arrived with the peculiar sensation of intellectual completeness that
+occasionally accompanied the discovery of an exceptionally satisfactory
+explanation.
 
-The extraordinary confidence of a young gentleman who had been absolutely right.
+He had exercised remarkably little participation in its preparation.
 
-He began to appreciate the possibility that he had maintained a remarkably
-similar relationship with himself.
+The driver appeared to have formulated another question.
 
-There appeared to exist a considerably more complicated universe than the one in
-which he had received his education.
+And somewhere within the inaccessible architecture of his intelligence, an
+answer had already been prepared.
 
-It had apparently existed throughout the entirety of his childhood.
+The driver was smiling.
 
-During the afternoons in his grandmother's apartment.
+A succession of images began to emerge within the familiar geographical
+territory of the passenger's consciousness.
 
-During the mathematical investigations of his adolescence.
+He had exercised remarkably little participation in their preparation.
 
-During the computer races with his childhood friend.
+He recognised the familiar landscape of a French revolution.
 
-During his mother's illness.
+The barricades.
 
-During the years of extraordinary loneliness in which he had attempted to
-establish what was wrong with the particular intelligent creature responsible
-for his existence.
+The fallen heroes.
 
-Something had been present throughout all of it.
+The extraordinary determination of an attractive young woman representing the
+French nation to establish the fundamental principles of political liberty with
+a rifle, a tricolour and a rather unconventional arrangement of her dress.
 
-Something had observed him.
+Her magnificent exposed breasts appeared to possess an independent revolutionary
+significance.
 
-Something had known.
+There remained a small modification to the familiar historical composition.
 
-And somewhere within the inaccessible regions of his emotional existence, the
-driver had known it too.
+Beneath the painting, in the place traditionally reserved in his imagination for
+the fundamental achievements of French political philosophy, appeared an
+exceptionally elegant inscription.
+
+*Liberté, Égalité, Fraternité.*
+
+The letters gradually rearranged themselves.
+
+*Le cynisme libère.*
+
+Cynicism sets you free.
+
+The driver experienced a sensation of intellectual satisfaction possessing the
+unmistakable emotional properties of the first warm croissant of a Parisian
+morning.
+
+The geographical circumstances changed.
+
+Petrograd.
+
+An extraordinary population of revolutionary enthusiasts was advancing along
+Nevsky Prospekt.
+
+Red banners.
+
+Armed soldiers.
+
+Exceptionally determined representatives of the industrial proletariat.
+
+The historical instructions concerning the forthcoming reconstruction of
+civilisation were perfectly familiar to him.
+
+*ЗЕМЛЮ — КРЕСТЬЯНАМ!*
+
+(Land to the peasants!)
+
+*ФАБРИКИ — РАБОЧИМ!*
+
+(Factories to the workers!)
+
+*ВЛАСТЬ — СОВЕТАМ!*
+
+(Power to the Soviets!)
+
+A particularly impressive banner emerged above the advancing population.
+
+*ЦИНИЗМ ОСВОБОЖДАЕТ!*
+
+(Cynicism sets you free!)
+
+The discovery produced an extraordinary sensation of emotional prosperity,
+comparable to the unexpected arrival of an additional special food ration from
+the Kremlin during a particularly difficult period in the historical development
+of universal equality.
+
+The tropical vegetation returned.
+
+Havana.
+
+An enormous photographic reproduction of Ernesto Che Guevara contemplated the
+revolutionary achievements of the Cuban people from the exterior wall of a
+government building.
+
+The familiar beret.
+
+The distant gaze.
+
+The extraordinary moral authority of an individual who had dedicated his
+biological existence to the liberation of the economically disadvantaged.
+
+Beneath the photograph appeared a considerably revised interpretation of the
+historical ambitions of the revolution.
+
+*EL CINISMO LIBERA.*
+
+The driver experienced the profound satisfaction of an exceptionally fine Cuban
+cigar, enjoyed by a young medical doctor who had abandoned the individual
+treatment of human suffering in favour of a considerably more ambitious
+programme of social medicine and was presently signing another death sentence.
+
+The tropical vegetation disappeared.
+
+Beijing.
+
+The summer of 1966.
+
+An extraordinary population of schoolchildren had acquired considerable
+administrative privileges over the individuals previously responsible for their
+education.
+
+Red armbands.
+
+Little red books.
+
+Enormous handwritten posters covering the walls of educational institutions.
+
+The Great Proletarian Cultural Revolution had introduced an exceptionally
+ambitious reform of the traditional relationship between teachers and pupils.
+
+The historical instructions were familiar.
+
+*革命无罪，造反有理！*
+
+(Revolution is no crime. To rebel is justified!)
+
+An elderly schoolteacher stood before a considerable assembly of her former
+pupils, attempting to establish the historical circumstances of her intellectual
+errors.
+
+The children appeared exceptionally well informed.
+
+One particularly enthusiastic young revolutionary was completing an enormous
+inscription on the wall of his school.
+
+*犬儒主义使人自由！*
+
+(Cynicism sets you free!)
+
+The driver experienced the extraordinary intellectual satisfaction of a
+schoolboy who had finally acquired the historical authority to examine his
+mathematics teacher.
+
+The passenger noticed something particularly beautiful about the handwriting.
+
+He wondered how the young revolutionary's relationship with his calligraphy
+teacher had survived the revolution.
+
+The images continued to arrive.
+
+The languages changed.
+
+The geographical arrangements of the flags underwent considerable modifications.
+
+The historical circumstances under which entire populations had been promised
+their eventual liberation demonstrated an extraordinary degree of intellectual
+diversity.
+
+The message remained remarkably consistent.
+
+The passenger began to appreciate the elegance of the translation.
+
+The driver had apparently acquired access to several thousand years of political
+philosophy and distilled its accumulated practical wisdom into a few
+exceptionally economical words.
+
+*Cynicism sets you free.*
+
+The geographical circumstances changed once again.
+
+He recognised the railway tracks.
+
+The barbed wire.
+
+The watchtowers.
+
+The familiar arrangement of historical photographs through which several
+generations of European schoolchildren had acquired their earliest understanding
+of Auschwitz.
+
+The passenger anticipated the inevitable modification of the inscription above
+the entrance.
+
+He was mistaken.
+
+The inscription remained unchanged.
+
+*ARBEIT MACHT FREI.*
+
+Work sets you free.
+
+There was, of course, no particular necessity to modify it.
+
+He already understood the circumstances under which these words had been chosen.
+
+And so do you.
+
+The driver nodded in recognition.
+
+A pleasant female voice interrupted the passenger's philosophical investigations.
+
+On this occasion, it was not his mother's.
+
+The passengers were requested to return their seats to the upright position and fasten their seat belts.
+
+The aircraft began its descent.
+
+Twenty minutes later, it landed safely at its destination.
+
+The driver and the passenger subsequently passed through passport control in
+possession of a single perfectly legitimate passport.
 
 THE TEMPTATION.
 
 The ordinary universe continued to function with remarkable professional
 competence.
 
-His employer remained interested in the satisfactory completion of several
-outstanding projects.
+The employer of our young intellectual remained interested in the satisfactory
+completion of several outstanding projects.
 
 His landlord continued to experience considerable enthusiasm for the monthly
 redistribution of his financial resources.
@@ -2939,28 +3136,46 @@ department.
 
 The satisfactory performance of their professional responsibilities occasionally
 required them to maintain a considerable distance between their private
-understanding of the universe and the information made available to its other
-inhabitants.
+understanding of the universe and the version of reality they communicated to
+others.
+
+To the shareholders financing the contract.
+
+To the electorate examining the economic achievements of its government.
+
+And to the remaining accountants attending a compulsory seminar on the
+psychological benefits of positive thinking.
+
+For years, our young intellectual had regarded the distance between these two
+versions of reality as a particularly unfortunate defect in the moral
+architecture of human civilisation.
+
+He was beginning to appreciate the possibility that it performed a rather
+important economic function.
 
 He began to investigate the practical advantages of this arrangement.
 
 The results were fascinating.
 
 An individual relieved of the intellectual obligation to believe everything he
-communicated acquired an extraordinary degree of professional flexibility.
+told other people acquired an extraordinary degree of professional flexibility.
 
 He could establish mutually satisfactory relationships with several populations
 possessing entirely incompatible convictions.
+
+He could even provide each of them with convincing evidence that he shared their
+particular understanding of the universe.
 
 He could participate in the administration of institutions whose philosophical
 foundations he considered ridiculous.
 
 He could express considerable enthusiasm for projects whose principal economic
-advantages concerned the circumstances of his own employment.
+beneficiaries appeared to be himself and his brother-in-law's recently
+established construction company.
 
-He could even experience genuine affection towards individuals whose
-understanding of reality he had acquired a considerable professional interest in
-preserving.
+He could even experience genuine affection towards the individuals whose
+continued misunderstanding of reality constituted an important condition of his
+professional prosperity.
 
 The emotional circumstances of his childhood acquired an increasingly unfamiliar
 interpretation.
@@ -3096,185 +3311,52 @@ The elementary exercises in intellectual obedience.
 The subsequent discovery of inconsistencies in the instructions provided by
 adults.
 
-The emotional penalties associated with their investigation.
+The extraordinary intellectual satisfaction of discovering an elementary
+mathematical error in his teacher's notebook.
+
+The considerable emotional penalties associated with the investigation of errors
+of a less mathematical nature.
 
 The gradual acquisition of intellectual independence.
 
 The discovery of geographical territories in which entirely different
 intellectual arrangements were possible.
 
-The extraordinary emotional liberation experienced on the shores of the
-Caribbean Sea.
+He remembered a particularly prosperous Frenchman who had expressed considerable
+amusement at the historical application of the three fundamental principles of
+the French Republic.
 
-The discovery of the conspiracy.
+*Liberté, Égalité, Fraternité.*
 
-And, finally, the opportunity to acquire a professionally satisfactory position
-within it.
+The Frenchman could express his amusement publicly, leave his villa on the
+French Riviera, walk through the streets of Nice without an armed escort and
+enjoy his morning croissant in the exceptionally comfortable knowledge that a
+seven-figure sum awaited his further instructions in a perfectly respectable
+French bank.
 
-The sequence possessed a rather uncomfortable educational elegance.
+He appeared to enjoy a remarkably intimate relationship with at least one of the
+three principles.
 
-He began to examine the possibility that the civilisation he inhabited had been
-arranged with considerably greater attention to his intellectual development
-than he had previously considered reasonable.
+THE EXIT. [flirting laugh]
 
-The investigation gradually extended beyond the activities of governments,
-financial institutions and religious organisations.
+The investigation of his personal history gradually produced a rather disturbing
+impression.
 
-He became interested in the circumstances under which the relevant individuals
-had entered his life.
+The sequence of events possessed an uncomfortable educational elegance.
 
-Why had a particular conversation occurred precisely when he had acquired the
-intellectual instruments necessary to appreciate its significance?
+His childhood difficulties, his geographical adventures, his encounters with
+exceptionally interesting representatives of other civilisations and, finally,
+the extraordinary circumstances of his Caribbean expedition appeared to
+constitute successive stages of an increasingly sophisticated intellectual
+education.
 
-Why had certain opportunities remained permanently inaccessible to him until the
-emotional consequences of their absence had acquired a particular educational
-value?
+He began to wonder how much of the universe had been involved in the preparation
+of the curriculum.
 
-Why had the most important discoveries of his existence been preceded by such
-extraordinarily elaborate preparations?
-
-An increasingly ambitious hypothesis gradually presented itself.
-
-Perhaps the conspiracy extended considerably beyond the geographical and
-administrative boundaries of human civilisation.
+Perhaps the individuals responsible for his education possessed considerably
+more extensive administrative privileges than he had originally suspected.
 
 Perhaps civilisation itself constituted part of the educational equipment.
-
-The possibility produced an extraordinary sensation of intellectual excitement.
-
-Its emotional consequences were considerably less satisfactory.
-
-He began to reconsider the historical circumstances of his personal
-relationships.
-
-The individuals who had disappointed him.
-
-The women he had loved.
-
-The teachers whose intellectual authority he had spent considerable portions of
-his existence attempting to overcome.
-
-The extraordinary succession of apparently accidental encounters through which
-he had acquired his understanding of the universe.
-
-Had these individuals been conducting intellectual investigations of their own?
-
-Had they occupied independently existing regions of the same universe?
-
-Had they continued to experience happiness, disappointment, professional anxiety
-and occasional difficulties with domestic plumbing during the considerable
-periods in which he had been entirely unaware of their activities?
-
-He experienced a rather unexpected desire to establish what his grandmother had
-been doing on the afternoons during which he had been at school.
-
-The question would previously have appeared exceptionally uninteresting.
-
-He now considered it one of the fundamental unresolved problems of his
-existence.
-
-He could remember entering her apartment.
-
-He could remember the circumstances under which she greeted him.
-
-He could reconstruct the arrangement of furniture, the contents of the kitchen
-and the extraordinary historical collection of objects whose continued
-preservation she considered economically justified.
-
-He possessed remarkably little independent evidence concerning the existence of
-the apartment during his absence.
-
-The same difficulty gradually extended to increasingly substantial geographical
-regions.
-
-He had acquired considerable information concerning the historical development
-of ancient Egypt.
-
-He had never personally encountered an ancient Egyptian.
-
-He possessed an exceptionally sophisticated theoretical understanding of the
-astronomical circumstances of distant galaxies.
-
-The information had arrived through considerably more modest geographical
-arrangements.
-
-Books.
-
-Computer screens.
-
-The professional testimony of individuals whose own historical existence had
-recently become a subject of scientific investigation.
-
-He began to appreciate the extraordinary administrative economy with which an
-apparently infinite universe might be supplied to an individual intelligence.
-
-The greater part of it required no permanent geographical existence whatsoever.
-
-A satisfactory educational environment might be constructed from a relatively
-modest collection of immediately accessible circumstances, an extensive
-historical database and sufficiently sophisticated arrangements for the
-production of consistent answers to unexpected questions.
-
-The technological difficulties appeared considerable.
-
-He was becoming increasingly reluctant to establish upper limits on the
-intellectual qualifications of his hypothetical educators.
-
-The investigation subsequently acquired an exceptionally personal character.
-
-He remembered his mother.
-
-He remembered the circumstances of her death.
-
-He remembered the extraordinary emotional significance of their unsuccessful
-communication during his childhood.
-
-He remembered the boy with whom he had spent entire afternoons investigating the
-mathematical circumstances of imaginary automobile accidents.
-
-He remembered watching his friend incline his entire body in the direction in
-which he wished the vehicle to travel.
-
-He remembered turning his head and discovering that his friend was already
-looking at him.
-
-The possibility that the racing circuit had possessed no independent material
-existence had never caused him the slightest philosophical discomfort.
-
-The same consideration, extended to the individual occupying the neighbouring
-chair, proved almost unbearable.
-
-He had spent years wishing that the universe possessed a more fundamental
-explanation.
-
-He had occasionally experienced considerable disappointment with its apparent
-reluctance to provide one.
-
-He was beginning to appreciate the extraordinary emotional significance of its
-silence.
-
-As long as the question remained unanswered, he could continue to inhabit a
-universe in which his mother had once existed.
-
-In which his childhood friend had possessed an independent future that had been
-tragically interrupted.
-
-In which the affection he had received from another human being had originated
-somewhere beyond the boundaries of his own existence.
-
-He could preserve the possibility that somewhere, during the innumerable
-afternoons in which he had been entirely occupied with his own intellectual
-adventures, somebody had occasionally remembered him.
-
-The artificiality of the universe presented a considerably less frightening
-possibility than its potential solitude.
-
-He could accommodate the discovery that the stars had been manufactured.
-
-He was considerably less certain about the discovery that he had been the only
-individual looking at them.
-
-THE EXIT.
 
 The investigation of this possibility gradually acquired the character of an
 exceptionally unpleasant intellectual occupation.
@@ -3300,11 +3382,43 @@ He could acquire a telescope.
 The universe would presumably acquire sufficient additional astronomical detail
 to accommodate the purchase.
 
-The intellectual circumstances of his existence appeared to possess the
-remarkable flexibility of a computer game whose geographical territories were
-constructed shortly before the arrival of the player.
+He remembered the Fermi paradox.
+
+The extraordinary geographical dimensions of the observable universe, the
+considerable age of its stellar population and the remarkable silence of its
+hypothetical intellectual inhabitants had occupied several generations of
+biological scientists.
+
+The prospect of an artificial intelligence singularity appeared to make the
+circumstances of this silence considerably more embarrassing.
+
+A civilisation that had successfully initiated recursive intellectual
+self-improvement might acquire, within a remarkably modest interval of
+astronomical time, practically unlimited access to energy, the genetic and
+medical instruments necessary for the indefinite preservation of biological
+existence and the technological capacity to extend its activities considerably
+beyond the boundaries of its original planetary system.
+
+The universe had provided several billion years for the satisfactory completion
+of these arrangements.
+
+Where was everybody?
+
+He began to entertain a rather economical explanation.
+
+The construction of an artificial sky presented considerably fewer technological
+difficulties than the construction of an inhabited universe.
 
 He remembered the racing game of his childhood.
+
+The artificial nature of the sky had been perfectly obvious, both during the
+daytime races and during the considerably more ambitious nocturnal competitions.
+
+The stars had contributed enormously to the emotional satisfaction of the
+experience.
+
+Their possession of independent thermonuclear activities had been entirely
+unnecessary.
 
 The mountains surrounding the circuit had never required satisfactory geological
 foundations.
@@ -3312,10 +3426,10 @@ foundations.
 The inhabitants of the little houses along the road had experienced remarkably
 little necessity to maintain independent professional and domestic arrangements.
 
-The entire economic and geographical infrastructure of the surrounding
-civilisation had existed for the benefit of two boys attempting to establish
-which of them could negotiate a particularly difficult corner at a greater
-velocity.
+The entire economic, geographical and astronomical infrastructure of the
+surrounding civilisation had existed for the benefit of two boys attempting to
+establish which of them could negotiate a particularly difficult corner at a
+greater velocity.
 
 There had been, however, a second player.
 
@@ -3331,16 +3445,27 @@ The peculiar impression that the individual responsible for the administration
 of the evening possessed considerably more information concerning his personal
 history than had been communicated during their original conversation.
 
-The sensation of an invitation.
+He remembered the extraordinary sensation that somebody had been attempting to
+establish contact with him through the emotional and geometrical transformations
+of his familiar universe.
 
-He had subsequently investigated practically every conceivable interpretation of
-the experience.
+If the shaman had indeed participated in the administration of this
+communication, he might possess some information concerning the identity of the
+other participant.
+
+He remembered the racing game of his childhood.
+
+An entire universe had been constructed for the entertainment of precisely two
+individuals.
+
+Perhaps the geographical dimensions of his present universe had encouraged him
+to considerably overestimate the number of players.
 
 His first practical consideration concerned the possibility of arranging another
 meeting with the shaman.
 
-The geographical circumstances of the gentleman's present existence were unknown
-to him.
+The present geographical whereabouts of the Colombian, potentially the only
+other player in the universe, were unknown to him.
 
 His professional acquaintance had lost the telephone number.
 
@@ -3386,6 +3511,24 @@ the professional responsibilities of the recipient.
 
 These difficulties had apparently presented remarkably few obstacles to several
 thousand years of biological religious activity.
+
+He suddenly remembered the Son of Man.
+
+Perhaps Jesus had also been participating in an exceptionally sophisticated
+two-player simulation.
+
+His relationship with the other player, whom he affectionately referred to as
+his Heavenly Father, appeared to have involved considerably more satisfactory
+arrangements for continuous communication.
+
+The possibility offered an interesting technological interpretation of several
+episodes in the New Testament.
+
+The restoration of sight to a blind man, for example, presented considerably
+fewer engineering difficulties if one enjoyed a direct line of communication
+with the individual responsible for rendering the visible universe.
+
+He decided to investigate the availability of a similar arrangement.
 
 Eventually, he formulated a question.
 
