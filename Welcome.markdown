@@ -3528,7 +3528,27 @@ The restoration of sight to a blind man, for example, presented considerably
 fewer engineering difficulties if one enjoyed a direct line of communication
 with the individual responsible for rendering the visible universe.
 
-He decided to investigate the availability of a similar arrangement.
+The administrative arrangements governing eternal life appeared to have been
+considerably more liberal in the universe inhabited by Jesus.
+
+A gentle application of the hand appeared sufficient to restore the biological
+activities of a recently deceased individual.
+
+In the exceptional circumstances of the Son of Man himself, the procedure had
+apparently been initiated by a kiss from Judas.
+
+Considerable regulatory developments had taken place in the meantime.
+
+In his own universe, access to eternal life appeared to require either
+satisfactory evidence of Jewish ancestry or a particularly comprehensive
+American health insurance policy.
+
+Even the laying on of hands had become a regulated professional activity
+requiring a licence from the United States Department of Health and Human
+Services.
+
+He wondered whether direct communication with the other player remained
+available without a medical referral.
 
 Eventually, he formulated a question.
 
