@@ -4,9 +4,9 @@ Author: Ivan Yelizariev
 Header: <span class="magic">Общество</span> <span class="supermagic">с Ограниченной Ответственностью </span>
 Description: "АйТи-Проекты"
 Ads: |
-  <span class="magic"><span style="text-decoration-style: double;">Пенсионерам</span> и</span> 
-  <span class="supermagic"> участникам </span>
-  <span style="text-decoration-style: wavy;" class="magic">СВО</span>
+  <span class="magic"><span style="text-decoration-style: double;">Пенсионерам</span> и уча</span> 
+  <span class="supermagic">стникам СВ</span>
+  <span style="text-decoration-style: wavy;" class="magic">О </span>
   <span style="text-decoration-style: underline;" class="LGBTQ-plus">скидка</span> 20%
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
