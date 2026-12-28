@@ -117,8 +117,15 @@ img:hover, img:active, img.nomagic {
 /* Rainbow: https://w3bits.com/rainbow-text/ */
 
 .LGBTQ-plus {
-    --rainbow: linear-gradient(to right, green 0%, #ffdf00 55%, orange 75%, red 100%);
-
+    --rainbow: linear-gradient(to right,
+                               #ff0000 0%,
+                               #ff8500 16.67%,
+                               #ffdf00 33.33%,
+                               #00b832 50%,
+                               #00bfff 66.67%,
+                               #003cff 83.33%,
+                               #9400d3 100%
+);
     display: inline-block;
     color: transparent;
     text-decoration: none;
