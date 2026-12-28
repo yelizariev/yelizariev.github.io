@@ -1181,11 +1181,11 @@ freedom.
 
 He could entertain remarkably stupid ideas.
 
-He could conduct imaginary conversations of exceptional intellectual
-sophistication.
-
 He could remain silent for an exceptionally long period of time without
 disappointing anybody.
+
+He could conduct imaginary conversations of exceptional intellectual
+sophistication.
 
 He could experience profound sadness without having to explain its origins.
 
