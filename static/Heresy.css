@@ -28,12 +28,6 @@ a.magic, a.supermagic {
     color: transparent;
     display: inline-block;
 }
-.LGBTQ-plus.magic {
-    background-image: linear-gradient(to right, #9e26dd 0%, green 20%, #ffdf00 55%, orange 75%, red 90%,  #fe6c03 100%);
-}
-.LGBTQ-plus.supermagic {
-    background-image: linear-gradient(to right, #fe6c03 0%, green 20%, #ffdf00 55%, orange 75%, red 90%,  #9e26dd 100%);
-}
 
 .supermagic {
     font-weight: bold;
