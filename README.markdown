@@ -7,7 +7,7 @@ Ads: |
   <span class="magic"><span style="text-decoration-style: double;">Пенсионерам</span> и</span> 
   <span class="supermagic"> участникам </span>
   <span style="text-decoration-style: wavy;" class="magic">СВО</span>
-  <span style="text-decoration-style: underline;" class="LGBTQ-plus>скидка</span> 20%
+  <span style="text-decoration-style: underline;" class="LGBTQ-plus">скидка</span> 20%
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
 ShabbatTV: https://yelizariev.github.io/Welcome.html
