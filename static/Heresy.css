@@ -107,7 +107,7 @@ canvas {
 
 /* Image border */
 img {
-	  box-shadow:5px 5px 10px #333;
+	  box-shadow:10px 10px 20px #333;
 	  transition-duration:1000ms;
 }
 
