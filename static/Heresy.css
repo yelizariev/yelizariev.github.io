@@ -72,7 +72,9 @@ canvas {
 .experience:after{
     content: "";
     background-image: url('https://yelizariev.github.io/stuff/lamourism-bg.png');
-    opacity: 0.2;
+    background-repeat: repeat;
+    background-size: 500px auto;
+    opacity: 0.8;
     top: 0;
     left: 0;
     bottom: 0;
@@ -125,7 +127,7 @@ img:hover, img:active, img.nomagic {
                                #00bfff 66.67%,
                                #003cff 83.33%,
                                #9400d3 100%
-);
+    );
     display: inline-block;
     color: transparent;
     text-decoration: none;
