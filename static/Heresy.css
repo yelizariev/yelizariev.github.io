@@ -18,6 +18,8 @@ body{
 }
 a.magic, a.supermagic {
     text-decoration: none;
+    text-decoration-color: currentColor;   /* или конкретный цвет, например #9e26dd */
+    text-underline-offset: 0.15em;
 }
 .magic {
     font-weight: bold;
