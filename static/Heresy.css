@@ -71,9 +71,7 @@ canvas {
 }
 .experience:after{
     content: "";
-    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg/2560px-Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg');
-    background-size: auto 100%;
-    background-position: center center;
+    background-image: url('https://yelizariev.github.io/stuff/lamourism-bg.png');
     opacity: 0.2;
     top: 0;
     left: 0;
