@@ -78,9 +78,6 @@
             <footer style="background-color:#1A1C24;color:#FFF;text-align:center;padding:1em;">
 {% if markdown.yaml.Header %}
                    {{ markdown.yaml.Header }}
-{% if markdown.yaml.Ads %}
-        <h1 style="text-align:center; margin-top:0;">{{ markdown.yaml.Ads }}</h1>
-{% endif %}
 
 {% else %}
                 Make our <em>secret</em> dream come<br/>
@@ -114,6 +111,11 @@
 <div class="experience" style="height:100%">
     <div class="container">
         <p style="cursor:wait; text-align:center;"><a href="{{ markdown.yaml.Copyright }}"><img src="https://yelizariev.github.io/stuff/vasya-lozhkin.png" style="height:400px;"></a></p>
+
+ {% if markdown.yaml.Ads %}
+            <h1 style="text-align:center; margin-top:0;">{{ markdown.yaml.Ads }}</h1>
+ {% endif %}
+
     </div>
 </div>
         <div class="bible" id="quran" style="z-index:0;display:none;">
