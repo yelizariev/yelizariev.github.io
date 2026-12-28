@@ -21,15 +21,21 @@ a.magic, a.supermagic {
 }
 .magic {
     font-weight: bold;
-    background: -webkit-linear-gradient(45deg, #9e26dd, #fe6c03);
+    background: linear-gradient(45deg, #9e26dd, #fe6c03);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
 }
 .supermagic {
     font-weight: bold;
-    background: -webkit-linear-gradient(45deg, #fe6c03, #9e26dd);
+    background: linear-gradient(45deg, #fe6c03, #9e26dd);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
 }
 canvas {
     display: block;
