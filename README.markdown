@@ -3,7 +3,7 @@ Title: "Любовь идёт по проводам"
 Author: Ivan Yelizariev
 Header: <span class="magic">Общество</span> <span class="supermagic">с Ограниченной Ответственностью </span>
 Description: "АйТи-Проекты"
-Ads: <span class="magic">Пенсионерам и участникам СВО</span> <span class="supermagic">скидка 20%</span>
+Ads: <span class="magic"><span style="text-decoration-style: double;">Пенсионерам</style> и участникам <span style="text-decoration-style: wavy;">СВО</span></span> <span class="supermagic"><span style="text-decoration-style: underline;">скидка</span> 20%</span>
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
 ShabbatTV: https://yelizariev.github.io/Welcome.html
