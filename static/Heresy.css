@@ -117,10 +117,37 @@ img:hover, img:active, img.nomagic {
 /* Rainbow: https://w3bits.com/rainbow-text/ */
 
 .LGBTQ-plus {
-    background-image: linear-gradient(to right, green 0%, #ffdf00 55%, orange 75%, red 100%);
-    -webkit-background-clip: text;
+    --rainbow: linear-gradient(to right, green 0%, #ffdf00 55%, orange 75%, red 100%);
+
+    display: inline-block;
     color: transparent;
+    text-decoration: none;
+    padding-bottom: 10px;
+
+    background-image:
+        var(--rainbow),
+        var(--rainbow),
+        var(--rainbow),
+        var(--rainbow);
+
+    background-clip: text, padding-box, padding-box, padding-box;
+    -webkit-background-clip: text, padding-box, padding-box, padding-box;
+
+    background-size:
+        100% 100%,
+        100% 2px,
+        100% 2px,
+        100% 2px;
+
+    background-position:
+        center,
+        left bottom 8px,
+        left bottom 4px,
+        left bottom;
+
+    background-repeat: no-repeat;
 }
+
 a.nomagic {
     text-decoration:none;
 }

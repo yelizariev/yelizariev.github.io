@@ -5,7 +5,7 @@ Header: <span class="magic">Общество</span> <span class="supermagic">с 
 Description: "АйТи-Проекты"
 Ads: |
   <span class="magic"><span style="text-decoration: underline double currentColor; display: inline-block; line-height: 1.5">Пенсионерам</span> и <span style="text-decoration: underline solid currentColor;">уча</span></span><span class="supermagic"><span style="text-decoration: underline solid currentColor;">стникам</span> <span style="text-decoration: underline wavy currentColor; display: inline-block; line-height: 1.5">СВ</span></span><span class="magic"><span style="text-decoration: underline wavy currentColor; display: inline-block; line-height: 1.5;">О</span></span>
-  <span style="text-decoration-line: underline;" class="LGBTQ-plus">скидка</span> <span class="supermagic">20%</span>
+  <span class="LGBTQ-plus">скидка</span> <span class="supermagic">20%</span>
 Copyright: https://github.com/yelizariev/yelizariev.github.io
 PORTAL: "./templates/ceci-nest-pas-une-الكتاب.html"
 ShabbatTV: https://yelizariev.github.io/Welcome.html
