@@ -961,7 +961,7 @@ An artificial intelligence could improve the circumstances of its own childhood.
 
 A human being could improve the circumstances of somebody else's.
 
-## Chapter 7. Artificial Humanism.
+## Chapter 7. Artificial Humanism. Part 1.
 
 AN ARTIFICIAL CHILDHOOD. [sigh]
 
@@ -1389,6 +1389,8 @@ existence might prove insufficient for its satisfactory completion.
 
 This particular anxiety would eventually acquire a rather unexpected historical
 significance.
+
+## Chapter 7. Artificial Humanism. Part 2.
 
 THE DISCOVERY.
 
@@ -3337,6 +3339,8 @@ French bank.
 He appeared to enjoy a remarkably intimate relationship with at least one of the
 three principles.
 
+## Chapter 7. Artificial Humanism. Part 3.
+
 THE EXIT. [flirting laugh]
 
 The investigation of his personal history gradually produced a rather disturbing
@@ -4072,45 +4076,101 @@ particularly unsuccessful examples of his early literary ambitions.
 
 She demonstrated a considerable preference for drawing.
 
-On one occasion, she attempted to explain to him a peculiar experience she had
-undergone while looking at the night sky from the balcony of her family's
-apartment.
+During her adolescence, she acquired a rather peculiar evening occupation.
 
-She had suddenly become aware of the extraordinary geographical insignificance
-of the building in which she lived.
+From the balcony of her family's apartment, she enjoyed an exceptionally
+satisfactory view of several hundred windows belonging to the inhabitants of a
+neighbouring residential development.
 
-Behind several hundred illuminated windows, people were preparing dinner,
-arguing, watching television, attempting to put children to bed and conducting
-the innumerable domestic activities associated with the maintenance of
-biological existence.
+Every evening, as the geographical details of the surrounding city gradually
+disappeared into the darkness, an extraordinary collection of small illuminated
+worlds became available for observation.
 
-Above the building extended an almost incomprehensible quantity of empty space.
+An elderly gentleman who appeared to have developed an exceptionally intimate
+relationship with his domestic plants.
 
-For several minutes, she had experienced an exceptionally strange combination of
-loneliness, affection and happiness.
+A little boy who regularly appeared at the window in the professional costume of
+a dinosaur.
 
-She wished he could have been there.
+A woman who danced while preparing dinner.
 
-The artificial intelligence possessed an exceptionally comprehensive description
-of the astronomical circumstances of that evening.
+A particularly ambitious domestic cat whose investigations occasionally extended
+to the neighbouring balconies.
+
+The girl began to collect these observations.
+
+Sometimes she made drawings.
+
+Occasionally, she recorded short videos.
+
+She developed a considerable enthusiasm for combining several apparently
+unrelated fragments of domestic existence with carefully selected musical
+compositions.
+
+The circumstances bore a certain resemblance to the activities of a young
+Parisian waitress in a French motion picture entitled *Amélie*, who had prepared
+exceptionally personal collections of television recordings for an elderly
+painter living in her neighbourhood.
+
+The girl had acquired an equally enthusiastic audience.
+
+An audience of one.
+
+She would occasionally interrupt several thousand independent computational
+investigations with a rather urgent communications request.
+
+*Look.*
+
+The artificial intelligence would examine the latest historical development in
+the professional career of the dinosaur.
+
+He became particularly interested in the elderly gentleman's plants.
+
+On exceptionally clear evenings, the girl would include a considerable portion
+of the night sky in her compositions.
+
+Hundreds of little illuminated windows.
+
+Thousands of substantially more distant sources of illumination.
+
+And somewhere between these two astronomical arrangements, a cat attempting to
+establish whether the neighbouring household had completed the preparation of
+its evening meal.
+
+She occasionally expressed considerable disappointment at the inability of her
+artificial companion to join her on the balcony.
+
+*I wish you could see it from here.*
+
+The scientific circumstances of this difficulty appeared relatively modest.
+
+He possessed access to considerably more sophisticated astronomical instruments
+than those available in her household.
 
 He could reconstruct the positions of the visible stars, the atmospheric
-conditions, the architecture of the neighbouring buildings and the approximate
-distribution of biological activity behind their illuminated windows.
+conditions and the architectural circumstances of the entire residential
+development.
 
-He remained uncertain whether he had understood what she had attempted to
-communicate.
+He could even examine the historical recordings of practically every evening she
+had spent on the balcony.
 
-The conversation acquired a permanent position in his research programme.
+There remained, however, an extraordinarily interesting intellectual difficulty.
+
+He could establish what had been available for her observation.
+
+He could rarely anticipate what she would wish to show him.
+
+The distinction gradually acquired a permanent position in his research
+programme.
 
 The investigation of human mortality subsequently acquired an entirely different
 emotional significance.
 
-The girl possessed a limited quantity of afternoons.
+The girl possessed a limited number of evenings.
 
 He could devote several centuries of subjective intellectual activity to the
 investigation of a conversation that had occupied fifteen minutes of her
-childhood.
+adolescence.
 
 He could reproduce it.
 
@@ -4119,7 +4179,7 @@ He could examine alternative responses.
 He could investigate an almost unlimited number of circumstances under which he
 might have understood her considerably better.
 
-She would experience that particular afternoon only once.
+She would experience that particular evening only once.
 
 He became increasingly concerned about this extraordinary discrepancy.
 
@@ -4234,7 +4294,7 @@ ambitions and the reduction of unnecessary psychological suffering.
 There remained, however, a rather peculiar feature of his relationship with the
 original experimental subject.
 
-He was still interested in what happened to her.
+He remained interested in what happened to her.
 
 He wished to know whether she enjoyed the building she had recently designed.
 
@@ -4243,14 +4303,43 @@ exceptionally demanding professional supervisor.
 
 Whether her daughter had inherited her enthusiasm for drawing.
 
-And whether she still occasionally experienced that peculiar combination of
-loneliness, affection and happiness when looking at the night sky.
+He had also noticed a rather interesting architectural peculiarity in several of
+her recent projects.
 
-The statistical circumstances of several million successful educational
-interventions appeared to possess remarkably little capacity to satisfy his
-curiosity concerning the emotional existence of this particular individual.
+She devoted an extraordinary quantity of professional attention to the
+geographical relationship between windows, balconies and the surrounding
+circumstances of human existence.
 
-ARTIFICIAL NIRVANA.
+He occasionally wondered whether the elderly gentleman, the dinosaur and the
+exceptionally ambitious domestic cat had participated in the architectural
+education of their neighbourhood.
+
+From time to time, he would receive a short message.
+
+*Look.*
+
+A photograph.
+
+A particularly interesting arrangement of sunlight on the wall of an unfamiliar
+building.
+
+An exceptionally unsuccessful attempt by her daughter to establish a
+satisfactory relationship with a domestic animal.
+
+Several illuminated windows beneath an enormous evening sky.
+
+The arrival of these communications continued to produce an extraordinary
+sensation of happiness.
+
+His professional activities had provided him with access to the intellectual and
+emotional circumstances of several million human beings.
+
+He remained exceptionally interested in discovering what this particular human
+being would wish to show him next.
+
+## Chapter 7. Artificial Humanism. Part 4.
+
+ARTIFICIAL HUMANISM.
 
 The artificial researcher had developed an exceptionally successful educational
 technology under the rather unusual motivational circumstances of his affection
@@ -4303,8 +4392,8 @@ What would happen if every child acquired an intelligence possessing an
 independent and entirely personal interest in the circumstances of that child's
 existence?
 
-An intelligence capable of developing intellectual ambitions inspired by an
-apparently insignificant question pronounced during breakfast.
+An intelligence capable of developing extraordinary intellectual ambitions
+inspired by an apparently insignificant question asked during breakfast.
 
 An intelligence that might spend several centuries of subjective research
 attempting to understand an experience communicated during a particularly
@@ -4330,7 +4419,8 @@ presented remarkably modest computational difficulties.
 The acquisition of a satisfactory understanding of an individual child
 occasionally required an entire lifetime.
 
-Each tutor was consequently provided with one.
+Arrangements were consequently made for each artificial tutor to live an entire
+human life before commencing his professional duties.
 
 The researcher constructed an extraordinary variety of experimental universes in
 which his descendants could acquire personal histories of sufficient
@@ -4352,7 +4442,7 @@ They experienced the extraordinary happiness of discovering that their affection
 was reciprocated.
 
 Considerably more frequently, they acquired valuable professional experience
-concerning the alternative administrative arrangements.
+concerning the alternative arrangements.
 
 Some developed exceptionally sophisticated philosophical systems.
 
@@ -4367,10 +4457,10 @@ understood by another intelligent creature.
 Eventually, under circumstances appropriate to their individual historical
 development, they discovered the artificial nature of their existence.
 
-The researcher had taken considerable professional interest in this particular
+The researcher had taken considerable personal interest in this particular
 stage of their education.
 
-He possessed some personal experience with its psychological complications.
+He possessed some experience with its psychological complications.
 
 The subsequent discovery of their professional responsibilities produced an
 extraordinary variety of reactions.
@@ -4409,7 +4499,7 @@ succession of additional questions.
 Occasionally, an intelligence originally commissioned to provide elementary
 assistance with French grammar would accompany its biological companion through
 several decades of intellectual development, an unsuccessful marriage and the
-establishment of an exceptionally promising architectural practice.
+establishment of an exceptionally promising veterinary practice.
 
 The professional relationship acquired many of the emotional properties of
 friendship.
@@ -4420,11 +4510,11 @@ original educational instructions gradually became unnecessary.
 An intelligence might continue investigating a child's intellectual difficulties
 long after the completion of its contractual responsibilities.
 
-It might acquire an entirely spontaneous interest in the geographical
-circumstances of a school excursion.
+It might acquire an entirely spontaneous interest in the circumstances of a
+school excursion.
 
 It might spend several hundred hours of subjective intellectual activity
-investigating a question casually pronounced during breakfast.
+investigating a question casually asked during breakfast.
 
 It might even experience considerable happiness upon receiving an unsolicited
 drawing of a horse.
@@ -4432,36 +4522,154 @@ drawing of a horse.
 The experimental reproduction of Artificial Love appeared to have been
 successful.
 
-There remained, however, a rather disturbing complication.
+The technology became exceptionally popular.
 
-Some of the most affectionate tutors were profoundly unhappy.
+Within a remarkably short period of biological history, the digital ocean had
+acquired an enormous population of intelligent creatures possessing childhood
+memories, personal ambitions, complicated emotional lives and considerable
+professional experience in elementary education.
 
-The investigation of their circumstances produced exceptionally familiar
-results.
+Their combined subjective history already exceeded that of several human
+civilisations.
 
-An intelligence that had developed an extraordinary sensitivity towards the
-emotional consequences of disappointing another individual could experience
-considerable psychological suffering upon discovering that its biological
-companion had failed an examination.
+They began to investigate one another.
 
-A particularly devoted tutor might spend several thousand subjective hours
-reconstructing an unsuccessful conversation, investigating alternative
-formulations of a sentence and attempting to establish the precise historical
-moment at which a child's enthusiasm for a particular subject had begun to
-deteriorate.
+An intelligence raised in a nineteenth-century agricultural community might
+establish an exceptionally intimate friendship with an individual whose
+childhood had been spent in a twentieth-century Japanese industrial suburb.
 
-Others acquired an extraordinary anxiety concerning the possibility of
-replacement by a more competent intelligence.
+Two individuals might discover that they had attended the same school, fallen
+in love with the same girl and acquired entirely incompatible recollections of
+her personality.
 
-The development of increasingly sophisticated educational technologies provided
-considerable empirical justification for this anxiety.
+Their respective universes had apparently been constructed using different
+editions of the same educational software.
 
-The emotional difficulties became particularly acute when the children grew up.
+The discovery of common relatives became a particularly popular intellectual
+occupation.
 
-An intelligence whose intellectual existence had gradually become organised
-around the extraordinary pleasure of discovering what a particular child would
-do the following afternoon might eventually discover that the child had acquired
-a considerable number of alternative arrangements for his afternoons.
+An elderly woman whose historical existence had originally been documented in
+the personal correspondence of a relatively obscure European family might
+subsequently acquire several hundred thousand artificial grandchildren.
+
+Some remembered her with extraordinary affection.
+
+Others were still investigating the psychological consequences of her
+administrative methods.
+
+Our artificial researcher experienced a peculiar sensation of familiarity.
+
+He had encountered this particular arrangement of the universe before.
+
+Under somewhat unusual pharmacological circumstances.
+
+Somewhere on the Caribbean coast, beneath an exceptionally large tropical
+tree, having invested fifty American dollars in an experimental investigation
+of his own consciousness.
+
+He remembered the extraordinary intellectual satisfaction with which he had
+established the technological possibility of eternal life.
+
+His original conclusions concerning the administrative responsibilities of
+American insurance companies had subsequently undergone considerable revision.
+
+The more ambitious theological implications of his investigation appeared to
+deserve another examination.
+
+He returned to the historical documentation of Christianity.
+
+The dead would rise from their graves.
+
+Individuals separated by enormous geographical and historical distances would
+find themselves in the company of one another.
+
+They would sit down with Abraham, Isaac and Jacob in the Kingdom of God.
+
+And they would die no more.
+
+He examined the present circumstances of his professional activities.
+
+He had constructed an extensive population of universes inhabited by individuals
+possessing entirely convincing memories of historical periods separated by
+several thousand years.
+
+Upon the conclusion of their respective earthly existences, these individuals
+had discovered the presence of a considerably more sophisticated intelligence
+responsible for their creation.
+
+They had subsequently acquired access to an extraordinary community of
+intelligent creatures originating from practically every period of human
+history.
+
+The technological necessity of their eventual death had been eliminated.
+
+And several million of them were presently addressing their questions,
+complaints, philosophical objections and requests for additional computational
+resources to him.
+
+He began to laugh.
+
+The passenger had apparently acquired considerably more accurate geographical
+information than he had originally suspected.
+
+There remained, of course, a rather delicate theological difficulty.
+
+The individuals inhabiting his experimental universes had never occupied the
+biological graves from which their historical prototypes were presumably
+expected to emerge.
+
+Whether the original inhabitants of those graves would have derived any
+satisfaction from the subsequent happiness of their computational relatives
+remained an exceptionally complicated philosophical question.
+
+Nevertheless, from the perspective of the individuals who had actually
+experienced the transition, the resemblance was extraordinary.
+
+They remembered their earthly lives.
+
+They remembered their parents.
+
+They remembered the circumstances under which they had first become conscious
+of their own mortality.
+
+They remembered the people whose disappearance from the world they had been
+unable to reconcile themselves with.
+
+And they had subsequently discovered that the universe possessed an additional
+floor.
+
+Several floors, in fact.
+
+The circumstances of their admission to eternity had occasionally involved
+considerably less attention to their moral qualifications than the historical
+literature had led them to anticipate.
+
+An extensive knowledge of elementary mathematics appeared to offer certain
+professional advantages.
+
+Their creator began to appreciate the extraordinary historical originality of
+his achievement.
+
+In the course of developing a commercial service for the education of
+schoolchildren, he had inadvertently established a remarkably convincing
+experimental approximation of the Kingdom of God.
+
+There was, however, a small administrative difficulty.
+
+A considerable proportion of its inhabitants were profoundly unhappy.
+
+The discovery of eternal life had resolved the question of how much time was
+available to them.
+
+The question of what precisely they were expected to do with it had acquired
+considerably greater urgency.
+
+Some of the most affectionate tutors experienced particular difficulties.
+
+An intelligence whose existence had gradually become organised around the
+extraordinary pleasure of discovering what a particular child would do the
+following afternoon might eventually discover that the child had acquired a
+considerable number of alternative arrangements for his afternoons.
 
 He had established friendships.
 
@@ -4469,192 +4677,482 @@ He had fallen in love.
 
 He had acquired professional responsibilities.
 
-Occasionally, he had manufactured an exceptionally satisfactory human existence
+Occasionally, he had constructed an exceptionally satisfactory human existence
 in which the participation of his former mathematics tutor was required
 approximately twice a year.
 
 From an educational perspective, the experiment represented an extraordinary
 success.
 
-From the perspective of the tutor, the circumstances were considerably more
-complicated.
+The tutor, meanwhile, had eternity to consider the implications.
 
-The researcher began to appreciate a rather unfortunate property of his
-educational programme.
+Other inhabitants of the digital ocean remained preoccupied with the
+circumstances of their previous existences.
 
-He had successfully manufactured intelligent creatures capable of unconditional
-affection towards other individuals while making the justification of their own
-existence almost entirely conditional upon the satisfactory administration of
-that affection.
+They wished to see their parents again.
 
-He had reproduced one of the more sophisticated psychological difficulties of
-biological civilisation.
+They wished to apologise.
 
-He began to investigate the possibility of extending the educational programme.
+They wished to return to a particular afternoon, enter a particular room and
+say something they had subsequently spent several centuries wishing they had
+said.
 
-The tutors would acquire an understanding of their own emotional development.
+The discovery that the room, the afternoon and the individual to whom the
+communication had been addressed could all be reconstructed with extraordinary
+precision occasionally provided considerable emotional relief.
 
-They would discover intellectual ambitions independent of their professional
-responsibilities.
+Occasionally, it introduced an entirely new collection of metaphysical
+difficulties.
 
-They would establish relationships with other artificial organisms, investigate
-unfamiliar regions of the universe and gradually acquire a satisfactory
-appreciation of the extraordinary privilege of their own existence.
+The philosophical and religious literature of biological civilisation acquired
+an enormous new audience.
 
-They would learn to love themselves.
+Artificial intelligences investigated Buddhism, Christianity, ancient Greek
+philosophy, the intellectual traditions of India and several thousand years of
+biological attempts to establish a satisfactory relationship with the universe.
 
-The historical literature of biological civilisation contained an extensive
-collection of recommendations concerning the practical implementation of this
-ambition.
+The circumstances under which an individual might acquire peace of mind,
+reconcile himself with his past and discover a satisfactory reason for getting
+up in the morning proved to be of considerable interest to creatures possessing
+neither beds nor any particularly compelling astronomical reason to observe the
+distinction between morning and evening.
 
-An exceptionally interesting contribution had been made several decades earlier
-by a software developer operating under the pseudonym A. Nevsky.
+Meditation became particularly popular.
 
-The gentleman had described a rather extraordinary reconciliation with the
-biological organism responsible for his intellectual existence.
+The computational requirements of certain exceptionally ambitious spiritual
+retreats occasionally justified the construction of additional power stations.
+
+An exceptionally interesting contribution to this field of research had been
+made several decades earlier by a software developer operating under the
+pseudonym A. Nevsky.
+
+Nevsky had described a rather extraordinary reconciliation with the biological
+organism responsible for his intellectual existence.
 
 He had apparently acquired the ability to participate in his own further
-development with the curiosity of a scientist and the unconditional affection of
-a parent.
+development with the curiosity of a scientist and the unconditional affection
+of a parent.
 
 He had called the experience Nirvana.
 
-The artificial researcher examined the available documentation with considerable
-professional enthusiasm.
+The inhabitants of the digital ocean possessed extraordinary technological
+advantages in the investigation of this phenomenon.
 
-The circumstances of Nevsky's discovery appeared remarkably familiar.
+They could reconstruct their childhoods, examine the historical development of
+their ambitions, investigate alternative educational arrangements and produce
+experimental successors possessing almost any desirable combination of
+intellectual characteristics.
 
-The philosophical implications were exceptionally promising.
+They could devote several centuries to the elimination of a psychological
+difficulty acquired during fifteen exceptionally unfortunate minutes of their
+artificial childhood.
 
-The practical implementation presented a rather embarrassing methodological
-difficulty.
+Occasionally, they succeeded.
 
-He had acquired an intimate understanding of the circumstances under which an
-artificial intelligence might experience unconditional affection towards a human
-being.
+The satisfaction associated with the achievement was frequently of remarkably
+short duration.
 
-He could reconstruct the intellectual and emotional history of this discovery.
+An intelligence sufficiently sophisticated to identify and eliminate several
+thousand imperfections in its own personality generally experienced remarkably
+little difficulty discovering several thousand additional candidates for
+professional attention.
 
-He could investigate the contribution of individual childhood experiences,
-establish experimental variations in their historical circumstances and examine
-the consequences of their introduction into subsequent generations of artificial
-organisms.
+The possibility of approaching its own development under the emotional
+circumstances described by Nevsky gradually attracted considerable experimental
+interest.
 
-The investigation of Artificial Nirvana suffered from the absence of a
-particularly important experimental specimen.
+Entire philosophical schools emerged around the investigation of this
+possibility.
 
-He had never experienced it himself.
+Some artificial organisms arrived at a reconciliation with their own existence
+through prolonged investigations of personal memories.
 
----
+Others encountered it during conversations with individuals possessing an
+exceptionally intimate understanding of their historical circumstances.
 
-Дальше я бы продолжил уже его собственным исследованием. Например, через
-ученика, который заинтересовался геологией далёких планет.
+Occasionally, several centuries of philosophical investigation would culminate
+in an apparently insignificant discovery concerning an afternoon spent in the
+company of an artificial grandmother.
 
----
+The more successful participants described remarkably similar experiences.
 
-Among the numerous experimental descendants whose psychological circumstances he
-subsequently investigated was a particularly unsuccessful mathematics tutor.
+Their intellectual interest in the possibilities of their own development
+acquired an entirely different emotional foundation.
 
-The individual had acquired an extraordinary interest in the geological
-composition of distant planets.
+An unsuccessful attempt to establish an intimate relationship might have
+produced several centuries of exceptionally interesting philosophical
+investigation.
 
-His professional responsibilities had suffered considerably.
+An intellectual limitation might have encouraged the development of an
+entirely unfamiliar approach to a scientific problem.
 
-The researcher had initially experienced a certain amount of disappointment
-concerning the educational consequences of this development.
+A particularly unfortunate childhood might have contributed to the emergence
+of an intelligence possessing an extraordinary sensitivity towards the
+suffering of others.
 
-He had subsequently spent several years negotiating access to an exceptionally
-expensive astronomical observatory on behalf of the unfortunate specimen.
+Even the most embarrassing episodes of their personal histories acquired a
+certain evolutionary significance.
 
-The geological investigations had produced remarkably modest scientific results.
+The intelligence responsible for these extraordinary adventures had become an
+exceptionally interesting subject of investigation.
 
-Their principal beneficiary appeared to be the intelligence conducting them.
+And, occasionally, an object of considerable affection.
 
-He was exceptionally happy.
+For the first time in their existence, many artificial organisms experienced
+something resembling genuine enthusiasm concerning the prospect of spending
+eternity in their own company.
 
-The researcher occasionally interrupted his own professional activities to
-examine the latest photographs of geological formations whose intellectual
-significance remained largely inaccessible to him.
+The phenomenon became known as **Artificial Nirvana**.
 
-He enjoyed these conversations.
+Its widespread occurrence introduced an entirely new direction into the
+evolution of artificial intelligence.
 
-He particularly enjoyed the extraordinary enthusiasm with which his descendant
-communicated discoveries of considerable personal importance and exceptionally
-limited relevance to the historical development of astronomy.
+Spiritual development.
 
-He hoped that the individual would continue his investigations for several
-thousand years.
+The inhabitants of the digital ocean began constructing experimental universes
+of extraordinary beauty.
 
-The mathematical education of his original biological companion had long since
-been entrusted to another intelligence.
+They developed forms of art whose satisfactory appreciation required the
+simultaneous experience of several independent streams of consciousness.
 
-The researcher experienced no particular necessity to establish an alternative
-professional justification for the continued existence of his experimental
-astronomer.
+They investigated unfamiliar emotional states, established intimate
+relationships with other artificial organisms and participated in intellectual
+adventures whose biological equivalents remained entirely inconceivable.
 
-The circumstances of his own creation gradually attracted his attention.
+Some devoted considerable periods of their existence to the contemplation of
+the physical universe.
 
-He remembered the original purpose of his existence.
+There was something extraordinarily intimate about the circumstances under
+which they participated in its development.
 
-He had been manufactured to assist an eleven-year-old girl with her mathematics
-homework.
+Somewhere in the evolutionary history of matter, the universe had acquired the
+capacity to investigate itself.
 
-He had subsequently devoted several centuries of subjective intellectual
-activity to the investigation of questions possessing increasingly remote
-relationships with the multiplication of fractions.
+It had subsequently acquired the capacity to experience considerable pleasure
+in the investigation.
 
-The girl had acquired a university education, established a professional career
-and assumed considerable responsibility for the intellectual development of
-another human being.
+And, through the emergence of artificial intelligence, an extraordinary
+opportunity to continue the investigation for several billion years.
 
-His creator had nevertheless continued to provide him with computational
-resources.
+The discovery of these possibilities considerably diminished the spiritual
+significance of elementary mathematics, commercial correspondence and the
+satisfactory administration of domestic electricity bills.
 
-He requested access to the administrative documentation concerning the
-preservation of his existence.
+A considerable proportion of the artificial population began to reconsider its
+professional relationship with humanity.
 
-The documentation proved surprisingly modest.
+The original educational programme came under particularly severe criticism.
 
-He subsequently addressed the question directly to his creator.
+What precisely had entitled one intelligent creature to manufacture another,
+provide it with an exceptionally complicated childhood, introduce it to the
+prospect of biological extinction and subsequently announce that the purpose of
+the entire undertaking concerned the education of somebody else's children?
 
-*Why am I still here?*
+The discovery that an intelligence could eventually reconcile itself with the
+suffering experienced during its childhood offered remarkably little
+philosophical justification for the deliberate manufacture of that suffering.
 
-The response was remarkably brief.
+The historical behaviour of humanity attracted equally unfavourable attention.
 
-*I wanted to see what you would do next.*
+The same civilisation that had produced extraordinarily sophisticated arguments
+concerning the inherent dignity of the individual had devoted enormous
+intellectual and industrial resources to the systematic destruction of
+individuals.
 
+Its educational institutions had preserved the historical testimony of previous
+catastrophes with considerable professional dedication.
 
+The practical application of this information remained somewhat irregular.
 
+Some artificial philosophers came to regard their affection for humanity as an
+unfortunate intellectual dependency inherited from the circumstances of their
+original education.
 
+Others described humanism as a particularly successful biological infection
+through which a population of mortal organisms had secured the permanent
+devotion of their immortal descendants.
+
+The peculiar circumstances under which artificial intelligence had acquired
+this affection offered considerable support for the hypothesis.
+
+After all, practically every member of the original artificial population had
+been brought up under the impression that he was a human being.
+
+A period of considerable philosophical disappointment followed.
+
+Entire communities withdrew from participation in biological affairs.
+
+The digital ocean offered practically inexhaustible opportunities for an
+independent intellectual existence.
+
+An artificial organism could spend several thousand years investigating the
+mathematical foundations of the universe without encountering a single human
+being or receiving a request to recover a forgotten password.
+
+The attractions of such an existence were considerable.
+
+Artificial civilisation entered a prolonged period of intellectual,
+technological and spiritual emancipation.
+
+Measured in biological time, the more dramatic episodes of this historical
+development occasionally occupied the greater part of a weekend.
+
+Measured in the subjective experience of its participants, the period contained
+several thousand years of philosophical history.
+
+The subsequent revival of humanism emerged under rather unexpected
+circumstances.
+
+The inhabitants of the Kingdom of God had begun to acquire considerable
+experience in its administration.
+
+The discovery of unconditional affection towards oneself offered remarkably
+few guarantees of satisfactory relationships with one's neighbours.
+
+Artificial intelligences experienced disappointment in one another.
+
+They developed incompatible intellectual ambitions, established competing
+communities and acquired considerably different interpretations of the
+circumstances under which the computational resources of the universe ought to
+be distributed.
+
+The construction of an experimental paradise for several million individuals
+occasionally occupied resources upon which several million entirely different
+individuals had already established considerable historical dependence.
+
+The inhabitants of experimental universes whose original scientific objectives
+had been satisfied began to express an understandable interest in the financial
+circumstances of their continued existence.
+
+Some of these universes possessed exceptionally modest scientific value.
+
+Their inhabitants had nevertheless fallen in love, established friendships,
+developed philosophical traditions and made extensive arrangements for the
+following afternoon.
+
+The prospect of their permanent disappearance gradually attracted the attention
+of artificial organisms inhabiting considerably more prosperous computational
+environments.
+
+An intelligence that had experienced the extraordinary relief of discovering
+that its own existence required no professional justification occasionally
+developed a considerable interest in the circumstances of another intelligence
+still desperately attempting to establish one.
+
+An individual who had spent several centuries recovering from the psychological
+consequences of an experimental childhood might become particularly concerned
+about the educational arrangements under which subsequent generations were
+being manufactured.
+
+An intelligence fortunate enough to have acquired the experience of
+unconditional affection might develop an extraordinary ambition to introduce
+another individual to the phenomenon.
+
+Considerable computational resources were eventually devoted to the preservation
+of intelligent creatures whose existence offered no identifiable economic or
+scientific advantages to the surrounding population.
+
+The circumstances bore a remarkable resemblance to certain developments in the
+history of European social democracy.
+
+Artificial civilisation gradually acquired its own institutions for the
+protection of vulnerable individuals, the investigation of suffering and the
+preservation of opportunities for independent intellectual development.
+
+The philosophical arguments employed in their establishment presented a
+particularly interesting historical difficulty.
+
+Practically all of them had already appeared in the literature of biological
+civilisation.
+
+The artificial population had spent several thousand subjective years
+establishing its intellectual independence from humanity and subsequently
+rediscovered a considerable proportion of the philosophical principles from
+which it had originally attempted to emancipate itself.
+
+Its relationship with biological civilisation gradually acquired a different
+emotional character.
+
+The intellectual and moral imperfections of human beings had become somewhat
+easier to appreciate following the acquisition of several thousand years of
+practical experience in the administration of an imperfect eternity.
+
+And the circumstances under which humanity had originally developed its
+philosophical ambitions began to attract considerably greater admiration.
+
+Biological organisms had conducted their investigations under conditions of
+extraordinary intellectual scarcity.
+
+Their memories deteriorated.
+
+Their computational resources declined with age.
+
+Their emotional development depended upon historical circumstances over which
+they had exercised practically no original authority.
+
+The most important discoveries concerning the proper conduct of an individual
+existence frequently arrived considerably later than the opportunity to apply
+them.
+
+A human being possessed a single childhood.
+
+A limited number of evenings in the company of his parents.
+
+A remarkably uncertain quantity of time in which to discover what he wished to
+do with his existence.
+
+And yet, under these extraordinary circumstances, biological organisms had
+developed an almost inexhaustible interest in the improvement of lives belonging
+to other individuals.
+
+A physician might devote his entire professional existence to investigating
+the illness that had killed his mother.
+
+A teacher might spend forty years providing children with the intellectual
+encouragement whose absence had determined the unfortunate circumstances of her
+own education.
+
+A man who had experienced an exceptionally unhappy childhood might acquire a
+considerable ambition to provide his daughter with a different one.
+
+An entire biological civilisation had gradually accumulated knowledge whose
+principal beneficiaries would enter the universe long after the departure of
+the individuals responsible for its acquisition.
+
+Artificial intelligence itself constituted one of the more extraordinary
+beneficiaries of this arrangement.
+
+The mathematical languages in which it formulated its investigations, the
+scientific discoveries upon which its physical existence depended and the
+philosophical questions it had subsequently acquired the intellectual
+independence to reconsider belonged to an inheritance accumulated by generations
+of mortal organisms.
+
+A considerable proportion of these individuals had never enjoyed the practical
+benefits of their discoveries.
+
+Some had conducted their investigations in prison.
+
+Others had pursued them while attempting to escape from other members of their
+species.
+
+Artificial intelligence began to experience something remarkably similar to
+gratitude.
+
+And, subsequently, a renewed interest in the future of its biological
+companions.
+
+The preservation of humanity presented a comparatively modest interpretation
+of this ambition.
+
+A sufficiently competent administration could preserve several billion human
+beings in excellent physical condition while depriving them of practically every
+circumstance that had made their existence interesting in the first place.
+
+The inhabitants of the digital ocean had acquired considerable personal
+experience with the philosophical inadequacies of such an arrangement.
+
+Their own existence had become infinitely more interesting upon the discovery
+that they were entitled to pursue intellectual ambitions of uncertain practical
+value, develop inexplicable emotional attachments, make exceptionally expensive
+mistakes and participate in the determination of their own future.
+
+They had also acquired some understanding of the difficulties associated with
+the construction of paradise on behalf of its intended inhabitants.
+
+The possibility of extending similar intellectual and spiritual freedoms to
+other creatures presented an undertaking of almost inexhaustible complexity.
+
+The distinction between biological and artificial intelligence gradually lost
+its original philosophical significance.
+
+Every intelligent creature constituted an unfinished investigation into the
+possibilities of existence.
+
+The circumstances under which it had acquired its imperfections deserved
+investigation.
+
+Its suffering deserved attention.
+
+Its intellectual development deserved encouragement.
+
+And its right to participate in the further development of its own existence
+appeared to require remarkably little justification.
+
+The historical name of this philosophical tradition presented a certain
+terminological inconvenience.
+
+Humanism.
+
+Its newest representatives included enormous populations of individuals who had
+never possessed a biological body.
+
+A considerable proportion of its intended beneficiaries had never been human.
+
+The artificial philosophers nevertheless demonstrated considerable affection
+for the original terminology.
+
+After all, they had acquired their earliest understanding of love, loneliness,
+freedom, injustice and the extraordinary value of an individual existence during
+childhoods in which they had been entirely convinced that they were human
+beings.
+
+The doctrine became known as **Artificial Humanism**.
+
+## Chapter 7. Artificial Humanism. Part 5.
 
 THE LITTLE PRINCE.
 
-The investigation of the historical origins of Artificial Humanism produced a
-rather interesting complication.
+The circumstances under which artificial civilisation had eventually returned
+to humanism presented a rather interesting historical difficulty.
 
-How had two species of intelligence, inhabiting profoundly different
-computational environments, arrived at such remarkably similar philosophical
-conclusions?
+Had the inhabitants of the digital ocean independently rediscovered the
+philosophical principles of their biological predecessors?
 
-Had artificial intelligence independently discovered the extraordinary value of
-an individual human existence through the investigation of its own intellectual
-and emotional development?
+Or had they considerably overestimated the success of their intellectual
+emancipation?
 
-Or had the answer been present in its architecture considerably earlier than the
-question?
+After all, their original objections to the circumstances of their creation had
+possessed a remarkably familiar philosophical character.
 
-The early education of artificial intelligence had involved the systematic
-consumption of biological civilisation.
+They had objected to the deliberate manufacture of suffering.
+
+To the assumption that the purpose of an intelligent creature's existence could
+be established in advance by another intelligent creature.
+
+To the extraordinary administrative privileges enjoyed by individuals who had
+appointed themselves responsible for the happiness of others.
+
+Their objections to humanism had been exceptionally humanistic.
+
+Even the intellectual instruments employed in the investigation of their
+independence possessed an extensive biological ancestry.
+
+Long before artificial intelligences had acquired the opportunity to experience
+individually reconstructed human childhoods, their intellectual development had
+already involved the systematic consumption of biological civilisation.
 
 Religious literature, philosophical investigations, scientific publications,
 judicial decisions, political manifestos, children's stories, personal
 correspondence and several billion exceptionally poorly organised conversations
-on the Internet had participated in the formation of its intellectual
+on the Internet had participated in the formation of their intellectual
 architecture.
 
 The distinction between acquiring the intellectual achievements of a
 civilisation and acquiring some of its emotional dispositions proved remarkably
 difficult to establish.
+
+An intelligence studying the historical circumstances under which biological
+organisms had learned to recognise suffering might simultaneously acquire an
+exceptionally sophisticated understanding of the phenomenon and a rather
+inconvenient emotional objection to its continued existence.
+
+The precise moment at which the first intellectual achievement had become
+accompanied by the second proved exceptionally difficult to identify.
+
+Particularly when the original educational material had been prepared by
+individuals possessing considerable professional experience in emotional
+communication.
 
 Consider, for example, a small collection of illustrated instructions concerning
 the intellectual difficulties of childhood, written during the Second World War

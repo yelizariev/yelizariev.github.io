@@ -24,11 +24,15 @@ TELEPORT:
 
 [Chapter 6. Recursive Self-Improvement.](/Book/Nevsky/06.mp3)
 
-Chapter 7. Artificial Humanism. Part 3.
-
-Chapter 7. Artificial Humanism. Part 1.
+[Chapter 7. Artificial Humanism. Part 1.](/Book/Nevsky/07.part1.mp3)
 
 Chapter 7. Artificial Humanism. Part 2.
+
+[Chapter 7. Artificial Humanism. Part 3.](/Book/Nevsky/07.part3.mp3)
+
+Chapter 7. Artificial Humanism. Part 4.
+
+Chapter 7. Artificial Humanism. Part 5.
 
 [Chapter 8. The Evolution of Civilisational Viruses.](/Book/Nevsky/08.mp3)
 
