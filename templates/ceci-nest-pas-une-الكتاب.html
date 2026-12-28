@@ -78,6 +78,10 @@
             <footer style="background-color:#1A1C24;color:#FFF;text-align:center;padding:1em;">
 {% if markdown.yaml.Header %}
                    {{ markdown.yaml.Header }}
+{% if markdown.yaml.Ads %}
+        <h1 style="text-align:center; margin-top:0;">{{ markdown.yaml.Ads }}</h1>
+{% endif %}
+
 {% else %}
                 Make our <em>secret</em> dream come<br/>
                 <span class="magic">TRUE</span> 😍
