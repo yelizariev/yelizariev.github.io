@@ -119,7 +119,7 @@ img:hover, img:active, img.nomagic {
 /* Rainbow: https://w3bits.com/rainbow-text/ */
 
 .LGBTQ-plus {
-    background-image: linear-gradient(to right, green, yellow, orange, red);
+    background-image: linear-gradient(to right, green 0%, #ffdf00 55%, orange 75%, red 100%);
     -webkit-background-clip: text;
     color: transparent;
 }
