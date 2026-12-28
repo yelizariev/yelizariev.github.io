@@ -17,7 +17,6 @@ body{
     font-family: Ubuntu, "times new roman", times, roman, serif;
 }
 a.magic, a.supermagic {
-    text-decoration-color: #9e26dd;
     text-underline-offset: 0.15em;
 }
 .magic {
