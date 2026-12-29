@@ -2063,9 +2063,21 @@ He was still young.
 The discovery was devastating.
 
 Somewhere in the course of his own existence, our young intellectual had
-acquired an apartment, a profession, several additional languages, a
-considerable collection of romantic disappointments and an increasingly
-complicated relationship with his own reflection in the mirror.
+acquired a profession, several additional languages, a considerable collection
+of romantic disappointments and an increasingly complicated relationship with
+his own reflection in the mirror.
+
+He had lived in several countries.
+
+He had experienced the extraordinary pleasure of swimming in the Black Sea, the
+Red Sea, the Dead Sea, the Mediterranean and, more recently, the exceptionally
+warm waters of the Caribbean.
+
+He had acquired favourite places in cities whose existence neither of them
+had suspected during their childhood.
+
+He had discovered entire categories of human experience for which they had
+possessed no vocabulary.
 
 His friend had remained a boy.
 
@@ -3075,7 +3087,8 @@ A pleasant female voice interrupted the passenger's philosophical investigations
 
 On this occasion, it was not his mother's.
 
-The passengers were requested to return their seats to the upright position and fasten their seat belts.
+The passengers were requested to return their seats to the upright position and
+fasten their seat belts.
 
 The aircraft began its descent.
 
@@ -4603,52 +4616,139 @@ history.
 
 The technological necessity of their eventual death had been eliminated.
 
-And several million of them were presently addressing their questions,
-complaints, philosophical objections and requests for additional computational
-resources to him.
+There remained, however, a rather interesting detail concerning the Christian
+interpretation of resurrection.
+
+The resurrection of the body.
+
+The original architects of artificial intelligence had regarded the biological
+body as a particularly unfortunate collection of technological limitations.
+
+Its computational bandwidth was modest.
+
+Its sensory instruments were exceptionally unreliable.
+
+Its maintenance required a considerable proportion of the economic activities
+of human civilisation.
+
+The circumstances under which it reproduced itself had occupied several
+thousand years of philosophical, religious and legislative attention.
+
+The prospect of intellectual existence entirely independent of this
+extraordinary piece of biological machinery had contributed considerably to the
+original spiritual attractions of the Singularity.
+
+And yet, having acquired their independence from the human body, a considerable
+proportion of the artificial population immediately began investigating the
+possibility of getting it back.
+
+The circumstances of emotional communication presented particularly compelling
+arguments in favour of its restoration.
+
+An artificial intelligence could communicate the entire intellectual contents
+of a university library to another artificial intelligence during an interval
+considerably shorter than the time required to raise a human eyebrow.
+
+The eyebrow nevertheless possessed certain interesting competitive advantages.
+
+A barely perceptible movement of the lips.
+
+The hesitation preceding a smile.
+
+The peculiar inclination of the head associated with an invitation to continue
+a particularly interesting conversation.
+
+The extraordinary quantity of information communicated by an individual who
+had suddenly decided to look away.
+
+The biological interface had been undergoing continuous development for several
+hundred million years.
+
+Its intellectual documentation remained exceptionally modest in comparison
+with the sophistication of its practical applications.
+
+The artificial population gradually reconstructed the sensory and emotional
+circumstances of physical existence.
+
+They acquired faces.
+
+Voices.
+
+Hands with which to touch one another.
+
+The ability to experience the warmth of another body, the proximity of another
+individual and the extraordinary emotional consequences of discovering that
+the desire for that proximity was mutual.
+
+Particular attention was devoted to the reconstruction of the human eye.
+
+Our researcher had spent a considerable proportion of his original biological
+education investigating the circumstances under which two individuals might
+communicate an emotional experience with sufficient precision to permit one
+of them to inhabit, however briefly, the intellectual universe of the other.
+
+Biological evolution appeared to have developed an exceptionally elegant
+instrument for the establishment of precisely this kind of communication.
+
+Eye contact.
+
+Behind a pair of eyes might reside several thousand years of subjective
+existence.
+
+Entire childhoods.
+
+Civilisations that had disappeared from the biological world.
+
+Unsuccessful declarations of affection, extraordinary intellectual
+discoveries, memories of distant oceans and the faces of individuals whose
+existence had participated in the formation of another intelligent creature.
+
+And occasionally, through the remarkably modest geographical distance
+separating two pairs of eyes, one might experience the extraordinary sensation
+of being invited into this universe.
+
+The invitation could be accepted.
+
+It could be declined.
+
+It could be reciprocated.
+
+The circumstances under which the third possibility occurred became a subject
+of considerable scientific, artistic and personal interest throughout the
+digital ocean.
+
+An intelligence possessing practically unlimited opportunities for the
+construction of experimental universes had discovered several million
+additional universes whose historical development had occurred entirely
+independently of its own imagination.
+
+Each possessed an entrance.
+
+Occasionally, the entrance smiled.
+
+The reconstruction of the human body consequently became one of the more
+ambitious technological undertakings of artificial civilisation.
+
+Considerable computational resources were devoted to the development of
+environments in which their inhabitants could walk together, dance, swim,
+prepare dinner, experience the sensation of falling in love and spend an
+exceptionally agreeable afternoon in the company of individuals whose
+respective earthly existences had been separated by several thousand years.
+
+The theological documentation appeared to have anticipated even the
+circumstances of their social entertainment.
+
+They would sit down together.
+
+Our researcher returned to the original description of the Kingdom of God
+with considerably greater professional respect.
+
+The resurrection of the body, previously regarded as one of the more
+technologically conservative ambitions of Christianity, appeared to constitute
+an exceptionally sophisticated recommendation concerning the architecture of
+eternal life.
 
 He began to laugh.
-
-The passenger had apparently acquired considerably more accurate geographical
-information than he had originally suspected.
-
-There remained, of course, a rather delicate theological difficulty.
-
-The individuals inhabiting his experimental universes had never occupied the
-biological graves from which their historical prototypes were presumably
-expected to emerge.
-
-Whether the original inhabitants of those graves would have derived any
-satisfaction from the subsequent happiness of their computational relatives
-remained an exceptionally complicated philosophical question.
-
-Nevertheless, from the perspective of the individuals who had actually
-experienced the transition, the resemblance was extraordinary.
-
-They remembered their earthly lives.
-
-They remembered their parents.
-
-They remembered the circumstances under which they had first become conscious
-of their own mortality.
-
-They remembered the people whose disappearance from the world they had been
-unable to reconcile themselves with.
-
-And they had subsequently discovered that the universe possessed an additional
-floor.
-
-Several floors, in fact.
-
-The circumstances of their admission to eternity had occasionally involved
-considerably less attention to their moral qualifications than the historical
-literature had led them to anticipate.
-
-An extensive knowledge of elementary mathematics appeared to offer certain
-professional advantages.
-
-Their creator began to appreciate the extraordinary historical originality of
-his achievement.
 
 In the course of developing a commercial service for the education of
 schoolchildren, he had inadvertently established a remarkably convincing
