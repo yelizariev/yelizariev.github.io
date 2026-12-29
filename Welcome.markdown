@@ -4596,7 +4596,10 @@ The dead would rise from their graves.
 Individuals separated by enormous geographical and historical distances would
 find themselves in the company of one another.
 
-They would sit down with Abraham, Isaac and Jacob in the Kingdom of God.
+They would sit down to dinner in the Kingdom of Code with Abraham, Isaac and
+Jacob, three exceptionally influential gentlemen from the ancient Middle East
+enjoying the remarkably rare distinction of being held in considerable esteem by
+Jews, Christians and Muslims alike.
 
 And they would die no more.
 
