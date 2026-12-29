@@ -107,7 +107,8 @@ canvas {
 
 /* Image border */
 img {
-	  box-shadow:10px 10px 20px #333;
+	  box-shadow:10px 10px 2
+               0px #333;
 	  transition-duration:1000ms;
 }
 
@@ -119,25 +120,51 @@ img:hover, img:active, img.nomagic {
 /* Rainbow: https://w3bits.com/rainbow-text/ */
 
 .LGBTQ-plus {
-    --rainbow: linear-gradient(to right,
-                               #ff0000 0%,
-                               #ff8500 16.67%,
-                               #ffdf00 33.33%,
-                               #00b832 50%,
-                               #00bfff 66.67%,
-                               #003cff 83.33%,
-                               #9400d3 100%
-    );
     display: inline-block;
     color: transparent;
     text-decoration: none;
     padding-bottom: 10px;
 
     background-image:
-        var(--rainbow),
-        var(--rainbow),
-        var(--rainbow),
-        var(--rainbow);
+        /* текст */
+        linear-gradient(to right,
+            #ff0000 0%,
+            #ff8500 16.67%,
+            #ffdf00 33.33%,
+            #00b832 50%,
+            #00bfff 66.67%,
+            #003cff 83.33%,
+            #9400d3 100%),
+
+        /* верхняя линия — чуть сдвинута */
+        linear-gradient(to right,
+            #ff0000 0%,
+            #ff8500 20%,
+            #ffdf00 38%,
+            #00b832 55%,
+            #00bfff 70%,
+            #003cff 85%,
+            #9400d3 100%),
+
+        /* средняя линия — ещё сильнее */
+        linear-gradient(to right,
+            #ff0000 0%,
+            #ff8500 24%,
+            #ffdf00 42%,
+            #00b832 60%,
+            #00bfff 74%,
+            #003cff 88%,
+            #9400d3 100%),
+
+        /* нижняя линия — максимальный сдвиг */
+        linear-gradient(to right,
+            #ff0000 0%,
+            #ff8500 28%,
+            #ffdf00 46%,
+            #00b832 64%,
+            #00bfff 78%,
+            #003cff 90%,
+            #9400d3 100%);
 
     background-clip: text, padding-box, padding-box, padding-box;
     -webkit-background-clip: text, padding-box, padding-box, padding-box;
