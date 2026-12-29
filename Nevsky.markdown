@@ -38,7 +38,7 @@ Chapter 7. Artificial Humanism. Part 5.
 
 [Chapter 9. The Virus at the Keyboard.](/Book/Nevsky/09.mp3)
 
-[Chapter 10. Observing Biological Viruses.](/Book/Nevsky/11.mp3)
+[Chapter 10. Observing Biological Viruses.](/Book/Nevsky/10.mp3)
 
 [Chapter 11. Observing Artificial Viruses.](/Book/Nevsky/11.mp3)
 
