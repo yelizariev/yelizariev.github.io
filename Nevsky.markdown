@@ -9,7 +9,7 @@ TELEPORT:
 
 <p class="intro">
     <em>On the peculiar difficulties of remaining human
-    in a posthuman civilisation.</em>
+    in a posthuman civilisation.</em>
 </p>
 
 [Chapter 1. The Age of AI Viruses.](/Book/Nevsky/01.mp3)
