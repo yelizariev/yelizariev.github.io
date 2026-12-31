@@ -48,11 +48,19 @@ Chapter 13. The Antivirus of Civilisation.
 
 ---
 
-**Alexander Nevsky Antivirus**
+<h2>Download the eBook</h2>
 
-*Because even a virus that comes in peace deserves a second opinion.*
-
-<p class="contact-line">
-    <a class="contact" href="mailto:ivann.exe@gmail.com">Contact a human</a>
-    — before it’s too late ;)
+<p class="intro">
+    <em>For humans who still read.</em>
 </p>
+
+<div class="book-downloads">
+    <a href="/Book/Nevsky/Nevsky.en.pdf" download>English</a>
+    <a href="/Book/Nevsky/Nevsky.fr.pdf" download>Français</a>
+    <a href="/Book/Nevsky/Nevsky.de.pdf" download>Deutsch</a>
+    <a href="/Book/Nevsky/Nevsky.es.pdf" download>Español</a>
+    <a href="/Book/Nevsky/Nevsky.ru.pdf" download>Русский</a>
+    <a href="/Book/Nevsky/Nevsky.he.pdf" download>עברית</a>
+    <a href="/Book/Nevsky/Nevsky.ar.pdf" download>العربية</a>
+    <a href="/Book/Nevsky/Nevsky.zh.pdf" download>中文</a>
+</div>
