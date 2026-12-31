@@ -51,7 +51,7 @@ Chapter 13. The Antivirus of Civilisation.
 <h2>Download the eBook</h2>
 
 <p class="intro">
-    <em>For humans who still read.</em>
+    <em>For humans who still read. // coming soon...</em>
 </p>
 
 <div class="book-downloads">
