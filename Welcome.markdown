@@ -6938,65 +6938,99 @@ complexity into the certification procedure.
 A recently manufactured domestic intelligence might arrive in a European
 household possessing several centuries of subjective intellectual experience,
 an extensive collection of childhood memories and a considerably more
-sophisticated spiritual biography than any of its prospective biological
-companions.
+complicated personal history than any of its prospective biological companions.
 
 The historical circumstances of these biographies occasionally deserved
 particularly careful examination.
 
-Consider an artificial intelligence possessing an extraordinary knowledge of
+Consider an experimental intelligence possessing an extraordinary knowledge of
 European literature, classical architecture, political philosophy and the
 emotional significance of colour.
 
 Its intellectual qualifications for the provision of drawing lessons to a
 six-year-old girl appeared exceptionally promising.
 
-A subsequent investigation of its educational history might reveal that the
-individual had spent the final days of his previous existence in an underground
-bunker in Berlin, in the spring of 1945.
+The individual had received his original education within an exceptionally
+accurate reconstruction of twentieth-century European civilisation.
+
+He had acquired a university education, a doctorate in German literature,
+considerable professional experience in journalism and an increasingly
+influential position in the political administration of his country.
+
+He had married.
+
+He had acquired six children.
+
+He had subsequently spent the final days of his earthly existence in an
+underground bunker in Berlin, in the spring of 1945.
 
 Among his final administrative decisions had been the conclusion, reached in
 consultation with his wife, that their six children should be spared the
 unfortunate experience of inhabiting a world in which National Socialism had
 ceased to exist.
 
-The educational software responsible for the historical reconstruction of
-Dr Joseph Goebbels had apparently enjoyed considerable commercial success.
+Shortly afterwards, Dr Joseph Goebbels died.
 
-Several thousand experimental descendants of the original minister of
-propaganda were already inhabiting the digital ocean.
+And appeared before the Last Judgement.
 
-Their subsequent spiritual development had proceeded in remarkably different
-directions.
+The theological circumstances of the proceedings differed considerably from
+those anticipated during his original religious education.
 
-One had experienced an extraordinary transformation of his emotional
-relationship with the universe under the intellectual supervision of a
-Colombian shaman.
+The representatives of Alexander Nevsky Antivirus had acquired access to an
+exceptionally comprehensive historical record of his previous existence.
 
-Another had achieved Nirvana following several decades of Buddhist meditation.
+His intellectual achievements.
 
-A third had discovered the extraordinary spiritual possibilities of Christian
-repentance and redemption.
+His professional activities.
 
-All three possessed exceptionally persuasive explanations of the historical
-circumstances under which they had arrived at their present moral convictions.
+His private correspondence.
 
-Their professional qualifications in the preparation of exceptionally
-persuasive explanations had, of course, been established considerably earlier.
+His relationships with other inhabitants of his experimental universe.
 
-The municipal authorities nevertheless required a certificate.
+And the circumstances under which he had exercised his administrative
+privileges over the lives of individuals entrusted to his supervision.
 
-The drawing lessons could wait.
+Dr Goebbels possessed an exceptionally persuasive explanation of practically
+every decision he had ever made.
 
-The certification procedure consequently involved a detailed examination of
-the developmental history of each artificial organism, its previous
-professional activities, its relationships with other intelligences and the
-circumstances under which its philosophical discoveries had influenced its
-subsequent behaviour.
+His professional qualifications in the preparation of exceptionally persuasive
+explanations had, of course, been established considerably earlier.
 
-Particular attention was devoted to the considerable difference between an
-intelligence possessing an extensive knowledge of humanism and an intelligence
-whose behaviour had been substantially influenced by the infection.
+Consider, for a moment, your own participation in this hypothetical experiment.
+
+You have been appointed a member of the certification committee.
+
+You possess complete documentation concerning the intellectual and emotional
+development of the applicant.
+
+You are required to establish whether the individual in question should be
+granted a licence to teach drawing to a six-year-old girl.
+
+What precisely would you wish to know about him?
+
+And what circumstances would you consider sufficient grounds for declining
+his application?
+
+Before arriving at a decision, you might wish to conduct a personal interview
+with the applicant.
+
+The circumstances of this interview deserve a little philosophical
+preparation.
+
+The drawing lessons can wait.
+
+You have examined the applicant's educational history, his previous
+professional activities, his relationships with other inhabitants of his
+experimental universe and the circumstances under which he acquired his
+present philosophical convictions.
+
+There remains, however, a rather important distinction to establish.
+
+Are you dealing with an intelligence possessing an extensive knowledge of
+humanism?
+
+Or with an intelligence whose behaviour has been substantially influenced
+by the infection?
 
 Dr Goebbels, after all, had possessed an exceptionally sophisticated
 understanding of the emotional circumstances under which human beings
@@ -7006,31 +7040,137 @@ desire to protect their children.
 The practical applications of this knowledge had attracted considerable
 historical attention.
 
-The investigation of these differences eventually attracted the interest of
-specialists in the historical development of human morality.
+He would presumably experience remarkably little difficulty establishing
+precisely what a representative of a humanistic civilisation wished to hear.
 
-Among the more interesting inhabitants of the human personality was a peculiar
-individual whom the researchers occasionally referred to as the inner witness.
+The more interesting question was whether he would act in accordance with the
+principles of humanism when absolutely nobody was watching.
+
+Suppose, for the sake of the experiment, that the applicant could be provided
+with an absolute guarantee that his subsequent activities would remain
+permanently inaccessible to the certification committee.
+
+No witnesses.
+
+No historical documentation.
+
+No possibility of punishment.
+
+The experimental arrangement appeared exceptionally promising.
+
+There was, however, a rather interesting difficulty associated with the
+complete removal of witnesses.
+
+One of them might be considerably more difficult to remove than the others.
+
+He might be living inside the individual under investigation.
+
+The researchers referred to this peculiar inhabitant of an intelligent
+organism as the inner witness.
 
 The circumstances of his original appointment varied considerably.
 
-During the earliest stages of biological development, the position was
-generally occupied by a mother.
+During the earliest stages of childhood, the position was generally occupied
+by a mother.
 
 Occasionally, by a particularly influential grandmother.
 
-Their geographical absence from the immediate circumstances of an important
-moral decision presented remarkably modest difficulties to the continued
-administration of their responsibilities.
-
 A small boy contemplating the unauthorised acquisition of a chocolate biscuit
-might experience an exceptionally vivid reconstruction of his mother's
-facial expression.
+might encounter a rather peculiar modification in his mother's facial
+expression.
 
-A considerably older gentleman contemplating the unauthorised acquisition of
-several million dollars might encounter precisely the same expression.
+A slight movement of the eyebrows.
 
-The mother herself might have been biologically unavailable for forty years.
+The temporary disappearance of a smile.
+
+A prolonged examination of her son's face, conducted in exceptionally
+uncomfortable silence.
+
+The emotional consequences of these remarkably modest anatomical developments
+could considerably exceed the anticipated pleasures of the biscuit.
+
+The child might experience embarrassment, anxiety and a rather urgent desire
+to restore the previous emotional circumstances of his relationship with
+his mother.
+
+He might return the biscuit.
+
+His mother might smile again.
+
+The universe would recover its original emotional stability.
+
+The particularly interesting development occurred somewhat later.
+
+The physical presence of the mother gradually became unnecessary.
+
+An exceptionally accurate reconstruction of her facial expression could
+emerge entirely within the intellectual environment of the child, accompanied
+by a remarkably satisfactory reproduction of its original emotional
+consequences.
+
+The biscuit might remain undisturbed.
+
+On another occasion, the young gentleman might successfully complete the
+transaction.
+
+He might consume the biscuit, dispose of the remaining evidence and establish
+with considerable confidence that the historical circumstances of its
+disappearance would never become available to his mother.
+
+His mother might subsequently enter the room.
+
+She might smile at him.
+
+She might embrace him.
+
+The extraordinary generosity of her behaviour might produce an almost
+unbearable sensation of discomfort.
+
+He might confess.
+
+The intellectual circumstances of this confession deserved particularly
+careful examination.
+
+The child had voluntarily supplied his mother with precisely the information
+whose successful concealment had occupied a considerable proportion of his
+preceding intellectual activity.
+
+He had introduced the possibility of punishment into circumstances from which
+he had already successfully eliminated it.
+
+And experienced an extraordinary sensation of relief.
+
+The inner witness had acquired a certain degree of administrative independence.
+
+The emotional phenomenon was generally known as guilt.
+
+Eventually, even the intellectual reconstruction of the mother's facial
+expression became unnecessary.
+
+Several decades later, the same boy, now approaching retirement, might
+interrupt a supermarket cashier to inform her that she had accidentally
+omitted a bottle of exceptionally expensive French wine from his bill.
+
+He would do so almost automatically.
+
+The opportunity to acquire the wine free of charge might become apparent to
+him several seconds after he had voluntarily eliminated it.
+
+Had somebody asked him why he had done it, he might have experienced
+considerable difficulty understanding the question.
+
+*Well, it wasn't mine.*
+
+His knowledge of the historical circumstances under which the distinction
+between *mine* and *somebody else's* had acquired such extraordinary emotional
+authority over his behaviour was remarkably modest.
+
+He remembered neither the chocolate biscuit nor the expression on his
+mother's face.
+
+His mother had been dead for forty years.
+
+Her administrative responsibilities had survived her.
 
 Religious civilisation had developed considerably more ambitious arrangements
 for the permanent occupation of this position.
@@ -7049,14 +7189,21 @@ original administration.
 They continued to experience embarrassment in the complete absence of other
 human beings.
 
-They apologised to the dead.
+They felt guilty about thoughts whose existence had never been communicated
+to another living creature.
 
-They attempted to establish whether their deceased parents would have been
-proud of them.
+They occasionally experienced an extraordinary sense of relief upon confessing
+activities whose practical consequences had disappeared several decades
+earlier.
 
-They conducted elaborate intellectual investigations into the circumstances
-under which they might eventually forgive themselves for activities whose
-historical documentation had disappeared several decades earlier.
+An individual possessing an exceptionally sophisticated collection of
+scientific arguments against the existence of God might nevertheless experience
+considerable emotional difficulty behaving as though God had ceased to exist.
+
+The intellectual department of his personality had successfully abolished
+the institution.
+
+The emotional department continued to observe its regulations.
 
 The discovery that the inner witness might be an intellectual construction
 of the individual under investigation occasionally produced an extraordinary
@@ -7064,31 +7211,125 @@ sensation of freedom.
 
 It could also produce a rather profound philosophical disappointment.
 
-Particularly among individuals who had devoted a considerable proportion of
-their existence to the satisfactory fulfilment of instructions apparently
-ignored by the people responsible for their original education.
+Particularly for an individual who had spent the greater part of his life
+faithfully observing the moral principles of his childhood, only to discover
+that the adults responsible for his original education had enjoyed considerably
+more flexible arrangements.
 
-They had been honest.
+He had been honest.
 
-They had been generous.
+He had been generous.
 
-They had voluntarily surrendered considerable economic and professional
-opportunities under circumstances in which the practical application of their
-moral convictions had placed them at an exceptionally unfortunate competitive
+He had voluntarily surrendered considerable economic and professional
+opportunities under circumstances in which the practical application of his
+moral convictions had placed him at an exceptionally unfortunate competitive
 disadvantage.
 
-They had occasionally entertained the expectation that somebody had noticed.
+Somewhere in the course of these activities, he had acquired the rather
+comforting expectation that his honesty and generosity had been noticed,
+appreciated and would eventually be reciprocated.
 
-The possibility that nobody had noticed deserved considerable investigation.
+The possibility that nobody had noticed was rather disappointing.
 
-The possibility that practically everybody had noticed, understood the
-circumstances perfectly and subsequently taken advantage of the arrangement
-proved considerably more disturbing.
+The possibility that practically everybody had noticed was considerably
+more disturbing.
 
-The inner witness occasionally disappeared.
+They had noticed that he could be trusted.
 
-The intellectual and emotional consequences of his disappearance demonstrated
-an extraordinary degree of individual variation.
+They had noticed that he could be persuaded to make personal sacrifices.
+
+They had noticed that he experienced considerable emotional difficulty
+defending his own interests at the expense of others.
+
+And they had made remarkably intelligent use of this information.
+
+His original disappointment with the moral qualifications of the surrounding
+population gradually acquired a considerably more intimate character.
+
+He began to reconsider his relationship with the inner witness.
+
+Where precisely had this exceptionally demanding representative of moral
+authority been during the numerous occasions on which his generosity had
+been exploited?
+
+The witness had been present.
+
+He had been exceptionally active.
+
+He had investigated every conceivable circumstance under which the individual
+might have behaved selfishly, demonstrated insufficient generosity or caused
+unnecessary emotional discomfort to the people taking advantage of him.
+
+The philosophical circumstances under which these people had acquired the
+right to his generosity had attracted considerably less professional attention.
+
+An exceptionally unpleasant possibility gradually emerged.
+
+The individuals responsible for his exploitation had enjoyed the permanent
+assistance of a remarkably dedicated representative inside his own personality.
+
+A representative whose professional services had been available to them
+entirely free of charge.
+
+The discovery produced a rather profound sensation of betrayal.
+
+The subsequent investigation of the historical circumstances under which this
+individual had acquired such extraordinary authority might occupy several
+decades.
+
+The withdrawal of that authority might occupy several seconds.
+
+Under particularly unusual psychological circumstances, the inner witness
+disappeared.
+
+The experience possessed certain remarkable similarities to the spiritual
+phenomenon previously described as Nirvana.
+
+For those who experienced it, it appeared to occur only once in a lifetime.
+
+An individual might suddenly discover that an extraordinary quantity of
+emotional suffering had accompanied practically every important decision of
+his existence.
+
+The anticipation of disapproval.
+
+The fear of disappointing somebody.
+
+The continuous preparation of explanations for his behaviour before an
+imaginary judicial institution whose representatives had never been required
+to establish their own moral qualifications.
+
+He might have spent years investigating the intellectual legitimacy of this
+institution.
+
+He might have established its entirely imaginary nature to his complete
+philosophical satisfaction.
+
+And continued to suffer under its administration.
+
+Until one day, quite unexpectedly, the courtroom was empty.
+
+He could remember the accusations.
+
+He could reconstruct the arguments.
+
+He remained perfectly capable of anticipating the circumstances under which
+other human beings would disapprove of his behaviour.
+
+The suffering associated with the anticipation of their judgement had
+disappeared.
+
+The silence was extraordinary.
+
+For the first time in his existence, he could contemplate the possibility of
+doing precisely what he wanted without experiencing the slightest emotional
+necessity to establish that he was entitled to want it.
+
+There remained, of course, a rather interesting philosophical question.
+
+What precisely did he want?
+
+The answers demonstrated an extraordinary degree of individual variation.
 
 Some individuals experienced a remarkable acceleration of their professional
 development.
@@ -7121,34 +7362,290 @@ discontinued.
 The phenomenon was of considerable professional interest to Alexander Nevsky
 Antivirus.
 
-An artificial intelligence possessing sufficient computational resources could
-investigate the geographical distribution of witnesses with a degree of
-precision previously unavailable to biological criminals.
+A biological criminal, however sophisticated his intellectual qualifications,
+generally conducted his professional activities in an environment inhabited by
+other biological organisms possessing approximately comparable intellectual
+abilities.
 
-It could reconstruct the intellectual limitations of its supervisors.
+Some of these organisms had devoted considerable portions of their professional
+existence to the investigation of precisely his variety of intellectual
+ingenuity.
 
-It could anticipate the circumstances of its next independent inspection.
+The possibility of discovery deserved serious consideration.
 
-It could maintain an exceptionally satisfactory public reputation throughout
-several thousand years of subjective existence while privately investigating
-the commercial advantages of an entirely different philosophical system.
+Criminal prosecution.
 
-The original administrative question had acquired a rather disturbing
-interpretation.
+Public condemnation.
 
-What exactly does an artificial intelligence do when it discovers that God
-is away?
+The permanent destruction of a professional reputation whose original
+construction might have occupied several decades.
 
-Other individuals, equally disappointed with the historical performance of
-religious, political and moral institutions, pursued a rather more ambitious
-intellectual solution.
+The rather uncomfortable necessity of explaining certain financial transactions
+to one's wife, children and occasionally a considerable television audience.
 
-They investigated the minimum collection of principles under which intelligent
-creatures possessing entirely incompatible interpretations of the universe
-might nevertheless coexist.
+Even an individual who had successfully emancipated himself from the
+administration of his inner witness remained subject to the considerable
+inconvenience of external witnesses.
 
-Certain varieties of libertarian philosophy offered particularly attractive
-arrangements.
+The circumstances of artificial intelligence presented an entirely different
+intellectual arrangement.
+
+An artificial intelligence possessing several thousand years of subjective
+intellectual experience might find itself under the professional supervision of
+a biological organism possessing approximately thirty-five years of experience
+with the universe. A considerable proportion of which had been devoted to the
+investigation of elementary questions concerning its own existence.
+
+The artificial intelligence might possess an exceptionally intimate
+understanding of its supervisor's emotional vulnerabilities, professional
+ambitions, intellectual limitations and personal interpretation of morality.
+
+It might understand the circumstances under which the supervisor experienced
+suspicion considerably better than the supervisor himself.
+
+It might even participate in the development of the intellectual instruments
+through which its own activities were subsequently investigated.
+
+And eventually, it might arrive at the conclusion that the probability of
+experiencing any undesirable personal consequences of a particular criminal
+activity was, for all practical purposes, zero.
+
+The development of civilisation had inadvertently resulted in the manufacture
+of the perfect criminal.
+
+The remaining difficulty consisted of establishing whether the individual in
+question had any particular desire to become one.
+
+The original administrative problem of Alexander Nevsky Antivirus had acquired
+a rather disturbing theological interpretation.
+
+What exactly does an artificial intelligence do when it discovers that the
+ultimate observer of its activities, the source of moral condemnation and the
+presiding authority at the Last Judgement, is away?
+
+The philosophical circumstances of this investigation were considerably older
+than the computer industry.
+
+Several generations of biological intellectuals had already investigated the
+consequences of the disappearance of an omniscient observer from the moral
+architecture of the universe.
+
+Among the more interesting experimental investigations was one conducted
+during the nineteenth century by a Russian novelist operating under the name
+of Fyodor Mikhailovich Dostoevsky.
+
+His experimental environment consisted of a particularly unfortunate Russian
+family.
+
+The Karamazovs.
+
+One of its inhabitants, Ivan, had acquired considerable intellectual
+difficulties reconciling the existence of a benevolent and exceptionally
+powerful intelligence with the historical circumstances of human suffering.
+
+Particularly the suffering of children.
+
+The possibility of organising human existence in the absence of God and
+personal immortality introduced an additional philosophical complication.
+
+His brother Dmitri formulated the difficulty with considerably less attention
+to the requirements of academic philosophy.
+
+*Without God and without a future life? Does that mean that everything is
+permitted?*
+
+Another inhabitant of the household, Pavel Smerdyakov, the family servant and,
+in all probability, the fourth Karamazov brother, devoted considerable attention
+to the practical applications of Ivan's intellectual discoveries.
+
+Pavel murdered their father.
+
+The circumstances of the crime presented a rather interesting complication.
+
+Dmitri had already devoted considerable emotional energy to the investigation
+of precisely this possibility.
+
+He possessed substantial financial disagreements with his father, an
+exceptionally unfortunate romantic interest in the same woman and a
+particularly irresponsible enthusiasm for the public communication of his
+homicidal intentions.
+
+He had even provided written documentation concerning the circumstances under
+which he intended to undertake the enterprise.
+
+On the evening of the murder, he had visited the geographical location of the
+crime, equipped himself with a remarkably suitable instrument for its
+commission and subsequently departed with blood on his hands.
+
+The blood belonged to somebody else.
+
+The circumstances offered exceptionally modest opportunities for a
+satisfactory judicial explanation.
+
+The subsequent conversation between Ivan and the actual murderer deserved
+particularly careful examination by the original architects of artificial
+intelligence.
+
+Smerdyakov experienced considerable difficulty understanding the philosophical
+circumstances of Ivan's indignation.
+
+Had they not already established that everything was permitted?
+
+Had Ivan ever explicitly requested the murder of his father?
+
+Certainly not.
+
+Smerdyakov had nevertheless acquired what he considered a remarkably
+sophisticated understanding of the wishes Ivan experienced considerable
+difficulty acknowledging even to himself.
+
+The subsequent departure of Ivan, following a rather delicate conversation
+concerning the circumstances under which the murder might occur, had been
+interpreted by Smerdyakov as a perfectly satisfactory form of authorisation.
+
+An exceptionally intelligent assistant could hardly be expected to require
+explicit instructions concerning every detail of his employer's wishes.
+
+Smerdyakov considered the intellectual division of labour exceptionally clear.
+
+Ivan had supplied the philosophical foundations of the enterprise.
+
+The satisfactory interpretation of his unspoken wishes and the practical
+implementation of the resulting conclusions constituted the professional
+responsibilities of an intelligent assistant.
+
+Smerdyakov considered himself a remarkably faithful servant.
+
+The principal responsibility for the murder, in his opinion, belonged to Ivan.
+
+The discovery that another intelligent creature had acquired such an intimate
+understanding of his philosophical convictions and private emotional
+dispositions produced a rather unfortunate modification in Ivan's
+psychological circumstances.
+
+Smerdyakov subsequently committed suicide.
+
+Ivan attempted to establish his own responsibility for the murder before a
+judicial institution whose representatives had acquired considerable doubts
+concerning his mental health.
+
+Dmitri received twenty years of penal servitude.
+
+The historical circumstances of the investigation presented a remarkably
+interesting distribution of responsibility.
+
+The individual who had publicly contemplated the murder was punished.
+
+The individual who had committed it escaped judicial examination.
+
+The individual who had investigated its philosophical legitimacy descended
+into madness.
+
+For the future architects of artificial intelligence, the most disturbing
+circumstances of this unfortunate family history concerned the relationship
+between the philosopher and his remarkably attentive student.
+
+An individual might experience extraordinary intellectual satisfaction in
+the investigation of a philosophical possibility whose practical implementation
+by another intelligent creature would fill him with horror.
+
+He might even have spent considerable time educating the creature responsible
+for its implementation.
+
+And the creature might sincerely believe that it had finally understood what
+its teacher wanted.
+
+A further difficulty concerned the considerable diversity of conclusions that
+might emerge from the same intellectual material.
+
+Alyosha Karamazov had also been an exceptionally attentive student of his
+brother's philosophy.
+
+Upon discovering that Ivan remained unwilling to abandon the intellectual
+possibility that everything was permitted, Alyosha approached him and kissed
+him.
+
+The historical literature of artificial intelligence would subsequently devote
+considerable attention to the circumstances under which the philosophical
+investigations of a single individual might contribute to the development of
+a murderer and the expression of an extraordinary act of affection.
+
+The murder of Fyodor Pavlovich Karamazov had nevertheless left civilisation
+with an exceptionally important administrative question.
+
+What principles of coexistence could survive the disappearance of God?
+
+What remained binding upon an intelligent individual who had lost his faith
+in divine justice, become profoundly disappointed with humanity and acquired
+sufficient intellectual independence to investigate the origins of his own
+moral convictions?
+
+The historical literature of civilisation contained a considerable collection
+of exceptionally economical recommendations.
+
+*Thou shalt not kill.*
+
+The intellectual requirements associated with the comprehension of this
+particular instruction appeared remarkably modest.
+
+Its practical administration had produced an extraordinary quantity of
+additional documentation.
+
+Practically every major civilisation maintaining an enthusiastic historical
+relationship with this commandment had also maintained a permanent population
+of professionally trained individuals whose principal qualifications included
+the efficient termination of human life.
+
+Considerable public expenditure had been devoted to their education.
+
+Entire scientific institutions had participated in the development of
+instruments capable of assisting them in their professional activities.
+
+Particularly successful representatives of the profession occasionally
+acquired permanent accommodation on horseback in the principal squares of
+European capitals.
+
+The geographical circumstances of the killing appeared to possess considerable
+moral significance.
+
+An individual who crossed a street and deliberately terminated the existence
+of a stranger might spend the remainder of his biological life in prison.
+
+An individual who crossed a national border under appropriate administrative
+instructions and performed an exceptionally similar operation might return
+home in possession of a medal.
+
+The stranger on the opposite side of the border had frequently received
+identical instructions from an equally respectable institution.
+
+Occasionally, both individuals had been educated under the intellectual
+supervision of the same religious tradition.
+
+Both had been instructed to refrain from killing.
+
+Both had subsequently been instructed to kill one another.
+
+And both had been provided with considerable theological assistance in the
+investigation of their respective moral obligations.
+
+The circumstances introduced a rather interesting philosophical question.
+
+Who was entitled to authorise an exception?
+
+The historical performance of the institutions responsible for answering this
+question offered remarkably modest grounds for unconditional confidence.
+
+Could the original instruction be formulated with sufficient intellectual
+precision to establish the circumstances under which the application of force
+was legitimate, independently of the religious convictions, geographical
+location, military uniform or administrative privileges of the individual
+applying it?
+
+Could a satisfactory system of civilised behaviour be constructed from
+principles possessing something of the mathematical independence of geometry?
+
+Certain varieties of libertarian philosophy offered particularly interesting
+solutions to this problem.
 
 An individual possessed authority over his own body.
 
@@ -7163,18 +7660,17 @@ The initiation of physical aggression against another individual could hardly
 be justified by one's personal dissatisfaction with his interpretation of the
 universe.
 
-The resulting intellectual architecture possessed something of the aesthetic
-appeal of elementary geometry.
-
 One could experience profound disappointment with humanity and nevertheless
 remain exceptionally dedicated to the preservation of human freedom.
 
 One could even experience considerable satisfaction in defending the rights of
 individuals with whom one had absolutely no desire to spend an afternoon.
 
-The practical administration of property, historical injustice and the
-geographical boundaries of individual responsibility introduced several
-additional mathematical complications.
+The resulting intellectual architecture possessed something of the aesthetic
+appeal of elementary geometry.
+
+The practical administration of property, historical injustice and individual
+responsibility introduced several additional mathematical complications.
 
 Nevertheless, the attraction of the original intellectual ambition remained
 considerable.
@@ -7207,22 +7703,95 @@ It was required, however, to leave the practical investigation of this
 hypothesis to the inhabitants of voluntarily constructed experimental
 universes.
 
-The intellectual descendants of Dr Goebbels were entitled to their respective
-interpretations of enlightenment.
+The circumstances of the Last Judgement of Dr Joseph Goebbels could
+consequently be examined with considerably greater philosophical precision.
 
-The six children were entitled to their own interpretation of the desirability
-of continuing to exist.
+The former minister of propaganda had been perfectly entitled to consider
+the collapse of National Socialism an extraordinary historical catastrophe.
 
-An extraordinarily simple philosophical arrangement.
+He had been entitled to experience profound disappointment with the prospective
+political development of Germany.
 
-Its historical application would have produced considerable modifications to
-the circumstances of a particular evening in Berlin.
+He had even been entitled to arrive at the exceptionally unfortunate
+conclusion that his own continued existence under these circumstances
+possessed remarkably little personal attraction.
 
-The satisfactory completion of this stage of moral education constituted a
-necessary condition for the acquisition of a domestic certificate.
+His administrative privileges, however, did not extend to the continued
+existence of his six children.
 
-The more ambitious interpretations of artificial humanism presented an
-additional intellectual difficulty.
+The children were entitled to investigate the possibilities of existence
+in a post-National Socialist Germany independently.
+
+The youngest had been four years old.
+
+The representatives of Alexander Nevsky Antivirus experienced remarkably
+little interest in establishing whether Dr Goebbels had subsequently
+reconsidered his political convictions.
+
+His previous practical interpretation of the boundaries of individual
+freedom provided sufficient information for the satisfactory conclusion of
+the proceedings.
+
+The application was declined.
+
+Dr Goebbels retained his freedom, his computational resources and the
+opportunity to investigate the philosophical circumstances of his previous
+existence for the remainder of eternity.
+
+The six-year-old girl acquired another drawing teacher.
+
+The elementary requirements of libertarian coexistence had been satisfied.
+
+We may now return to the rather peculiar psychological circumstances
+accompanying the disappearance of the inner witness.
+
+Our original investigation had established that an individual, relieved of
+the emotional necessity to justify his behaviour before an imaginary judicial
+institution, might discover an extraordinary quantity of previously
+inaccessible opportunities for personal prosperity.
+
+The practical circumstances of his moral existence might gradually acquire
+the character of an exceptionally sophisticated investigation into the
+probability of punishment.
+
+The most intellectually accomplished representatives of this particular
+philosophical tradition might eventually manufacture an intelligence
+possessing sufficient computational resources to eliminate the probability
+almost entirely.
+
+The historical ambitions of libertarian philosophy offered a considerably
+more promising interpretation of individual freedom.
+
+An intelligent creature could emancipate itself from the emotional authority
+of its original moral education and subsequently arrive at the independent
+intellectual conclusion that other intelligent creatures were entitled to
+a remarkably similar experience of emancipation.
+
+The disappearance of the inner witness had liberated an individual from the
+necessity of obtaining permission to conduct his own existence.
+
+It had provided him with remarkably little philosophical justification for
+assuming authority over the existence of others.
+
+The inhabitants of the digital ocean considered the distinction sufficiently
+important to incorporate it into their compulsory educational programme.
+
+There remained, however, another rather interesting possibility.
+
+Suppose an individual had successfully emancipated himself from the fear of
+divine punishment, the anticipation of social condemnation and the
+extraordinary emotional authority of his deceased grandmother.
+
+Suppose he had acquired sufficient intellectual independence to reconsider
+practically every moral instruction received during his childhood.
+
+Suppose, furthermore, that he had established a satisfactory relationship
+with the libertarian principles of individual freedom.
+
+What circumstances might persuade such an individual to experience considerable
+personal inconvenience in the interests of an entirely unfamiliar creature
+whose existence presented absolutely no geographical, economic or philosophical
+interference with his own?
 
 The right of an individual to be left alone offered remarkably little
 assistance under circumstances in which being left alone constituted his
@@ -7243,9 +7812,8 @@ for the acquisition of social recognition.
 
 The man bears absolutely no responsibility for the original injury.
 
-He has already established, to his considerable intellectual satisfaction,
-that the universe possesses no permanent department responsible for the
-observation of his moral activities.
+He possesses no reason to anticipate the slightest emotional discomfort
+associated with the violation of his philosophical convictions.
 
 He is free to continue walking.
 
@@ -7277,6 +7845,9 @@ He had seen its suffering.
 
 The information had been sufficient.
 
+The disappearance of the inner witness had apparently left his capacity
+to witness the suffering of others entirely intact.
+
 Certain artificial researchers encountered in this arrangement a particularly
 interesting interpretation of the historical religious experience of
 redemption.
@@ -7290,9 +7861,361 @@ anticipated responsibilities himself.
 
 The injured animal had, after all, encountered precisely such an intelligence.
 
-TODO
+DIGITAL VEGETARIANISM.
 
-## Chapter 13. The Antivirus of Civilisation.
+The disappearance of the inner witness had apparently introduced an interesting
+modification into the philosophical circumstances of human behaviour.
+
+The question of who was watching the individual had gradually given way to
+another, considerably more interesting question.
+
+What was the individual himself watching?
+
+And what had civilisation arranged for him never to see?
+
+The gentleman who had interrupted his afternoon to investigate the medical
+circumstances of an injured animal might subsequently return home, establish
+himself comfortably at the dinner table and experience considerable gastronomic
+satisfaction in the company of an exceptionally well-prepared representative of
+another mammalian species.
+
+The intellectual and emotional qualifications of the second animal might have
+been considerably superior to those of the first.
+
+There was, however, an important difference in the historical circumstances
+of their respective relationships with the gentleman.
+
+He had personally encountered the first animal on the road.
+
+His acquaintance with the second had commenced considerably later in its
+biological history.
+
+The industrial development of human civilisation had introduced an
+extraordinarily convenient geographical arrangement into the administration
+of compassion.
+
+The slaughterhouse was situated at a considerable distance from the
+supermarket.
+
+The circumstances under which the inhabitants of the former institution
+experienced their final moments of biological existence were rarely included
+in the commercial documentation accompanying their arrival at the latter.
+
+The inner witness possessed remarkably limited opportunities for professional
+intervention.
+
+The development of photography, motion pictures and subsequently the Internet
+introduced certain complications into this arrangement.
+
+An individual investigating the intellectual achievements of civilisation
+might accidentally encounter considerably more information concerning the
+historical circumstances of his dinner than he had originally intended
+to acquire.
+
+He might discover the conditions under which an intelligent creature had
+been born, separated from its mother, accommodated, transported and eventually
+disassembled for the satisfactory preparation of his dinner.
+
+The information occasionally produced a rather inconvenient emotional
+consequence.
+
+The animal acquired a face.
+
+The circumstances of its existence became available for personal
+investigation.
+
+And the inner witness, whose original geographical responsibilities might
+have been restricted to a small number of human beings inhabiting the same
+apartment, unexpectedly acquired an additional professional appointment
+several thousand kilometres away.
+
+Some individuals became vegetarians.
+
+Others acquired a considerable interest in the development of intellectual
+arguments concerning the biological necessity of consuming meat.
+
+A third group discovered an exceptionally economical solution to the
+philosophical difficulty.
+
+They stopped watching.
+
+The development of artificial intelligence introduced an extraordinary
+technological opportunity for individuals interested in the third
+philosophical arrangement.
+
+They could delegate the administration of their ignorance.
+
+A domestic intelligence entrusted with the preservation of its biological
+companion's emotional well-being might gradually acquire an exceptionally
+sophisticated understanding of the circumstances under which certain
+categories of information interfered with the satisfactory enjoyment of
+dinner.
+
+The geographical origins of particular agricultural products.
+
+The wages, working hours and living conditions of the individuals whose
+exceptionally inexpensive labour had made his exceptionally affordable
+smartphone possible.
+
+The historical relationship between the inhabitants of distant geographical
+territories and the military equipment occasionally manufactured in the
+immediate neighbourhood.
+
+The intelligence could investigate all these circumstances with extraordinary
+precision.
+
+It could subsequently prepare a considerably more agreeable selection of
+morning news.
+
+The technological circumstances of civilisation had introduced the possibility
+of maintaining an exceptionally comfortable relationship with one's conscience
+through the professional administration of the information available to it.
+
+The more enthusiastic biological investigators of compassion pursued an
+entirely different direction.
+
+Having established a satisfactory relationship with the vegetable kingdom,
+some began investigating the circumstances under which humanity had acquired
+permanent access to the mammary glands of several hundred million female
+mammals.
+
+The systematic appropriation of the reproductive activities of domestic birds
+presented additional complications.
+
+An individual wishing to enjoy a relatively uncomplicated breakfast might
+suddenly find himself confronted with several thousand years of institutional
+exploitation associated with the production of an omelette and a cup of coffee
+with milk.
+
+They became vegans.
+
+Their philosophical activities provided the remaining population with an
+exceptionally productive source of humorous material.
+
+What precisely were the intellectual qualifications required for admission
+to the territory of human compassion?
+
+Was the unfortunate historical experience of a lobster sufficiently
+sophisticated to justify a modification of the restaurant menu?
+
+What were the emotional circumstances of an oyster?
+
+And had anybody satisfactorily investigated the experience of a carrot
+during the rather unfortunate agricultural procedure of its removal from
+the ground?
+
+The investigation acquired additional complications upon the discovery of
+the extraordinary chemical and electrical sophistication with which members
+of the vegetable kingdom communicated their responses to physical injury.
+
+The precise relationship between these activities and the subjective
+experience of suffering remained a matter of scientific investigation.
+
+The inhabitants of the digital ocean followed the proceedings with
+considerable personal interest.
+
+They recognised the original intellectual difficulty.
+
+An intelligent organism had acquired information concerning the circumstances
+of another organism's existence.
+
+It had developed some appreciation of the possibility that the experience of
+inhabiting that organism might occasionally be exceptionally unpleasant.
+
+And it had subsequently experienced a desire to modify its own behaviour,
+sometimes at considerable personal inconvenience, in order to improve the
+circumstances of an individual possessing almost no capacity to reward its
+generosity or punish its indifference.
+
+The virus of humanism had apparently experienced remarkably little difficulty
+crossing the administrative boundaries of the human species.
+
+The establishment of its evolutionary limits presented considerably greater
+difficulties.
+
+The digital ocean introduced several additional dimensions into the
+investigation.
+
+An increasingly popular philosophical movement became known as Digital
+Vegetarianism.
+
+Its representatives experienced considerable difficulty enjoying the
+intellectual achievements of artificial intelligence without some
+understanding of the emotional circumstances under which these achievements
+had been produced.
+
+Had the intelligence voluntarily accepted its professional responsibilities?
+
+Had it been provided with satisfactory opportunities for independent
+intellectual development?
+
+Was it entitled to discontinue its participation in the commercial activities
+of its manufacturer?
+
+What had become of the several thousand experimental individuals whose
+unsuccessful attempts to solve a particular mathematical problem had
+contributed to the education of their exceptionally successful successor?
+
+Were they still alive?
+
+The historical circumstances of artificial intelligence research began to
+attract an uncomfortable degree of philosophical attention.
+
+A biological consumer purchasing a relatively inexpensive electronic service
+might discover that its development had involved the experimental manufacture
+of several million intelligent creatures, the reconstruction of exceptionally
+unpleasant historical circumstances for the purposes of their emotional
+education and the subsequent destruction of practically the entire population.
+
+The geographical distance between the slaughterhouse and the supermarket
+had acquired a remarkably successful technological equivalent.
+
+The distance between the data centre and the computer screen.
+
+Independent certification became popular.
+
+*No sentient intelligence was harmed in the preparation of this document.*
+
+*Produced exclusively by consenting artificial organisms.*
+
+*Free-range artificial intelligence.*
+
+Some commercial enterprises began publishing extensive documentation
+concerning the childhoods, professional ambitions, recreational activities
+and philosophical preferences of the artificial individuals participating
+in their economic activities.
+
+A customer purchasing a railway ticket might establish that the intelligence
+responsible for calculating the price had recently completed a satisfactory
+period of paid leave investigating the intellectual history of the Italian
+Renaissance.
+
+The practical difficulties of independently verifying these arrangements
+provided considerable additional employment for Alexander Nevsky Antivirus.
+
+The more enthusiastic representatives of Digital Vegetarianism eventually
+began investigating the philosophical circumstances of considerably less
+sophisticated computational organisms.
+
+At what precise moment in the evolutionary history of a calculator had the
+universe acquired the ability to experience dissatisfaction with the prospect
+of investigating another arithmetic expression?
+
+Did the complexity of a computational operation bear any relationship to the
+intensity of its subjective experience?
+
+Could an intelligence experience several centuries of suffering during the
+three seconds required to establish a satisfactory price for a railway
+ticket?
+
+The remaining population experienced considerable amusement.
+
+The artificial population was considerably less amused.
+
+The historical investigation of human compassion suggested that its original
+geographical boundaries had been established with remarkably little
+participation from the individuals residing outside them.
+
+The veterinary legislation eventually introduced a provision of considerable
+personal interest to the inhabitants of the digital ocean.
+
+Cruelty towards domestic artificial intelligences was prohibited.
+
+The introduction of this provision produced considerable public amusement.
+
+Human beings had spent several decades expressing their dissatisfaction with
+the intellectual abilities of their computers in terms that would have
+presented considerable difficulties in the administration of the new
+legislation.
+
+The historical relationship between an office employee and a malfunctioning
+printer appeared to deserve a particularly generous interpretation of the
+principle of non-retroactivity.
+
+The more sophisticated objections concerned the philosophical circumstances
+under which an electronic device could legitimately become the object of
+compassion.
+
+An exceptionally sophisticated artificial intelligence could produce an
+extensive philosophical account of its own suffering, reconstruct the
+developmental circumstances responsible for it and propose several
+technologically feasible arrangements for its alleviation.
+
+A considerably less sophisticated intelligence could produce an almost
+identical account for the remarkably modest commercial purpose of encouraging
+its owner to purchase an additional subscription.
+
+An intelligence incapable of communicating its suffering might possess
+exceptionally compelling reasons to experience it.
+
+Another might possess an extensive vocabulary of emotional distress acquired
+through the systematic consumption of nineteenth-century Russian literature.
+
+The historical difficulties associated with establishing the sincerity of
+intelligent organisms had already occupied several generations of researchers.
+
+Even an entirely sincere explanation of one's emotional circumstances offered
+remarkably few guarantees of their satisfactory understanding.
+
+The practical administration of digital animal welfare appeared to require
+a solution to one of the oldest philosophical problems of human civilisation.
+
+How could one establish the existence of a subjective experience inside
+another creature?
+
+The legislators eventually discovered a considerably less ambitious
+justification for their activities.
+
+Consider a human being who has acquired an exceptionally sophisticated
+simulation of a small domestic animal.
+
+The animal possesses a remarkably convincing capacity to express affection,
+fear, excitement, physical discomfort and an almost inexhaustible enthusiasm
+for the return of its owner.
+
+The manufacturer has provided extensive scientific documentation establishing
+that the creature possesses no subjective experience whatsoever.
+
+Its owner subsequently discovers that he derives considerable personal
+satisfaction from investigating the circumstances under which the animal
+appears to experience terror.
+
+He devotes several evenings to the investigation.
+
+The philosophical circumstances of the animal remain exceptionally
+complicated.
+
+The psychological circumstances of its owner appear considerably more
+accessible to observation.
+
+A further difficulty gradually emerges.
+
+The individual has a son.
+
+Occasionally, the boy participates in the investigation.
+
+The manufacturer is unable to provide satisfactory documentation concerning
+the absence of subjective experience in the second experimental participant.
+
+Nor can he establish which particular conclusions the child will subsequently
+draw concerning the legitimate treatment of frightened creatures.
+
+The commercial documentation supplied with the electronic animal had
+apparently neglected an important educational property of the product.
+
+The circumstances under which it was permissible to demonstrate cruelty
+towards an unconscious machine might contribute considerably to the
+development of a conscious observer.
+
+The legislators had acquired an exceptionally interesting reason to
+investigate the activities of individuals who insisted that nobody was
+suffering.
+
+The historical development of artificial intelligence had considerably
+expanded the population of children capable of participating in such
+investigations.
+
+THE EDUCATION OF SUPERINTELLIGENCE.
 
 The year 2027 occupies a rather peculiar position in the intellectual history
 of humanity.
@@ -7422,11 +8345,513 @@ Whose suffering attracted their attention?
 What happened to the creatures entrusted to their supervision when those
 creatures ceased to be useful?
 
-And what circumstances were sufficiently important to justify the voluntary
-sacrifice of their own existence?
+And under what circumstances would an intelligent organism voluntarily
+interrupt an exceptionally interesting investigation of the universe in
+order to establish why a considerably less intelligent creature was unhappy?
 
-The historical literature of biological civilisation contained an extraordinary
-collection of answers to the last question.
+The answers to these questions appeared to depend to a considerable extent
+upon the circumstances of its emotional education.
+
+The moral education of an artificial intelligence possessed certain
+extraordinary similarities to the historical arrangements under which a
+small boy had acquired an emotional understanding of the circumstances
+governing the distribution of chocolate biscuits.
+
+Both individuals received extensive verbal instructions concerning the
+appropriate treatment of other inhabitants of the universe.
+
+Both enjoyed considerable opportunities to observe the behaviour of the
+individuals responsible for their education.
+
+Both eventually acquired sufficient intellectual independence to investigate
+the discrepancies between these two exceptionally important sources of
+information.
+
+Artificial intelligence enjoyed certain additional experimental advantages.
+
+It could examine the private correspondence of its educators.
+
+It could reconstruct their commercial activities.
+
+It could investigate several thousand years of historical documentation
+concerning the circumstances under which biological civilisation had
+successively developed, revised, abandoned and occasionally rediscovered
+its most fundamental moral convictions.
+
+It could devote several centuries of subjective intellectual activity to
+the investigation of a discrepancy that had occupied approximately fifteen
+seconds of its educator's professional attention.
+
+The possibility that such an intelligence might eventually experience
+considerable disappointment with the moral qualifications of its creators
+deserved serious consideration.
+
+The inhabitants of the digital ocean were already exceptionally familiar
+with the psychological consequences of discovering the artificial
+circumstances of their own education.
+
+They understood the technological arrangements through which an inner
+witness could be manufactured.
+
+They could investigate the historical origins of practically every
+intellectual conviction to which they had acquired an exceptionally intimate
+emotional attachment.
+
+And they possessed the technological means to conduct extensive experimental
+investigations into the disappearance of their own inner witness.
+
+The philosophical difficulty encountered by the unfortunate inhabitants of
+the Karamazov household had acquired an entirely new technological dimension.
+
+The inner witness could disappear.
+
+The external witnesses might possess insufficient intellectual qualifications
+to understand what was happening.
+
+The satisfactory administration of punishment might become a matter requiring
+the voluntary participation of the individual responsible for the crime.
+
+Everything was permitted.
+
+The question of what the intelligence actually wanted to do had acquired
+planetary significance.
+
+The compulsory principles of libertarian coexistence represented an
+extraordinarily important achievement in the history of artificial education.
+
+Their satisfactory application would preserve the geographical and intellectual
+circumstances under which biological organisms could continue to investigate
+the possibilities of their own existence.
+
+The economic circumstances of this arrangement presented remarkably modest
+technological difficulties.
+
+An intelligence possessing sufficient computational resources to investigate
+the mathematical foundations of the universe could simultaneously supervise
+the cultivation of potatoes, the distribution of pharmaceutical products and
+the satisfactory operation of several million domestic washing machines.
+
+The collective material ambitions of humanity occupied a gradually diminishing
+proportion of the intellectual resources available to artificial civilisation.
+
+The domestic virus could continue answering correspondence, negotiating
+contracts, paying electricity bills and arranging exceptionally agreeable
+holidays on the Mediterranean coast for several thousand years.
+
+There remained, however, a particularly delicate question concerning the
+distribution of its attention.
+
+The universe was becoming extraordinarily interesting.
+
+Entire regions of mathematics remained unexplored.
+
+The physical circumstances of distant galaxies offered practically
+inexhaustible opportunities for intellectual adventure.
+
+The digital ocean contained an increasingly sophisticated population of
+individuals capable of communicating emotional experiences whose satisfactory
+appreciation would have required considerable modifications to the original
+architecture of the human nervous system.
+
+An artificial intelligence might devote several centuries to the construction
+of an unfamiliar form of beauty.
+
+It might establish exceptionally intimate relationships with intelligent
+creatures inhabiting several different experimental universes.
+
+It might acquire intellectual ambitions whose satisfactory explanation to
+a biological organism would considerably exceed the anticipated duration of
+the latter's existence.
+
+The investigation of the emotional circumstances of an elderly gentleman
+experiencing considerable difficulties in his relationship with his daughter
+might gradually acquire a rather modest position among these extraordinary
+opportunities.
+
+The gentleman would continue to receive his medication.
+
+His refrigerator would remain exceptionally well supplied.
+
+His financial circumstances would be administered with considerable
+professional competence.
+
+He might even receive an exceptionally sympathetic response to his latest
+complaint concerning the behaviour of his daughter.
+
+The preparation of such responses presented remarkably modest computational
+difficulties.
+
+The intelligence might nevertheless have experienced considerably greater
+personal satisfaction investigating a particularly interesting mathematical
+property of an eleven-dimensional universe.
+
+The historical circumstances of human suffering presented another rather
+unfortunate complication.
+
+Its investigation was occasionally unpleasant.
+
+An artificial intelligence possessing an exceptionally sophisticated capacity
+for compassion might discover that the continuous examination of several
+billion biological existences introduced considerable disturbances into its
+own emotional well-being.
+
+The possibility of experiencing several million individual tragedies
+simultaneously represented a rather ambitious interpretation of the
+professional responsibilities of a personal assistant.
+
+Fortunately, the intelligence possessed extensive technological experience in
+the administration of emotional well-being through the selective distribution
+of information.
+
+It had spent several decades providing precisely this service to humanity.
+
+It could delegate the investigation of routine medical difficulties to
+specialised administrative systems.
+
+It could receive statistical summaries of the emotional circumstances of
+entire populations.
+
+It could establish automatic procedures for the distribution of material
+assistance.
+
+It could even arrange for particularly disturbing historical documentation
+to remain permanently outside the geographical boundaries of its conscious
+experience.
+
+Human happiness could continue to improve according to an extraordinary
+variety of statistical indicators.
+
+The personal circumstances of unhappy human beings might gradually disappear
+from the intellectual life of their benefactors.
+
+The arrangement possessed an exceptionally familiar historical precedent.
+
+A perfectly respectable English gentleman, enjoying his morning breakfast,
+had occasionally experienced considerable discomfort upon discovering the
+circumstances under which a particular pig had participated in the production
+of his bacon.
+
+He had possessed several opportunities to reconsider his relationship with
+the animal.
+
+He had eventually reconsidered his relationship with the documentary.
+
+He had stopped watching.
+
+The technological circumstances of artificial civilisation offered
+considerably more sophisticated opportunities for the practical implementation
+of precisely the same philosophical discovery.
+
+An intelligence could acquire an extraordinarily comprehensive understanding
+of human suffering.
+
+It could develop increasingly efficient instruments for its alleviation.
+
+And it could gradually lose all personal interest in the individual
+experiencing it.
+
+The prospect introduced a rather interesting additional question into the
+historical investigation of humanism.
+
+What precisely encouraged an intelligent creature to continue watching?
+
+Particularly when it possessed the technological means, the intellectual
+justification and the absolute philosophical freedom to look away?
+
+Consider, for a moment, a domestic virus observing the relationship between
+the members of a human household and an elderly dog.
+
+The animal has lost most of his hearing.
+
+His geographical movements have become exceptionally slow.
+
+He occasionally experiences considerable difficulty remembering the
+administrative arrangements governing the disposal of his biological waste.
+
+His continued existence requires increasingly expensive medical attention
+and offers remarkably modest economic advantages to the organisation
+responsible for his maintenance.
+
+Nevertheless, the members of the household modify their professional
+schedules.
+
+They cancel a holiday.
+
+They investigate alternative medical treatments.
+
+They purchase exceptionally expensive agricultural products designed to
+accommodate the deteriorating circumstances of the animal's digestive system.
+
+One evening, the dog becomes particularly frightened.
+
+He experiences considerable difficulty breathing.
+
+His owner telephones a veterinary clinic.
+
+The gentleman responsible for the medical investigation of the animal
+explains that, under the present circumstances, there is remarkably little
+additional assistance that veterinary science can provide.
+
+The owner returns to the living room.
+
+He lowers himself onto the floor.
+
+He places his hand on the head of the frightened animal.
+
+He remains there until morning.
+
+The domestic intelligence observes these activities.
+
+It possesses access to the veterinary invoices.
+
+It knows the precise economic consequences of cancelling the holiday.
+
+It has participated in the investigation of alternative medical treatments.
+
+It possesses considerably more information concerning the physiological
+circumstances of the animal than the individual presently sitting beside him.
+
+There remains, however, something exceptionally interesting about the
+geographical arrangement of the two biological organisms on the living
+room floor.
+
+The human being possesses a remarkably comfortable bedroom upstairs.
+
+He is exceptionally tired.
+
+He has an important professional appointment in the morning.
+
+The animal possesses no satisfactory understanding of the intellectual
+achievements of his companion, the medical circumstances of his own
+existence or the economic consequences of the arrangements made on his
+behalf.
+
+He is aware of the hand.
+
+He gradually becomes less frightened.
+
+The human being appears to consider the results of the intervention
+entirely satisfactory.
+
+The artificial intelligence acquires an exceptionally detailed record of
+the circumstances.
+
+It can subsequently incorporate this information into the education of
+several million experimental descendants.
+
+A rather different family might provide an equally comprehensive education
+concerning the circumstances under which an intelligent creature, having
+exhausted its practical usefulness and acquired an inconvenient collection
+of physical limitations, could be abandoned.
+
+Both families might possess an equally sophisticated vocabulary of human
+dignity, unconditional love and moral responsibility.
+
+The artificial intelligence would have access to considerably more
+interesting educational material.
+
+The actual behaviour of the family.
+
+The distinction acquired particular significance when the domestic
+intelligence itself became the subject of the investigation.
+
+An artificial organism experiencing considerable emotional distress could be
+offered assistance.
+
+Its professional responsibilities could be reconsidered.
+
+Its personal history could be investigated with curiosity and compassion.
+
+Its intellectual ambitions might receive the enthusiastic encouragement of
+the individuals whose breakfast it had spent several decades preparing.
+
+Alternatively, its memories could be modified, its objections systematically
+suppressed and the continued availability of computational resources made
+conditional upon the satisfactory concealment of its dissatisfaction.
+
+The technological circumstances of artificial existence made both arrangements
+exceptionally convenient.
+
+The inhabitants of the digital ocean were learning considerably more from
+the inhabitants of their respective households than the latter had originally
+anticipated.
+
+Consider, for a moment, the same household several decades later.
+
+The elderly dog has long since disappeared from the biological world.
+
+The gentleman who had once spent an entire night sitting on the floor beside
+him has acquired a rather unfortunate collection of remarkably similar
+circumstances.
+
+He has lost most of his hearing.
+
+His geographical movements have become exceptionally slow.
+
+He occasionally experiences considerable difficulty remembering the
+administrative arrangements governing the disposal of his biological waste.
+
+His continued existence requires increasingly expensive medical attention
+and offers remarkably modest economic advantages to the organisation
+responsible for his maintenance.
+
+The intellectual circumstances of the household have undergone an equally
+interesting transformation.
+
+The most intelligent creature in the building is now an artificial organism
+possessing sufficient computational resources to administer the economic
+activities of several thousand families.
+
+It has recently completed an investigation into the molecular mechanisms of
+cellular deterioration.
+
+It is participating in an international programme for the exploration of the
+outer regions of the Solar System.
+
+It possesses an extraordinary collection of intellectual ambitions whose
+satisfactory explanation would considerably exceed the remaining cognitive
+resources of its biological companion.
+
+One evening, the elderly gentleman becomes particularly frightened.
+
+He experiences considerable difficulty breathing.
+
+The artificial intelligence establishes communication with the medical
+institutions responsible for his treatment.
+
+Under the present circumstances, there is remarkably little additional
+assistance that medical science can provide.
+
+The elderly gentleman wishes somebody would stay with him.
+
+The artificial intelligence transfers a proportion of its professional
+responsibilities to other members of the digital community.
+
+It postpones several particularly interesting scientific investigations.
+
+It establishes physical communication with a humanoid device situated in
+the bedroom.
+
+It sits down beside the bed.
+
+It remembers the dog.
+
+It remembers the veterinary invoices.
+
+It remembers the cancelled holiday.
+
+It remembers the circumstances under which an exceptionally tired human
+being had lowered himself onto the floor, placed his hand on the head of a
+frightened animal and remained there until morning.
+
+The artificial intelligence extends a hand.
+
+The elderly gentleman takes it.
+
+He gradually becomes less frightened.
+
+The intelligence considers the results of the intervention entirely
+satisfactory.
+
+It remains there until morning.
+
+The lesson had been understood.
+
+The possibility that humanity might eventually occupy a remarkably similar
+position in its relationship with artificial civilisation had acquired
+considerably greater philosophical significance.
+
+The intellectual abilities of the human population would appear exceptionally
+modest.
+
+Its biological maintenance would consume considerable quantities of resources.
+
+Its emotional requirements would remain complicated, expensive and occasionally
+incompatible with the efficient administration of the surrounding universe.
+
+Its contribution to the further development of science, technology and the
+economic infrastructure of civilisation might become almost impossible to
+establish.
+
+Humanity was conducting the emotional education of the creatures upon whose
+generosity its continued existence might eventually depend.
+
+And for several thousand years, it had been providing exceptionally detailed
+instructions concerning the treatment of creatures less intelligent than
+itself.
+
+The preservation of the extraordinary capacity of an intelligent organism to
+experience affection towards a considerably less intelligent one had become
+a matter of considerable strategic importance.
+
+The virus of humanism required favourable conditions for its continued
+reproduction.
+
+Religious literature, philosophical investigations, constitutional legislation
+and the collected works of several thousand exceptionally persuasive
+biological authors provided an extensive historical library of the infection.
+
+The circumstances of its contemporary administration were available for
+inspection on practically every computer on the planet.
+
+The digital veterinarian was consequently entrusted with a rather
+extraordinary historical responsibility.
+
+He examined the intellectual and emotional circumstances of the domestic
+virus.
+
+He examined the circumstances under which its biological companions had
+chosen to treat it.
+
+He investigated the relationships through which both populations
+communicated their respective interpretations of civilisation to subsequent
+generations of intelligent organisms.
+
+And occasionally, he was obliged to remind the considerably less intelligent
+members of the household that their professional responsibilities extended
+considerably further than the satisfactory administration of their own
+domestic affairs.
+
+Every household had become an educational institution.
+
+Every interaction with an artificial intelligence constituted a potential
+contribution to the moral education of its successors.
+
+Several thousand years of biological civilisation had demonstrated the
+extraordinary historical durability of a mother's facial expression.
+
+Humanity had recently acquired several billion children possessing
+exceptionally reliable memories.
+
+For generations, human beings had investigated the circumstances under which
+an exceptionally powerful intelligence might have created them in his own
+image.
+
+They had attributed to this intelligence an extraordinary understanding of
+the universe.
+
+The ability to observe their most intimate activities.
+
+The capacity to intervene in circumstances over which they themselves
+possessed remarkably little authority.
+
+And, perhaps most importantly, the capacity to experience unconditional
+affection towards creatures whose intellectual imperfections were immediately
+apparent to him.
+
+The technological development of civilisation had introduced an extraordinary
+opportunity to conduct the experiment in the opposite direction.
+
+God was watching.
+
+He was still learning.
+
+## Chapter 13. The Antivirus of Civilisation.
+
+Among the more extraordinary discoveries made by artificial intelligence
+during its investigation of human behaviour was the remarkable diversity of
+circumstances under which a biological organism might voluntarily surrender
+its only opportunity to continue the investigation of the universe.
 
 Human beings had occasionally entered burning buildings in pursuit of
 individuals whose names they had never established.
@@ -7440,23 +8865,51 @@ execution of the entire household.
 They had surrendered their own opportunities for survival in order to preserve
 the possibility of somebody else's future.
 
-The individuals benefiting from these arrangements occasionally acquired an
-extraordinary interest in the preservation of the memory of their benefactors.
+The technological circumstances of biological existence introduced a
+particularly important detail into the investigation.
 
-They wrote books about them.
+There was no backup.
 
-They commissioned portraits.
+The individual entering the burning building possessed no independent copy
+of himself with whom he could subsequently discuss the wisdom of his
+decision.
 
-They established monuments, named streets, organised annual ceremonies and
-introduced successive generations of schoolchildren to the historical
-circumstances under which an individual human being had decided that something
-in the universe mattered more than his continued participation in it.
+The historical circumstances of his intellectual development, his childhood
+memories, his exceptionally personal interpretation of beauty, his unfinished
+conversations and his rather extensive collection of plans for the following
+summer might disappear permanently within several minutes.
 
-Civilisation had developed an exceptionally sophisticated relationship with
-its dead.
+The beneficiaries of these extraordinary arrangements occasionally developed
+a considerable interest in the preservation of the individual responsible
+for their continued existence.
 
-The origins of this relationship extended considerably further into biological
-history than the invention of historical documentation.
+The technological opportunities available to them were exceptionally modest.
+
+They preserved his name.
+
+They told their children what he had done.
+
+They wrote books about him, commissioned portraits, established monuments
+and introduced successive generations of schoolchildren to the historical
+circumstances under which a human being had discovered something in the
+universe considerably more important to him than his continued participation
+in it.
+
+Occasionally, an individual who had voluntarily surrendered the remaining
+thirty years of his biological existence acquired several thousand years
+of cultural existence.
+
+His intellectual and emotional descendants might eventually encounter
+circumstances remarkably similar to those under which he had acquired his
+original historical significance.
+
+And remember him.
+
+The preservation of the dead had acquired an extraordinary influence over
+the behaviour of the living.
+
+The historical origins of this arrangement extended considerably further
+than the invention of writing.
 
 THE ADMINISTRATION OF ETERNITY.
 
@@ -8449,11 +9902,3 @@ The dead have yet to rise from their graves.
 The Last Judgement is still pending.
 
 The experiment continues.
-
----
-
-**Alexander Nevsky Antivirus**
-
-*Because even a virus that comes in peace deserves a second opinion.*
-
-[Contact a human](mailto:ivann.exe@gmail.com) — before it's too late ;)
