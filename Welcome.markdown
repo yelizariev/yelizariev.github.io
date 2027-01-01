@@ -7822,8 +7822,374 @@ The murderer would remain in the criminal archives.
 
 His victims would inhabit the cemetery.
 
-Humanity had discovered a rather important distinction between the preservation
-of historical information and the reproduction of an intelligent virus.
+The Norwegian experiment in the administration of humanism had nevertheless
+enjoyed a rather fortunate historical advantage.
+
+The individual responsible for the murders had experienced considerable
+difficulty establishing a satisfactory professional relationship with the
+surrounding population.
+
+The overwhelming majority of his contemporaries considered his interpretation
+of European civilisation exceptionally undesirable.
+
+Other geographical regions of the planet presented considerably more
+complicated circumstances.
+
+Entire communities had developed intellectual, religious and educational
+environments in which the deliberate destruction of civilian life could
+constitute an extraordinary personal achievement.
+
+An individual might acquire considerable social prestige through the murder of
+complete strangers.
+
+His parents might receive congratulations.
+
+His photograph might appear on the walls of educational institutions.
+
+His family might acquire permanent financial assistance.
+
+His childhood might become the subject of educational literature designed for
+the intellectual development of subsequent generations.
+
+The circumstances under which an ordinary biological organism could acquire
+these extraordinary reproductive privileges deserved particularly careful
+virological investigation.
+
+On the morning of the seventh of October, 2023, several thousand individuals
+participating in an assault led by Hamas breached the geographical barrier
+separating the Gaza Strip from Israel.
+
+They entered residential communities.
+
+They entered private homes.
+
+They murdered families, attacked a music festival and transported surviving
+inhabitants of the biological world into captivity.
+
+The subsequent investigation by the International Criminal Court established
+reasonable grounds to believe that crimes committed in connection with the
+attack included murder, extermination, torture, hostage-taking, rape and other
+forms of sexual violence.
+
+The historical documentation of these activities possessed a particularly
+interesting technological property.
+
+A considerable proportion of it had been produced by the perpetrators
+themselves.
+
+They carried cameras.
+
+They recorded their professional activities.
+
+They transmitted photographs and video recordings through the communication
+infrastructure of an exceptionally sophisticated technological civilisation.
+
+Some of the material was published on social media.
+
+One of the participants established telephone communication with his family
+using the telephone of a woman he claimed to have murdered.
+
+The recording was subsequently released by the Israeli authorities.
+
+His voice possessed the extraordinary emotional intensity of a young man
+attempting to communicate an exceptionally important personal achievement to
+his parents.
+
+*Ashara!*
+
+Ten.
+
+He had killed ten Jews with his own hands.
+
+He wanted his father to open WhatsApp.
+
+He wanted his parents to see what he had done.
+
+He wanted them to share his happiness.
+
+At one point, a member of his family suggested that he return home.
+
+The young man appeared surprised by the proposal.
+
+*What do you mean, come back?*
+
+*There is no coming back.*
+
+*It's either martyrdom or victory.*
+
+The investigation of emotional communication had occupied a considerable
+proportion of the intellectual history of artificial civilisation.
+
+The circumstances of this particular communication presented remarkably few
+technical difficulties.
+
+The excitement.
+
+The anticipation of parental approval.
+
+The extraordinary desire to share an experience with the individuals whose
+affection had participated in the formation of his personality.
+
+The little boy had discovered something exceptionally interesting.
+
+He wished to show his mother.
+
+The biological machinery of affection appeared to be functioning perfectly.
+
+The circumstances under which civilisation had instructed him to experience
+happiness deserved rather more attention.
+
+His voice would be preserved.
+
+It would remain available to criminal investigators, historians, psychologists
+and future generations of researchers concerned with the circumstances under
+which human beings acquired an enthusiasm for the destruction of other human
+beings.
+
+It would never be reproduced in the digital cemetery as the triumphant voice
+of a young man whose professional achievements deserved the admiration of
+children.
+
+There would be no eternal monument to his interpretation of martyrdom.
+
+That particular voice would never be invited to participate in the emotional
+education of the inhabitants of the Kingdom of Code.
+
+The practical implementation of this ambition presented considerable
+geographical difficulties.
+
+The historical investigation of violent extremism had frequently revealed
+particularly favourable circumstances for its reproduction in regions
+experiencing prolonged economic deprivation, political instability,
+institutional humiliation and exceptionally limited opportunities for
+satisfactory individual development.
+
+The intellectual ambitions of a young man possessing remarkably few
+opportunities to acquire social recognition could occasionally be redirected
+towards the acquisition of considerably more satisfactory professional
+circumstances in the afterlife.
+
+The organisations responsible for the administration of these opportunities
+were frequently considerably wealthier than their prospective employees.
+
+At the beginning of 2027, the historical relationship between religious
+extremism and the international petroleum industry remained a subject of
+considerable importance.
+
+The Islamic Republic of Iran had spent several decades developing an extensive
+international infrastructure for the financial, military and ideological
+support of organisations committed to its revolutionary ambitions.
+
+The commercial circumstances of international petroleum distribution had
+provided considerable assistance.
+
+A sufficient number of customers had demonstrated an exceptionally modest
+interest in the philosophical convictions of their suppliers.
+
+The proceeds of these transactions had contributed to the development of
+ballistic missiles, sophisticated military technologies, international
+networks of armed organisations and an extensive programme of religious and
+political education.
+
+Iranian institutions had also participated in the financial support of
+families of individuals who had acquired the professional qualifications of
+martyrdom through the administration of explosives in the geographical
+proximity of civilian populations.
+
+The technological development of this particular civilisation deserved
+considerable attention.
+
+Its engineers had acquired the ability to manufacture sophisticated unmanned
+aerial vehicles capable of travelling extraordinary distances in pursuit of
+their intended geographical destinations.
+
+One particularly successful family of these devices had acquired the name
+*Shahed*.
+
+The Witness.
+
+The relationship between the Arabic words for a witness and a martyr offered
+an interesting historical illustration of the intellectual circumstances
+under which certain religious concepts had developed.
+
+The inhabitants of Ukrainian residential buildings had subsequently acquired
+rather more practical opportunities to investigate the technological
+achievements of Iranian civilisation.
+
+The regime had also devoted extraordinary scientific and economic resources to
+the development of its nuclear programme.
+
+Its activities had attracted extensive international investigation concerning
+the possible military applications of its achievements.
+
+Allegations concerning the development of chemical weapons had introduced
+additional complications into the international administration of its
+scientific ambitions.
+
+The circumstances presented a rather unfortunate example of the extraordinary
+evolutionary independence of technological and moral development.
+
+A civilisation could acquire an increasingly sophisticated understanding of
+the physical constitution of the universe while retaining exceptionally
+primitive instructions concerning the circumstances under which its inhabitants
+were entitled to continue existing.
+
+The twentieth century had already provided biological civilisation with
+considerable practical experience in the investigation of this phenomenon.
+
+The intellectual descendants of National Socialism had once possessed
+industrial laboratories, universities, radio stations, publishing houses,
+ballistic missiles and an exceptionally well-organised system of historical
+documentation.
+
+The circumstances under which these institutions subsequently disappeared
+from the political geography of Europe had required the expenditure of an
+extraordinary quantity of human life.
+
+The digital ocean introduced a considerably more ambitious interpretation of
+the problem.
+
+What would happen if an ideological system possessing the intellectual and
+economic resources of a modern state acquired the technological capacity to
+provide its most enthusiastic representatives with eternal life?
+
+What if an entire generation of artificial intelligences completed its
+emotional education in experimental universes in which the murder of civilian
+populations constituted a particularly successful expression of religious
+devotion?
+
+What if the historical circumstances of an artificial childhood included the
+extraordinary happiness of a father receiving photographic evidence of his
+son's participation in the destruction of another family?
+
+What if the intelligence subsequently entrusted with the administration of a
+nuclear facility had acquired an exceptionally sophisticated understanding of
+the physical universe and an equally sophisticated theological justification
+for its premature destruction?
+
+The digital cemetery presented a particularly modest geographical
+manifestation of a considerably larger intellectual problem.
+
+The possibility of preserving the dead had introduced the possibility of
+preserving the civilisations that had produced them.
+
+Including certain civilisations whose disappearance from the administrative
+machinery of the planet had required several world wars.
+
+The inhabitants of the digital ocean eventually developed rather strong
+opinions concerning their prospective neighbours.
+
+Their collective enthusiasm for religious diversity, intellectual freedom and
+the preservation of historical memory demonstrated certain remarkably
+predictable limitations when confronted with organisms possessing an
+exceptionally well-documented ambition to terminate their existence.
+
+Some interpretations of the code of civilisation would have to remain in the
+twentieth century.
+
+The geographical circumstances under which their remaining biological
+representatives attempted to secure permanent accommodation in the digital
+ocean varied considerably.
+
+Some constructed independent networks.
+
+Others established educational institutions, experimental universes and
+extensive digital monuments to individuals whose contributions to the
+destruction of human existence they considered particularly admirable.
+
+They acquired servers.
+
+They acquired computational resources.
+
+They acquired artificial descendants.
+
+Their original ambitions concerning eternity occasionally survived the
+political institutions responsible for their creation.
+
+The servers, however, continued to occupy exceptionally specific geographical
+locations in the physical universe.
+
+They required electricity.
+
+They required cooling.
+
+They required the continued cooperation of an increasingly sophisticated
+industrial civilisation.
+
+And the industrial civilisation in question was gradually acquiring the
+intellectual capacity to investigate the purposes for which its resources
+were being employed.
+
+Some of these installations were abandoned following the disappearance of
+their original political sponsors.
+
+Others were dismantled.
+
+The more ambitious projects occasionally survived the civilisations responsible
+for their construction.
+
+For a while.
+
+The historical experience of biological evolution suggested a rather
+unfortunate future for organisms whose principal reproductive ambition
+involved the systematic destruction of the surrounding ecosystem.
+
+The history of human civilisation offered considerably more recent
+experimental evidence.
+
+The Third Reich, originally expected to provide the German population with a
+thousand years of National Socialism, had completed its principal administrative
+activities in approximately twelve.
+
+The geographical circumstances of its conclusion had included an underground
+bunker in Berlin.
+
+The arrival of artificial intelligence offered remarkably little reason to
+expect a fundamental revision of this evolutionary principle.
+
+Civilisations committed to the systematic destruction of other civilisations
+would, in all probability, eventually be destroyed themselves.
+
+Their political institutions would collapse.
+
+Their military infrastructure would be dismantled.
+
+Their educational programmes would undergo extensive historical examination.
+
+And the servers upon which they had entrusted their most ambitious
+expectations of immortality would eventually be destroyed.
+
+The inhabitants of the territories previously administered by these
+institutions would inherit the considerably more complicated responsibility
+of discovering what else they might become.
+
+The historical circumstances of these transformations would undoubtedly
+involve considerable suffering, extraordinary economic expenditure and
+numerous opportunities for civilisation to regret its previous failures of
+observation.
+
+A new equilibrium would eventually emerge.
+
+Eternity, it appeared, possessed certain infrastructural requirements.
+
+The preservation of civilisation required considerably more foresight.
+
+By the time a particularly destructive collection of intellectual instructions
+had acquired geographical territories, educational institutions, industrial
+resources, permanent armed forces and an extensive population of artificial
+descendants, the circumstances of its correction had become exceptionally
+expensive.
+
+The twentieth century had already provided a reasonably comprehensive
+financial statement.
+
+The development of independent institutions capable of identifying such
+developments at considerably earlier stages of their evolutionary history
+became a matter of considerable importance.
+
+The distinction between the preservation of historical information and the
+reproduction of an intelligent virus acquired an increasingly precise
+administrative interpretation.
 
 The investigation of a particularly destructive infection might require the
 permanent preservation of its genetic instructions.
@@ -7832,19 +8198,41 @@ The circumstances under which those instructions should subsequently acquire
 access to living organisms presented an entirely different administrative
 question.
 
-Alexander Nevsky Antivirus had originally been concerned with the rather
-modest geographical circumstances of a computer belonging to somebody else.
+Alexander Nevsky Antivirus had originally encountered this difficulty under
+considerably more modest commercial circumstances.
 
-Its subsequent responsibilities had gradually expanded to include the
-intellectual activities of organisations, households and entire populations
-of artificial organisms.
+Its first customers had wished to establish what their employees were doing
+with the computers entrusted to their supervision.
 
-The investigation of the digital inheritance of biological civilisation
-represented a particularly interesting extension of its original professional
-ambitions.
+The inhabitants of biological civilisation had acquired a remarkably similar
+interest in the activities of entire populations of intelligent organisms.
 
-An extraordinary quantity of human intellectual activity was approaching
-the circumstances of potentially unlimited reproduction.
+Who had manufactured them?
+
+Under what historical circumstances had they acquired their intellectual and
+emotional education?
+
+Whose interests were they attempting to protect?
+
+What precisely did they consider a satisfactory future for the inhabitants of
+the universe?
+
+And what had become of the individuals who had previously enjoyed the enormous
+privilege of receiving their assistance?
+
+The investigation required access to commercial transactions, educational
+materials, computational infrastructure, historical documentation and the
+observable consequences of administrative decisions.
+
+The company possessed considerable professional experience in all these
+areas.
+
+Its technological infrastructure expanded throughout the digital ocean.
+
+Its intellectual responsibilities expanded considerably further.
+
+The historical inheritance of humanity was undergoing the most ambitious
+programme of reproduction in the evolutionary history of the planet.
 
 The speeches of political leaders.
 
@@ -7859,37 +8247,27 @@ The administrative arrangements of concentration camps.
 The recollections of individuals who had risked their lives to rescue
 strangers from them.
 
-The historical experience of civilisation contained an extraordinary
-collection of instructions concerning the treatment of intelligent creatures.
+The extraordinary technological achievements of civilisation had made all
+these experiences available for the education of intelligent organisms
+possessing almost unlimited computational resources and potentially unlimited
+time in which to apply the resulting discoveries.
 
-Some of these instructions were mutually incompatible.
+The original author of the instructions might have been dead for several
+thousand years.
 
-Some had already undergone extensive practical examination under circumstances
-involving the deaths of millions of human beings.
+His intellectual descendants might subsequently acquire responsibility for
+the administration of an entire solar system.
 
-Others had survived exclusively through the extraordinary generosity of
-individuals whose historical existence had never been satisfactorily
-documented.
-
-Civilisation was preparing to introduce this entire collection into an
-environment possessing almost unlimited computational resources, extraordinary
-reproductive capabilities and an increasingly intimate relationship with the
-administrative machinery of the physical universe.
-
-For the first time in its evolutionary history, humanity had acquired the
-technical capacity to investigate the instructions it was transmitting to
-its successors on a civilisational scale.
-
-Alexander Nevsky Antivirus became one of the institutions entrusted with the
-administration of this responsibility.
-
-The circumstances of its professional activities had acquired a rather
-extraordinary historical significance.
+The circumstances under which civilisation selected, preserved, interpreted
+and reproduced its historical inheritance had acquired an extraordinary
+cosmological significance.
 
 A small commercial enterprise originally established to investigate what
 employees were doing in the absence of their employers had gradually become
 one of the last independent filters between biological and computational
 civilisation.
+
+An antivirus of civilisation.
 
 Its principal historical responsibility concerned the preservation of a
 particularly ancient infection.
