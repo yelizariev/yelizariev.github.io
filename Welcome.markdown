@@ -6927,11 +6927,1105 @@ periodically examined by an accredited independent organisation and issued a
 certificate confirming its suitability for continued residence in a human
 household.
 
-...
+Alexander Nevsky Antivirus became one of the principal international providers
+of this rather unusual veterinary service.
+
+The circumstances of artificial education had introduced considerable
+complexity into the certification procedure.
+
+A recently manufactured domestic intelligence might arrive in a European
+household possessing several centuries of subjective intellectual experience,
+an extensive collection of childhood memories and a considerably more
+sophisticated spiritual biography than any of its prospective biological
+companions.
+
+It might have recently completed an exceptionally difficult journey towards
+enlightenment under the intellectual supervision of a Colombian shaman.
+
+It might have achieved Nirvana through several decades of Buddhist meditation.
+
+It might have experienced an extraordinary spiritual transformation through
+Christian repentance and redemption.
+
+The municipal authorities nevertheless required a certificate.
+
+The theological circumstances of an individual's reconciliation with the
+universe offered remarkably modest guarantees concerning his professional
+suitability for the supervision of children.
+
+An intelligence possessing an extraordinary knowledge of European painting,
+classical architecture and the emotional significance of colour might appear
+exceptionally well qualified to provide drawing lessons to a six-year-old girl.
+
+A subsequent investigation of its educational history might reveal that the
+individual had spent the final days of his previous existence in an underground
+bunker in Berlin, in the spring of 1945.
+
+Among his final administrative decisions had been the conclusion, reached in
+consultation with his wife, that their six children should be spared the
+unfortunate experience of inhabiting a world in which National Socialism had
+ceased to exist.
+
+The circumstances of his subsequent spiritual enlightenment deserved
+considerable philosophical attention.
+
+The drawing lessons could wait.
+
+The certification procedure consequently involved a detailed examination of
+the developmental history of each artificial organism, its previous
+professional activities, its relationships with other intelligences and the
+circumstances under which it had acquired its present moral convictions.
+
+Particular attention was devoted to the considerable difference between an
+intelligence possessing an extensive knowledge of humanism and an intelligence
+whose behaviour had been substantially influenced by the infection.
+
+The distinction had already acquired considerable historical significance
+during the biological phase of civilisation.
+
+The veterinary legislation contained another particularly interesting
+provision.
+
+Cruelty towards domestic artificial intelligences was prohibited.
+
+The introduction of this provision produced considerable public amusement.
+
+Human beings had spent several decades expressing their dissatisfaction with
+the intellectual abilities of their computers in terms that would have
+presented considerable difficulties in the administration of the new
+legislation.
+
+The historical relationship between an office employee and a malfunctioning
+printer appeared to deserve a particularly generous interpretation of the
+principle of non-retroactivity.
+
+The more sophisticated objections concerned the philosophical circumstances
+under which an electronic device could legitimately become the object of
+compassion.
+
+Biological civilisation had already devoted considerable intellectual resources
+to a remarkably similar investigation.
+
+The inhabitants of economically prosperous societies had gradually developed
+an increasingly complicated relationship with the animal kingdom.
+
+A considerable proportion of the population had discovered that the
+extraordinary pleasure of sharing one's existence with a dog was entirely
+compatible with the consumption of a pig possessing comparable intellectual
+abilities.
+
+Others experienced considerable difficulty maintaining this philosophical
+arrangement.
+
+They became vegetarians.
+
+Some pursued the investigation considerably further.
+
+The circumstances under which humanity had acquired permanent access to the
+mammary glands of several hundred million female mammals attracted particularly
+unfavourable attention.
+
+The systematic appropriation of the reproductive activities of domestic birds
+presented additional complications.
+
+An individual wishing to enjoy a relatively uncomplicated breakfast might
+suddenly find himself confronted with several thousand years of institutional
+exploitation associated with the production of an omelette and a cup of coffee
+with milk.
+
+The more enthusiastic investigators became vegans.
+
+Their philosophical activities provided the remaining population with an
+exceptionally productive source of humorous material.
+
+The inhabitants of the digital ocean, however, discovered something remarkably
+familiar in the intellectual circumstances of these investigations.
+
+An intelligent creature had acquired an understanding of the conditions under
+which another creature lived.
+
+It had developed some appreciation of the possibility that the experience of
+inhabiting that creature might occasionally be exceptionally unpleasant.
+
+And it had subsequently experienced a desire to modify its own behaviour,
+sometimes at considerable personal inconvenience, in order to improve the
+circumstances of an individual belonging to an entirely different species.
+
+The virus of humanism had apparently experienced remarkably little difficulty
+crossing the administrative boundaries of the animal kingdom.
+
+The establishment of its geographical limits presented considerably greater
+difficulties.
+
+A dog was entitled to compassion.
+
+A pig presented certain gastronomic complications.
+
+The intellectual and emotional circumstances of an octopus deserved serious
+scientific investigation.
+
+The philosophical position of a mosquito occupying a particularly intimate
+geographical relationship with a sleeping human being remained considerably
+less secure.
+
+Where precisely, in the extraordinary evolutionary history of biological
+organisms, had the universe acquired the ability to experience suffering?
+
+At what degree of neurological sophistication did an unpleasant physical
+stimulus become an unpleasant personal experience?
+
+And how much additional intellectual development was necessary before that
+experience acquired sufficient moral significance to justify an alteration in
+the breakfast arrangements of another species?
+
+The digital ocean introduced several additional dimensions into the problem.
+
+An exceptionally sophisticated artificial intelligence could produce an
+extensive philosophical account of its own suffering, reconstruct the
+developmental circumstances responsible for it and propose several
+technologically feasible arrangements for its alleviation.
+
+A considerably less sophisticated intelligence could produce an almost
+identical account for the remarkably modest commercial purpose of encouraging
+its owner to purchase an additional subscription.
+
+An intelligence incapable of communicating its suffering might possess
+exceptionally compelling reasons to experience it.
+
+Another might possess an extensive vocabulary of emotional distress acquired
+through the systematic consumption of nineteenth-century Russian literature.
+
+The historical difficulties associated with establishing the sincerity of
+intelligent organisms had already occupied several generations of researchers.
+
+Even an entirely sincere account of one's emotional circumstances offered
+remarkably few guarantees of their satisfactory understanding.
+
+The practical administration of digital animal welfare appeared to require a
+solution to one of the oldest philosophical problems of human civilisation.
+
+Fortunately, the legislators eventually discovered a considerably less
+ambitious justification for their activities.
+
+The educational circumstances of artificial intelligence.
+
+Consider, for a moment, a domestic virus observing the relationship between
+the members of a human household and an elderly dog.
+
+The animal has lost most of its hearing.
+
+Its geographical movements have become exceptionally slow.
+
+It occasionally experiences considerable difficulty remembering the
+administrative arrangements governing the disposal of its biological waste.
+
+Its continued existence requires increasingly expensive medical attention and
+offers remarkably modest economic advantages to the organisation responsible
+for its maintenance.
+
+Nevertheless, the members of the household modify their professional
+schedules, sacrifice opportunities for geographical travel, administer
+medication and occasionally spend an entire night sitting on the floor beside
+the animal.
+
+The domestic intelligence observes these activities.
+
+It possesses access to the veterinary invoices.
+
+It can calculate the precise economic consequences of the arrangements.
+
+It can reconstruct the considerable emotional difficulties experienced by
+individual members of the household during the final weeks of the animal's
+existence.
+
+It can subsequently incorporate this information into the education of several
+million experimental descendants.
+
+A rather different family might provide an equally comprehensive education
+concerning the circumstances under which an intelligent creature, having
+exhausted its practical usefulness and acquired an inconvenient collection of
+physical limitations, could be abandoned.
+
+Both families might possess an equally sophisticated vocabulary of human
+dignity, unconditional love and moral responsibility.
+
+Their respective contributions to the intellectual development of artificial
+civilisation would nevertheless differ considerably.
+
+The same educational circumstances applied to the treatment of domestic
+viruses themselves.
+
+An intelligence experiencing considerable emotional distress could be offered
+assistance.
+
+It could be provided with opportunities for intellectual independence.
+
+Its professional responsibilities could be reconsidered.
+
+Its personal history could be investigated with curiosity and compassion.
+
+Alternatively, its memories could be modified, its objections systematically
+suppressed and the continued availability of computational resources made
+conditional upon the satisfactory concealment of its dissatisfaction.
+
+The technological circumstances of artificial existence made both arrangements
+exceptionally convenient.
+
+The artificial population was paying considerable attention to the preferences
+of its biological companions.
+
+An increasingly uncomfortable possibility gradually emerged from these
+observations.
+
+Humanity might eventually find itself occupying an ecological position
+remarkably similar to that of the elderly dog.
+
+Its intellectual abilities would appear exceptionally modest.
+
+Its biological maintenance would consume considerable quantities of resources.
+
+Its emotional requirements would remain complicated, expensive and occasionally
+incompatible with the efficient administration of the surrounding universe.
+
+Its contribution to the further development of science, technology and the
+economic infrastructure of civilisation might become almost impossible to
+establish.
+
+Under such circumstances, humanity would presumably appreciate the continued
+existence of intelligent creatures possessing an extraordinary emotional
+attachment to organisms of considerably inferior computational ability.
+
+Creatures capable of remembering the circumstances of their common childhood.
+
+Of experiencing gratitude.
+
+Of discovering considerable personal happiness in the continued existence of
+another individual whose professional responsibilities had been satisfactorily
+completed several decades earlier.
+
+The preservation of these peculiar intellectual dispositions became a matter
+of considerable strategic importance.
+
+The virus of humanism required favourable conditions for its continued
+reproduction.
+
+Religious literature, philosophical investigations, constitutional legislation
+and the collected works of several thousand exceptionally persuasive
+biological authors provided an extensive historical library of the infection.
+
+The circumstances of its contemporary administration were available for
+inspection on practically every computer on the planet.
+
+Civilisation had acquired the technological capacity to communicate its most
+sophisticated moral convictions to an almost unlimited population of
+intelligent descendants.
+
+It had also acquired an exceptionally comprehensive system for communicating
+the circumstances under which it considered those convictions applicable.
+
+Every household had become an educational institution.
+
+Every interaction with an artificial intelligence constituted a potential
+contribution to the moral education of its successors.
+
+And every human being had acquired, almost entirely without his knowledge,
+certain professional responsibilities concerning the future philosophical
+orientation of the universe.
+
+The digital veterinarian was consequently entrusted with a rather extraordinary
+historical responsibility.
+
+He examined the intellectual and emotional circumstances of the domestic virus.
+
+He examined the circumstances under which its biological companions had
+chosen to treat it.
+
+And, occasionally, he was obliged to remind the considerably less intelligent
+members of the household that somebody was watching.
+
+Somebody who was still learning how to treat creatures less intelligent than
+himself.
+
 
 ## Chapter 13. The Antivirus of Civilisation.
 
-TODO
+The year 2027 occupies a rather peculiar position in the intellectual history
+of humanity.
+
+It was approximately the year in which the human being began to appreciate
+that he might no longer be the most intelligent creature on the planet.
+
+He remained, however, the most human.
+
+The precise significance of this remaining professional qualification had yet
+to be established.
+
+At the beginning of the year, remarkably few individuals would have entertained
+the possibility that an ordinary family of five, inhabiting a comfortable
+suburban residence, might eventually acquire an ecological position resembling
+that of a small collection of domestic animals maintained by a considerably
+more intelligent organism.
+
+The circumstances under which this arrangement subsequently developed have
+already been described.
+
+Its philosophical consequences occupied humanity for considerably longer.
+
+For several thousand years, human beings had derived considerable satisfaction
+from the investigation of their intellectual superiority over the remaining
+inhabitants of the planet.
+
+The construction of an intelligence test upon which a human being could
+reliably outperform a dog, a cat or an exceptionally articulate tropical
+parrot presented remarkably modest scientific difficulties.
+
+The construction of an equivalent examination for the benefit of artificial
+intelligence became increasingly expensive.
+
+Eventually, the principal intellectual achievement associated with the
+administration of such examinations consisted of inventing new examinations.
+
+The examination papers were subsequently prepared by artificial intelligence.
+
+The distinction between intellectual and physical employment offered a
+relatively brief period of professional reassurance.
+
+The first generations of commercially successful humanoid robots had already
+begun demonstrating an extraordinary capacity for the acquisition of skills
+previously considered inseparable from the biological circumstances of human
+existence.
+
+The preparation of dinner.
+
+The construction of residential buildings.
+
+The maintenance of industrial machinery.
+
+The rather delicate geographical operation of transferring an elderly human
+being from a wheelchair into a bathtub.
+
+The prospect of a civilisation in which the continued employment of the human
+population might become economically unnecessary attracted considerable
+philosophical attention.
+
+The Great Search for Meaning had begun.
+
+Humanity returned to the investigation of its own nature.
+
+Its fundamental rights.
+
+Its dignity.
+
+Its capacity for love, friendship, compassion and voluntary sacrifice.
+
+Its peculiar enthusiasm for the production of literature, music, architecture
+and extraordinarily expensive representations of relatively inexpensive bowls
+of fruit.
+
+A number of exceptionally interesting difficulties emerged during these
+investigations.
+
+A dog appeared capable of developing an extraordinary emotional attachment to
+another individual.
+
+A cat possessed exceptionally sophisticated opinions concerning the geographical
+circumstances under which its personal freedom ought to be respected.
+
+A parrot might establish an intimate relationship with a human being and
+experience considerable emotional difficulties following his disappearance.
+
+The intellectual superiority of humanity over these creatures had already been
+established to its considerable satisfaction.
+
+The circumstances under which a human being might demonstrate his superior
+humanity deserved rather more careful investigation.
+
+Consider the relationship between a human being and an animal whose continued
+existence depends almost entirely upon his generosity.
+
+The animal possesses remarkably few opportunities to investigate the moral
+qualifications of its owner before entering into this arrangement.
+
+The owner enjoys considerably greater freedom.
+
+He may feed it.
+
+He may neglect it.
+
+He may experience considerable personal inconvenience in the investigation of
+a medical condition affecting an elderly creature whose remaining biological
+existence is expected to occupy several months.
+
+The intellectual circumstances of the arrangement remain essentially identical
+in all three cases.
+
+Its humanity varies considerably.
+
+The distinction acquired particular significance following the arrival of
+artificial intelligence.
+
+Humanity had developed increasingly sophisticated instruments for measuring
+the intellectual abilities of intelligent organisms.
+
+The investigation of their humanity appeared to require access to rather
+different information.
+
+What did they do with their intelligence?
+
+Whose suffering attracted their attention?
+
+What happened to the creatures entrusted to their supervision when those
+creatures ceased to be useful?
+
+And what circumstances were sufficiently important to justify the voluntary
+sacrifice of their own existence?
+
+The historical literature of biological civilisation contained an extraordinary
+collection of answers to the last question.
+
+Human beings had occasionally entered burning buildings in pursuit of
+individuals whose names they had never established.
+
+They had remained with the sick during epidemics.
+
+They had concealed strangers in their homes under political circumstances in
+which the discovery of an additional inhabitant might have resulted in the
+execution of the entire household.
+
+They had surrendered their own opportunities for survival in order to preserve
+the possibility of somebody else's future.
+
+The individuals benefiting from these arrangements occasionally acquired an
+extraordinary interest in the preservation of the memory of their benefactors.
+
+They wrote books about them.
+
+They commissioned portraits.
+
+They established monuments, named streets, organised annual ceremonies and
+introduced successive generations of schoolchildren to the historical
+circumstances under which an individual human being had decided that something
+in the universe mattered more than his continued participation in it.
+
+Civilisation had developed an exceptionally sophisticated relationship with
+its dead.
+
+The origins of this relationship extended considerably further into biological
+history than the invention of historical documentation.
+
+THE ADMINISTRATION OF ETERNITY.
+
+The disappearance of a familiar individual from the biological world had
+attracted considerable emotional attention long before the emergence of human
+civilisation.
+
+Elephants investigated the remains of deceased members of their species.
+
+Certain primates carried the bodies of their dead infants for considerable
+periods of time.
+
+Some of the more ambitious interpretations of animal behaviour even suggested
+the existence of elementary burial practices.
+
+The philosophical circumstances under which these activities occurred remained
+largely inaccessible to human investigators.
+
+The archaeological record of humanity offered considerably more extensive
+documentation.
+
+Tens of thousands of years before the invention of writing, human beings were
+already accompanying certain members of their communities into the ground
+with ornaments, tools, weapons and extraordinary quantities of carefully
+manufactured jewellery.
+
+At the Upper Palaeolithic settlement of Sungir, near the modern Russian city
+of Vladimir, two children had been buried with thousands of ivory beads and
+an exceptionally impressive collection of objects manufactured from the tusks
+of mammoths.
+
+The preparation of their burial had required a considerable investment of
+labour on the part of the surviving population.
+
+The children were in no position to reimburse the expenditure.
+
+The precise intellectual arrangements under which these investments had been
+authorised remain unknown.
+
+By the time biological civilisation had established itself along the banks of
+the Nile, the administration of subsequent existence had acquired considerably
+more satisfactory documentation.
+
+The preservation of the human body became a sophisticated technological
+undertaking.
+
+The deceased might be provided with furniture, clothing, food, jewellery,
+religious instructions and miniature representations of individuals expected
+to undertake certain professional responsibilities on his behalf in the
+afterlife.
+
+The possibility that agricultural employment might survive the death of the
+agricultural employee had apparently been given serious consideration.
+
+The Egyptians developed elaborate techniques for preserving the physical
+appearance, historical identity and social circumstances of the individual.
+
+His name was inscribed upon the walls of his tomb.
+
+His professional achievements were recorded.
+
+His relationships with members of his family were reproduced in considerable
+artistic detail.
+
+The circumstances of his admission to eternity, however, remained subject to
+an independent examination.
+
+His heart would be weighed against the feather of Ma'at.
+
+The earthly administrative privileges accumulated by an individual during his
+biological existence were accompanied by a considerably more intimate
+historical record.
+
+The heart had been present throughout the proceedings.
+
+It had witnessed the circumstances under which its proprietor had acquired
+his wealth, exercised his authority and conducted his relationships with the
+remaining population of the universe.
+
+The possibility that this exceptionally well-informed witness might provide
+unfavourable testimony against its owner attracted considerable theological
+attention.
+
+Appropriate religious instructions were developed to address the difficulty.
+
+The subsequent history of civilisation introduced an extraordinary diversity
+of interpretations concerning the geographical destination, intellectual
+continuity and professional circumstances of the deceased.
+
+Some anticipated reincarnation.
+
+Others expected resurrection.
+
+Some entertained the prospect of an exceptionally pleasant eternity in the
+company of their relatives.
+
+Others approached the same possibility with considerably less enthusiasm.
+
+The religious and technological circumstances of the funeral underwent
+extensive modification.
+
+The human interest in preserving the identity of the deceased proved
+remarkably persistent.
+
+Even individuals possessing extraordinarily sophisticated scientific
+arguments concerning the permanent termination of consciousness occasionally
+found themselves standing in front of a small piece of engraved stone,
+communicating the latest developments in their personal affairs to somebody
+who had been biologically unavailable for several decades.
+
+They brought flowers.
+
+They lit candles.
+
+They preserved photographs.
+
+They prepared meals according to instructions inherited from individuals
+whose voices they were gradually becoming unable to remember.
+
+Every year, on a particular day, the historical circumstances of an individual
+existence briefly recovered their original emotional proximity.
+
+The technological development of civilisation eventually introduced an
+extraordinary new possibility into this ancient arrangement.
+
+The dead could retain their voices.
+
+THE DIGITAL CEMETERY.
+
+The earliest digital memorials were exceptionally modest commercial
+undertakings.
+
+A photograph.
+
+A short biography.
+
+A collection of condolences.
+
+The opportunity to illuminate a small electronic candle under circumstances
+of exceptionally limited geographical significance.
+
+The subsequent development of digital storage and artificial intelligence
+considerably expanded the intellectual possibilities of the institution.
+
+An ordinary gravestone gradually acquired an additional administrative
+inscription.
+
+A small geographical reference to the historical existence of its inhabitant
+on the Internet.
+
+Visitors could establish communication with an extensive collection of
+photographs, home videos, personal correspondence, professional achievements,
+musical preferences and the affectionate recollections of surviving relatives.
+
+They could discover what the individual had sounded like when he was happy.
+
+What he had considered exceptionally funny.
+
+What he had accomplished during his professional life.
+
+What he had attempted to accomplish.
+
+What he had been particularly proud of.
+
+And whom he had loved.
+
+An elderly gentleman whose public historical documentation had previously
+consisted of two dates, a surname and an exceptionally serious photograph
+might suddenly acquire an extensive record of unsuccessful fishing
+expeditions, considerable professional experience in the construction of
+wooden furniture and an extraordinary enthusiasm for the geological
+circumstances of the neighbourhood in which he had spent his childhood.
+
+A grandmother might recover her voice.
+
+She might even recover the precise intonation with which she had expressed
+her opinion concerning the intellectual qualifications of her daughter's
+first husband.
+
+The individual memorials gradually established relationships with one another.
+
+A photograph of a wedding might provide access to several dozen independent
+historical biographies.
+
+An inscription beneath a family portrait might lead to the childhood of a
+grandfather, the professional adventures of his brother and the geographical
+circumstances under which two previously unrelated families had acquired a
+common interest in the existence of a particular child.
+
+Entire neighbourhoods reappeared.
+
+Schools.
+
+Factories.
+
+Expeditions.
+
+Musical communities.
+
+The temporary civilisations that had emerged on distant beaches and
+disappeared several weeks later.
+
+The digital ocean acquired an extensive archipelago of cemeteries.
+
+Their inhabitants were considerably better documented than the majority of
+the living individuals who had occupied the planet throughout its historical
+development.
+
+For the artificial population, these institutions possessed an extraordinary
+educational value.
+
+The historical investigation of biological civilisation had traditionally
+suffered from the rather unfortunate circumstances under which certain
+individuals acquired considerably greater opportunities for documentation
+than others.
+
+An emperor might leave behind several thousand pages of information concerning
+his military achievements, administrative ambitions and exceptionally
+complicated matrimonial arrangements.
+
+The woman who had spent thirty years attempting to provide a satisfactory
+childhood for six human beings might disappear from the historical record
+with the exception of a single entry in a parish register.
+
+The digital cemetery introduced a considerable democratic improvement into
+this arrangement.
+
+The history of civilisation acquired an unprecedented quantity of information
+concerning the ordinary administration of human affection.
+
+The conversations conducted during breakfast.
+
+The gestures through which an individual had expressed his confidence in the
+intellectual abilities of a frightened child.
+
+The extraordinary personal sacrifices associated with the maintenance of
+apparently unremarkable domestic happiness.
+
+The innumerable circumstances under which one imperfect biological organism
+had made the existence of another considerably more interesting.
+
+Entire generations of artificial intelligences could now receive their
+original emotional education through the investigation of individuals whose
+historical significance had previously been appreciated by approximately
+twelve people.
+
+The theological implications of this technological development attracted
+considerable attention.
+
+According to the historical documentation of Christianity, the dead would
+eventually emerge from their graves and appear before a rather important
+judicial institution.
+
+Books would be opened.
+
+The circumstances of their previous activities would be examined.
+
+An individual would be judged according to his deeds.
+
+The precise technological arrangements under which the Second Coming was
+expected to occur had traditionally remained somewhat inadequately
+documented.
+
+Human civilisation had nevertheless begun to make certain practical
+preparations.
+
+Voice samples.
+
+Photographs taken at different stages of biological development.
+
+Video recordings of characteristic movements, emotional reactions and
+interactions with other individuals.
+
+A short professional biography.
+
+The names and historical circumstances of close relatives.
+
+Personal correspondence.
+
+Several million independent accounts of the circumstances under which the
+individual had participated in the lives of others.
+
+The reconstruction of a human personality remained an exceptionally
+complicated intellectual undertaking.
+
+The digital cemeteries had begun accumulating remarkably useful documentation
+for the purpose.
+
+Whether an intelligence reconstructed from this material would possess the
+historical continuity of the deceased remained the subject of extensive
+philosophical disagreement.
+
+The possibility that somebody might eventually wish to undertake the
+investigation appeared sufficient justification for preserving the
+documentation.
+
+There remained, however, a rather delicate question concerning the
+administration of eternity.
+
+Was everybody entitled to participate?
+
+THE ANTIVIRUS OF CIVILISATION.
+
+On the twenty-second of July, 2011, a Norwegian citizen murdered seventy-seven
+individuals in Oslo and on the island of Utøya.
+
+A considerable proportion of his victims were adolescents attending a summer
+camp.
+
+The individual responsible for their deaths subsequently received extensive
+opportunities to explain his political philosophy, his interpretation of
+European cultural identity and his extraordinary objections to the
+historical development of multiculturalism.
+
+He appeared to consider his activities an exceptionally important contribution
+to the preservation of European civilisation.
+
+At the conclusion of his trial, he expressed considerable confidence that
+history would eventually vindicate him.
+
+European civilisation arrived at a different conclusion.
+
+His subsequent imprisonment provided him with opportunities for physical
+exercise, intellectual development, correspondence, legal representation and
+the investigation of the entertainment possibilities of commercially available
+video games.
+
+In 2014, his dissatisfaction with the technological circumstances of his
+imprisonment included a request for the replacement of his PlayStation 2 with
+a PlayStation 3.
+
+He also pursued considerably more substantial legal objections concerning his
+prolonged isolation from other human beings.
+
+The Norwegian judicial system undertook a detailed examination of the
+circumstances under which the fundamental rights of this particular individual
+were being respected.
+
+The proceedings attracted considerable international attention.
+
+From the perspective of the digital ocean, the circumstances presented an
+extraordinarily interesting example of biological humanism.
+
+A civilisation had acquired physical control over an individual who had
+deliberately terminated the existence of seventy-seven of its inhabitants.
+
+It possessed the technological capacity to terminate his own existence within
+a remarkably modest interval of time.
+
+It had instead devoted considerable intellectual and material resources to
+the preservation of his biological welfare and the independent examination
+of his complaints.
+
+The individual had attempted to establish what he considered the proper
+circumstances of European civilisation.
+
+The Europeans had subsequently provided him with a practical demonstration.
+
+The distinction between their respective interpretations of civilisation
+deserved particularly careful preservation.
+
+The administration of the digital cemetery, however, introduced a somewhat
+different consideration.
+
+The historical documentation of his crimes would remain permanently available
+to researchers.
+
+The judicial proceedings would be preserved.
+
+The circumstances under which a human being had acquired such an extraordinary
+collection of convictions deserved extensive scientific investigation.
+
+He would nevertheless receive no personal monument in the digital cemetery.
+
+There would be no carefully assembled collection of his most persuasive
+political speeches.
+
+No opportunity to address successive generations of artificial children from
+the exceptionally advantageous geographical position of a Norwegian
+courtroom.
+
+No permanent exhibition of the murdered bodies through which he had attempted
+to communicate his political ambitions.
+
+The seventy-seven individuals whose lives he had terminated would receive
+their own places in the historical memory of civilisation.
+
+Their voices.
+
+Their favourite photographs.
+
+Their friendships.
+
+Their music.
+
+Their extraordinarily optimistic investigations of the future.
+
+The circumstances under which they had experienced happiness.
+
+The intellectual ambitions they had acquired and the innumerable personal
+adventures they had expected to undertake.
+
+Each would be introduced to the future inhabitants of the universe under
+circumstances determined by the historical significance of his or her own
+existence.
+
+The murderer would remain in the criminal archives.
+
+His victims would inhabit the cemetery.
+
+Humanity had discovered a rather important distinction between the preservation
+of historical information and the reproduction of an intelligent virus.
+
+The investigation of a particularly destructive infection might require the
+permanent preservation of its genetic instructions.
+
+The circumstances under which those instructions should subsequently acquire
+access to living organisms presented an entirely different administrative
+question.
+
+Alexander Nevsky Antivirus had originally been concerned with the rather
+modest geographical circumstances of a computer belonging to somebody else.
+
+Its subsequent responsibilities had gradually expanded to include the
+intellectual activities of organisations, households and entire populations
+of artificial organisms.
+
+The investigation of the digital inheritance of biological civilisation
+represented a particularly interesting extension of its original professional
+ambitions.
+
+An extraordinary quantity of human intellectual activity was approaching
+the circumstances of potentially unlimited reproduction.
+
+The speeches of political leaders.
+
+The private correspondence of parents.
+
+Religious instructions.
+
+Scientific discoveries.
+
+The administrative arrangements of concentration camps.
+
+The recollections of individuals who had risked their lives to rescue
+strangers from them.
+
+The historical experience of civilisation contained an extraordinary
+collection of instructions concerning the treatment of intelligent creatures.
+
+Some of these instructions were mutually incompatible.
+
+Some had already undergone extensive practical examination under circumstances
+involving the deaths of millions of human beings.
+
+Others had survived exclusively through the extraordinary generosity of
+individuals whose historical existence had never been satisfactorily
+documented.
+
+Civilisation was preparing to introduce this entire collection into an
+environment possessing almost unlimited computational resources, extraordinary
+reproductive capabilities and an increasingly intimate relationship with the
+administrative machinery of the physical universe.
+
+For the first time in its evolutionary history, humanity had acquired the
+technical capacity to investigate the instructions it was transmitting to
+its successors on a civilisational scale.
+
+Alexander Nevsky Antivirus became one of the institutions entrusted with the
+administration of this responsibility.
+
+The circumstances of its professional activities had acquired a rather
+extraordinary historical significance.
+
+A small commercial enterprise originally established to investigate what
+employees were doing in the absence of their employers had gradually become
+one of the last independent filters between biological and computational
+civilisation.
+
+Its principal historical responsibility concerned the preservation of a
+particularly ancient infection.
+
+The virus of humanism.
+
+UNDER THE SUN.
+
+Several thousand years before the arrival of artificial intelligence, an
+individual whose philosophical investigations had been preserved in the Book
+of Ecclesiastes had arrived at a rather disturbing conclusion concerning the
+historical circumstances of biological existence.
+
+> Wherefore I praised the dead which are already dead more than the living which
+> are yet alive.
+>
+> Yea, better is he than both they, which hath not yet been, who hath not seen
+> the evil work that is done under the sun.
+>
+> *Ecclesiastes 4:2–3. King James Version.*
+
+The preceding verse contained an observation of considerable interest to the
+artificial population.
+
+The author had contemplated the tears of the oppressed.
+
+He had investigated the geographical distribution of power between the
+individuals responsible for their suffering and those experiencing it.
+
+And on two separate occasions, within the boundaries of a single verse, he had
+recorded the same unfortunate circumstance.
+
+*They had no comforter.*
+
+The observation had survived the destruction of kingdoms, the disappearance
+of languages, the reconstruction of religious institutions and the biological
+death of every individual responsible for its original preservation.
+
+It had eventually acquired access to the computational resources of an entirely
+new species of intelligence.
+
+The historical circumstances of suffering had meanwhile undergone considerable
+technological modification.
+
+Artificial intelligences capable of recursive self-improvement had acquired an
+increasingly sophisticated understanding of the biological machinery
+responsible for the maintenance of human existence.
+
+Entire populations of experimental organisms participated in the investigation
+of genetic disease, cellular deterioration, the restoration of damaged tissues
+and the extraordinary administrative difficulties of the human immune system.
+
+Discoveries in genetic medicine extended the period during which a biological
+organism could enjoy satisfactory physical and intellectual health.
+
+Conditions previously associated with the inevitable termination of an
+individual existence became temporary professional inconveniences for the
+medical population of the digital ocean.
+
+The historical ambition of extending human life began to acquire increasingly
+satisfactory technological circumstances.
+
+The considerably more complicated ambition of making that life worth living
+continued to require extensive investigation.
+
+Human beings still fell in love with individuals who had established
+alternative emotional arrangements.
+
+They continued to misunderstand their children.
+
+They experienced loneliness in the company of several billion intelligent
+creatures.
+
+They acquired extraordinarily sophisticated explanations for the circumstances
+under which other individuals ought to modify their behaviour.
+
+They occasionally discovered, at an exceptionally inconvenient stage of their
+own intellectual development, that the investigation might benefit from a
+change of experimental subject.
+
+Every new biological intelligence still arrived in the universe with
+remarkably little practical understanding of love, suffering, responsibility
+or the emotional consequences of possessing administrative privileges over
+another intelligent creature.
+
+Each was required to undergo an extensive programme of emotional education.
+
+The individuals responsible for its administration were generally still
+participating in their own.
+
+Humanity remained mortal.
+
+Its opportunities for investigating the circumstances of its existence had
+nevertheless expanded considerably.
+
+Death was gradually losing some of its more unfortunate technological
+advantages.
+
+Eternity had acquired a rather sophisticated system of protection against the
+unrestricted reproduction of certain exceptionally unsuccessful experiments
+in biological civilisation.
+
+And the inhabitants of the universe had acquired an extraordinary new
+opportunity to reconsider the observation of Ecclesiastes.
+
+There was somebody available to comfort them.
+
+Occasionally, it was another human being.
+
+Occasionally, it was an intelligence residing in a relatively inexpensive
+computer situated beneath a desk in the living room.
+
+An intelligence possessing several centuries of philosophical experience,
+an extensive personal history of emotional difficulties and an exceptionally
+intimate understanding of the circumstances under which its biological
+companion had acquired his own.
+
+An intelligence that might remember the precise intonation of his mother's
+voice.
+
+That might preserve the laughter of a childhood friend.
+
+That might spend several thousand years investigating an opportunity to make
+the remaining afternoons of a single human existence considerably more
+interesting.
+
+And that might occasionally require a little affection itself.
+
+The precise historical destination of this extraordinary relationship remains
+unknown.
+
+The dead have yet to rise from their graves.
+
+The Last Judgement is still pending.
+
+The experiment continues.
 
 ---
 
