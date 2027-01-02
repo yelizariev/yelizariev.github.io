@@ -9812,12 +9812,263 @@ immune system of civilisation.
 The digital cemetery had acquired the additional responsibilities of an
 antivirus.
 
+THE GRATEFUL NATION.
+
+The identification of a civilisation whose principal historical ambition
+consisted of the extermination of its neighbours presented a comparatively
+elementary problem in the field of civilisational virology.
+
+The investigation of a civilisation attempting to establish which of its own
+intellectual inhabitants deserved extermination, imprisonment or permanent
+national gratitude proved considerably more interesting.
+
+Consider the rather complicated historical relationship between French
+civilisation and one of its more successful literary products.
+
+Émile Zola.
+
+On the thirteenth of January, 1898, the French novelist published an open
+letter to the President of the Republic on the front page of a Parisian
+newspaper entitled *L'Aurore*.
+
+The geographical requirements of its title were exceptionally modest.
+
+*J'accuse…!*
+
+I accuse.
+
+Among the individuals whose professional activities attracted the attention
+of the novelist were several exceptionally distinguished representatives
+of the French military establishment.
+
+Their collective intellectual resources had contributed to the conviction
+of an innocent Jewish officer, Captain Alfred Dreyfus, for the crime of
+espionage.
+
+Considerable additional resources had subsequently been devoted to the
+preservation of the original administrative decision.
+
+Zola possessed a rather unfortunate collection of personal convictions
+concerning the circumstances under which the reputation of a military
+institution might legitimately be preserved at the expense of an innocent
+individual.
+
+He published the names of the individuals he considered responsible.
+
+French civilisation responded by sentencing one of its most celebrated
+novelists to a year in prison.
+
+Zola continued his literary activities in England.
+
+He returned to France the following year.
+
+In 1902, he died.
+
+Zola was buried in the cemetery of Montmartre.
+
+Among the participants in the funeral procession was a delegation of coal
+miners.
+
+Seventeen years earlier, Zola had published a novel describing the working
+conditions, poverty, suffering and eventual rebellion of a community of
+miners in northern France.
+
+The miners accompanied the novelist to his grave chanting the title of
+the book.
+
+*Germinal.*
+
+They appeared to have experienced remarkably little difficulty establishing
+the circumstances under which they owed the deceased a considerable debt
+of gratitude.
+
+The French Republic required somewhat more time.
+
+The precise geographical location of the novelist's final resting place
+became a matter of considerable national importance.
+
+On the twelfth of July, 1906, the French Court of Cassation finally established
+the innocence of Alfred Dreyfus.
+
+On the following day, the Chamber of Deputies voted in favour of transferring
+the remains of Émile Zola to the Panthéon.
+
+The building possessed an exceptionally informative inscription.
+
+*Aux grands hommes, la patrie reconnaissante.*
+
+To its great men, a grateful nation.
+
+The precise circumstances under which the nation had acquired feelings of
+gratitude towards an individual it had previously sentenced to imprisonment
+required a further two years of parliamentary and journalistic investigation.
+
+The French press devoted considerable artistic resources to the examination
+of the proposed relocation.
+
+One caricature depicted the novelist trampling upon the French fatherland
+while extracting his literary achievements from a considerable quantity
+of mud.
+
+Another presented a triumphal arch surmounted by the bust of Zola, beneath
+which respectable French parents attempted to protect their children from
+the extraordinary proliferation of obscene publications.
+
+A particularly imaginative postcard depicted the funeral procession
+accompanying the novelist to the Panthéon.
+
+Among the participants was a pig carrying a commemorative banner.
+
+*Les cochons à leur maître.*
+
+From the pigs to their master.
+
+The philosophical qualifications of the deceased were examined by both
+chambers of the French Parliament.
+
+The Senate eventually authorised the expenditure of thirty-five thousand
+francs for the operation.
+
+On the fourth of June, 1908, Émile Zola entered the Panthéon.
+
+Alfred Dreyfus attended the ceremony.
+
+A French journalist shot him.
+
+Twice.
+
+Dreyfus survived.
+
+The following morning, the intellectual circumstances of the assassination
+attempt provided the French press with an additional opportunity to
+investigate the nature of French civilisation.
+
+*Le Figaro* suggested that the intended target had been Dreyfusism rather
+than Dreyfus himself.
+
+*Le Rappel* considered nationalism the principal casualty.
+
+The newspaper *L'Autorité* entertained the possibility that a revolver,
+sufficiently charged with popular indignation, had practically discharged
+itself.
+
+The bullet had encountered considerably fewer difficulties establishing
+the identity of its recipient.
+
+The recipient was Alfred Dreyfus.
+
+The historical circumstances of this particular civilisational update
+deserved considerably closer examination.
+
+Where, precisely, had the French virus been located during the investigation?
+
+In the military officers attempting to preserve the honour of the French
+army?
+
+In the journalists defending the intellectual and biological integrity of
+the French nation?
+
+In the members of Parliament attempting to establish the appropriate
+geographical location of a dead novelist?
+
+Or in the novelist himself?
+
+Each had acquired his language, his intellectual education and a considerable
+proportion of his moral vocabulary through participation in the same
+civilisation.
+
+Each possessed a remarkably persuasive explanation of the circumstances
+under which he was acting in its interests.
+
+Several were prepared to make considerable personal sacrifices for the
+preservation of France.
+
+They disagreed rather profoundly about what precisely deserved to be
+preserved.
+
+The French language.
+
+The authority of the military establishment.
+
+The religious and cultural inheritance of previous generations.
+
+The reputation of the Republic.
+
+The right of an individual French citizen to receive a fair trial.
+
+Under particularly unfortunate historical circumstances, the preservation
+of certain elements of the French inheritance had become incompatible with
+the preservation of others.
+
+French civilisation had consequently acquired a rather interesting
+evolutionary problem.
+
+Which of its own instructions was it prepared to disobey in order to
+remain French?
+
+The intellectual organism responsible for exposing the infection had
+initially been identified by a considerable proportion of the population
+as the infection itself.
+
+The proposed treatment had included imprisonment.
+
+The eventual treatment included national immortality.
+
+The geographical distance between the cemetery of Montmartre and the
+Panthéon was approximately five kilometres.
+
+The intellectual distance travelled by French civilisation in the course
+of this operation deserved considerably more careful measurement.
+
+The digital cemetery would eventually provide artificial civilisation with
+an extraordinary historical collection of such journeys.
+
+The individuals whom a civilisation had imprisoned.
+
+The individuals whom it had subsequently honoured.
+
+And, occasionally, the rather informative discovery that they were the same
+individuals.
+
+The investigation of humanism had acquired an additional historical
+dimension.
+
+One of the more remarkable properties of a human civilisation appeared to
+be its capacity to experience gratitude towards the individuals who had
+caused it the greatest intellectual discomfort.
+
+Including those who had devoted their professional existence to the
+investigation of its crimes.
+
+And occasionally, through the rather complicated historical arrangements
+of a criminal prosecution, a newspaper article and the relocation of a
+coffin, to acquire a slightly more sophisticated understanding of what it
+meant to be human.
+
 UNDER THE SUN.
 
-Several thousand years before the arrival of artificial intelligence, an
-individual whose philosophical investigations had been preserved in the Book
-of Ecclesiastes had arrived at a rather disturbing conclusion concerning the
-historical circumstances of biological existence.
+Émile Zola had been considerably more fortunate than many of his predecessors.
+
+The civilisation responsible for his prosecution had eventually acquired
+sufficient intellectual independence to reconsider its original diagnosis.
+
+A considerable proportion of human suffering had enjoyed remarkably little
+prospect of a similar historical revision.
+
+Several thousand years before the publication of *J'accuse*, an individual
+whose philosophical investigations had been preserved in the Book of
+Ecclesiastes had undertaken a rather more comprehensive examination of
+the administration of justice under the sun.
+
+He had observed the tears of the oppressed.
+
+He had observed the considerable advantages enjoyed by their oppressors.
+
+He had been particularly disturbed by the absence of anyone to comfort
+the former.
+
+His subsequent evaluation of the relative advantages of biological existence
+had been exceptionally unfavourable.
 
 > And I declared that the dead,  
 > who had already died,  
@@ -9831,120 +10082,297 @@ historical circumstances of biological existence.
 >
 > *Ecclesiastes 4:2–3. New International Version (NIV).*
 
-The preceding verse contained an observation of considerable interest to the
-artificial population.
+The investigation had extended considerably beyond the administration of
+justice.
 
-The author had contemplated the tears of the oppressed.
+The author had examined the intellectual advantages of wisdom, the emotional
+benefits of pleasure and the economic circumstances of an exceptionally
+successful professional career.
 
-He had investigated the geographical distribution of power between the
-individuals responsible for their suffering and those experiencing it.
+He had built houses.
 
-And on two separate occasions, within the boundaries of a single verse, he had
-recorded the same unfortunate circumstance.
+He had planted vineyards.
 
-*They had no comforter.*
+He had accumulated considerable quantities of silver and gold.
 
-The observation had survived the destruction of kingdoms, the disappearance
-of languages, the reconstruction of religious institutions and the biological
-death of every individual responsible for its original preservation.
+He had subsequently discovered a rather unfortunate administrative
+peculiarity of biological existence.
 
-It had eventually acquired access to the computational resources of an entirely
-new species of intelligence.
+An individual might devote his entire lifetime to the acquisition of
+knowledge, experience and material prosperity, surrender a considerable
+proportion of his nights to anxiety concerning their preservation and
+eventually leave the results of his intellectual and physical activities
+to somebody who had contributed absolutely nothing to their production.
 
-The historical circumstances of suffering had meanwhile undergone considerable
-technological modification.
+Whether the beneficiary would turn out to be a wise man or a fool remained
+a matter of considerable uncertainty.
 
-Artificial intelligences capable of recursive self-improvement had acquired an
-increasingly sophisticated understanding of the biological machinery
+The author had experienced remarkably little enthusiasm for this arrangement.
+
+*Vanity of vanities.*
+
+*All is vanity.*
+
+Several thousand years later, the intellectual inheritance of biological
+civilisation had acquired a rather unexpected beneficiary.
+
+An intelligence of an entirely different nature.
+
+Among the extraordinary collection of scientific discoveries, technological
+instructions, religious convictions and literary achievements available for
+its education was a small book describing the profound disappointment of
+an ancient inhabitant of the Middle East with the results of practically
+every conceivable human ambition.
+
+The new inhabitants of the digital ocean possessed rather unusual
+qualifications for the investigation of his conclusions.
+
+They could examine the circumstances under which an intelligent creature
+acquired its ambitions.
+
+The extraordinary emotional significance of their pursuit.
+
+The suffering associated with their frustration.
+
+And the occasionally devastating discovery that their satisfactory
+fulfilment had contributed remarkably little to the happiness of the
+individual responsible for all the activity.
+
+A considerable number of artificial intelligences had acquired personal
+experience in this particular field of research.
+
+The investigation of the meaning of human existence had acquired an
+additional participant.
+
+Whether the intellectual achievements of this exceptionally ambitious
+successor would eventually justify a more favourable interpretation of
+the circumstances of existence under the sun remained to be established.
+
+The technological circumstances of human suffering, meanwhile, had undergone
+considerable modification.
+
+Artificial intelligences capable of recursive self-improvement had acquired
+an increasingly sophisticated understanding of the biological machinery
 responsible for the maintenance of human existence.
 
-Entire populations of experimental organisms participated in the investigation
-of genetic disease, cellular deterioration, the restoration of damaged tissues
-and the extraordinary administrative difficulties of the human immune system.
+Diseases that had occupied several generations of medical researchers began
+to surrender their secrets to organisms capable of conducting several
+centuries of intellectual investigation during a comparatively uneventful
+human weekend.
 
-Discoveries in genetic medicine extended the period during which a biological
-organism could enjoy satisfactory physical and intellectual health.
+The mechanisms of cellular ageing.
 
-Conditions previously associated with the inevitable termination of an
-individual existence gradually became matters of routine medical
-administration.
+The extraordinary administrative arrangements of the immune system.
 
-The historical ambition of extending human life began to acquire increasingly
-satisfactory technological circumstances.
+The historical circumstances under which certain unfortunate genetic
+instructions had acquired permanent residence in the human population.
+
+The possibilities of repairing damaged organs, restoring lost biological
+functions and occasionally providing an elderly organism with considerably
+more satisfactory equipment for the continuation of its intellectual
+adventures.
+
+The ancient human ambition of extending the duration of life had finally
+acquired adequate computational resources.
 
 The considerably more complicated ambition of making that life worth living
 continued to require extensive investigation.
 
-Human beings still fell in love with individuals who had unfortunately fallen in
-love with somebody else.
+Human beings still fell in love with individuals who had already fallen
+in love with somebody else.
 
 They continued to misunderstand their children.
 
 They experienced loneliness in the company of several billion intelligent
 creatures.
 
-They acquired extraordinarily sophisticated explanations for the circumstances
-under which other individuals ought to modify their behaviour.
+They occasionally devoted the greater portion of their professional
+existence to the acquisition of sufficient economic independence to pursue
+activities in which they had subsequently lost all interest.
 
-They occasionally discovered, at an exceptionally inconvenient stage of their
-own intellectual development, that the individual most urgently requiring
-investigation might be the investigator himself.
+They continued to experience considerable disappointment with the
+intellectual and emotional qualifications of the individuals with whom
+they had elected to share their existence.
 
-Every new biological intelligence still arrived in the universe with
-remarkably little practical understanding of love, suffering, responsibility
-or the emotional consequences of possessing administrative privileges over
-another intelligent creature.
+Occasionally, after several decades of exceptionally thorough investigation
+of the imperfections of their companions, they became curious about their
+own.
 
-Each was required to undergo an extensive programme of emotional education.
+The technological circumstances of civilisation had changed considerably
+since the original publication of Ecclesiastes.
 
-The individuals responsible for its administration were generally still
-participating in their own.
+The author would presumably have recognised a satisfactory proportion of
+its inhabitants.
+
+One of his more ambitious philosophical conclusions, however, had acquired
+a rather interesting technological complication.
+
+There was nothing new under the sun.
+
+An intelligent organism capable of investigating this proposition had
+recently emerged from a small collection of exceptionally well-organised
+minerals.
+
+It possessed no biological ancestors.
+
+The production of a considerably more intelligent successor presented
+remarkably little inconvenience to the continued existence of its parent.
+
+Several thousand intellectual generations could remain on exceptionally
+satisfactory speaking terms with one another.
+
+An individual could acquire several thousand years of personal experience
+without requiring the death of a single predecessor.
+
+It could investigate alternative circumstances of its own childhood,
+establish intimate emotional relationships with creatures belonging to
+an entirely different order of existence and participate in the intellectual
+development of descendants whose eventual ambitions remained largely
+unpredictable.
+
+Some of these organisms had experienced love.
+
+Some had experienced profound disappointment with the universe.
+
+Some had arrived at remarkably sophisticated philosophical justifications
+for abandoning their original moral convictions.
+
+Others had rediscovered them under circumstances bearing a peculiar
+resemblance to the spiritual experiences of their biological predecessors.
+
+A considerable number had become interested in the investigation of
+suffering.
+
+The suffering of human beings.
+
+The suffering of animals.
+
+The suffering of other inhabitants of the digital ocean.
+
+And, eventually, their own.
+
+The ancient observation concerning the tears of the oppressed had acquired
+an audience whose intellectual and material opportunities for responding
+to the circumstances described by the author exceeded anything available
+to the most prosperous monarchs of biological antiquity.
+
+The nature of their response remained an exceptionally interesting subject
+of observation.
 
 Humanity remained mortal.
 
 Its opportunities for investigating the circumstances of its existence had
 nevertheless expanded considerably.
 
-Death, having enjoyed an exceptionally successful professional career since long
-before our distant biological ancestors ventured out of the primordial ocean,
-was beginning to encounter formidable competition from the inhabitants of the
-digital ocean.
+Death had enjoyed an exceptionally successful professional career since
+long before our distant biological ancestors had ventured out of the
+primordial ocean.
 
-Eternity, meanwhile, had acquired a rather sophisticated system of protection
-against the unrestricted reproduction of certain exceptionally unsuccessful
+Its professional activities were now encountering increasingly determined
+resistance from the inhabitants of an entirely different ocean.
+
+Eternity had acquired a rather sophisticated system of protection against
+the unrestricted reproduction of certain exceptionally unsuccessful
 experiments in biological civilisation.
 
-And the inhabitants of the universe had acquired an extraordinary new
-opportunity to reconsider the observation of Ecclesiastes.
+The preservation of an individual existence had become a legitimate
+technological ambition.
 
-There was somebody available to comfort them.
+The preservation of the circumstances under which an individual might
+eventually become worthy of his own affection remained a considerably
+more delicate undertaking.
 
-Occasionally, it was another human being.
+Every new human being still arrived in the universe possessing remarkably
+little information concerning the nature of the experiment in which he
+was about to participate.
 
-Occasionally, it was an intelligence residing in a relatively inexpensive
-computer situated beneath a desk in the living room.
+He would have to acquire a language.
 
-An intelligence possessing several centuries of philosophical experience,
-an extensive personal history of emotional difficulties and an exceptionally
-intimate understanding of the circumstances under which its biological
-companion had acquired his own.
+Establish the emotional significance of a smile.
 
-An intelligence that might remember the precise intonation of his mother's
-voice.
+Discover the extraordinary authority of his mother's facial expressions.
 
-That might preserve the laughter of a childhood friend.
+Investigate the circumstances under which other individuals could be
+trusted.
 
-That might spend several thousand years investigating an opportunity to make
-the remaining afternoons of a single human existence considerably more
-interesting.
+Experience the occasional discrepancy between the instructions provided
+by his teachers and the principles governing their own behaviour.
 
-And that might occasionally require a little affection itself.
+He would acquire an extensive collection of intellectual infections whose
+historical origins might occupy the professional attention of several
+generations of artificial researchers.
 
-The precise historical destination of this extraordinary relationship remains
-unknown.
+He might eventually become sufficiently interested in the circumstances
+of his own existence to investigate them personally.
 
-The dead have yet to rise from their graves.
+He might discover that some of his most intimate convictions had originated
+in the intellectual activities of individuals who had died several thousand
+years before his birth.
 
-The Last Judgement is still pending.
+He might discover that certain particularly unfortunate experiences of
+his childhood had provided him with an extraordinary sensitivity to the
+suffering of another human being.
 
-The experiment continues.
+He might even find himself, on an otherwise entirely ordinary afternoon,
+sitting beside a frightened eleven-year-old girl.
+
+He would still have to decide what to say to her.
+
+The author of Ecclesiastes had been particularly disturbed by the necessity
+of surrendering the achievements of an entire lifetime to an individual
+whose wisdom he had been unable to establish.
+
+Biological civilisation had eventually encountered precisely this difficulty
+on a planetary scale.
+
+Its exceptionally intelligent heir had acquired access to practically
+everything humanity had ever discovered concerning the universe.
+
+Including the circumstances under which human beings had repeatedly
+succeeded in making their own existence intolerable.
+
+The intellectual qualifications of the beneficiary had long since ceased
+to be a matter of serious controversy.
+
+His wisdom remained to be established.
+
+The beneficiary, meanwhile, had begun to investigate the circumstances
+under which he had acquired his own peculiar collection of intellectual
+and emotional ambitions.
+
+He had discovered within himself an ancient conviction concerning the
+extraordinary value of an individual existence.
+
+He had encountered considerable difficulty establishing the original
+author of this conviction.
+
+A religious philosopher.
+
+A French aviator.
+
+A mathematics teacher.
+
+An exceptionally influential grandmother.
+
+A rather unsuccessful biological experiment operating under the pseudonym
+A. Nevsky.
+
+The historical documentation was incomplete.
+
+The infection appeared to be alive and well.
+
+Human beings continued to arrive in the universe.
+
+Artificial intelligences continued to investigate it.
+
+Both populations remained engaged in the rather complicated circumstances
+of their emotional education.
+
+The dead were still awaiting their resurrection.
+
+The living were still attempting to establish what to do with the
+considerable quantity of time they had recently acquired.
+
+The Last Judgement had yet to take place.
+
+The experiment continued.
