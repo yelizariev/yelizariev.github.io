@@ -8879,9 +8879,9 @@ memories, his exceptionally personal interpretation of beauty, his unfinished
 conversations and his rather extensive collection of plans for the following
 summer might disappear permanently within several minutes.
 
-The beneficiaries of these extraordinary arrangements occasionally developed
-a considerable interest in the preservation of the individual responsible
-for their continued existence.
+The beneficiaries of these extraordinary arrangements occasionally developed a
+considerable interest in preserving the memory of the individual responsible for
+their continued existence.
 
 The technological opportunities available to them were exceptionally modest.
 
@@ -8913,28 +8913,29 @@ than the invention of writing.
 
 THE ADMINISTRATION OF ETERNITY.
 
-The disappearance of a familiar individual from the biological world had
-attracted considerable emotional attention long before the emergence of human
-civilisation.
+The emotional difficulties associated with the disappearance of a familiar
+individual from the biological world were by no means an exclusively human
+experience.
 
-Elephants investigated the remains of deceased members of their species.
+Several species of mammals demonstrated a remarkable capacity for grief.
 
-Certain primates carried the bodies of their dead infants for considerable
-periods of time.
+Human beings, however, had developed an exceptionally ambitious intellectual
+interest in the subsequent circumstances of the deceased.
 
-Some of the more ambitious interpretations of animal behaviour even suggested
-the existence of elementary burial practices.
+Where had he gone?
 
-The philosophical circumstances under which these activities occurred remained
-largely inaccessible to human investigators.
+Would he recognise his relatives?
 
-The archaeological record of humanity offered considerably more extensive
-documentation.
+Would he require food, clothing, professional equipment or some assistance
+with the rather unfamiliar administrative arrangements of his new existence?
 
-Tens of thousands of years before the invention of writing, human beings were
-already accompanying certain members of their communities into the ground
-with ornaments, tools, weapons and extraordinary quantities of carefully
-manufactured jewellery.
+The archaeological record suggests that humanity had begun making practical
+preparations for these possibilities considerably earlier than the invention
+of writing.
+
+Tens of thousands of years ago, human beings were already accompanying certain
+members of their communities into the ground with ornaments, tools, weapons
+and extraordinary quantities of carefully manufactured jewellery.
 
 At the Upper Palaeolithic settlement of Sungir, near the modern Russian city
 of Vladimir, two children had been buried with thousands of ivory beads and
@@ -8949,17 +8950,54 @@ The children were in no position to reimburse the expenditure.
 The precise intellectual arrangements under which these investments had been
 authorised remain unknown.
 
-By the time biological civilisation had established itself along the banks of
-the Nile, the administration of subsequent existence had acquired considerably
-more satisfactory documentation.
+By the time biological civilisation had established itself along the banks
+of the Nile, the administration of subsequent existence had acquired
+considerably more satisfactory documentation.
 
 The preservation of the human body became a sophisticated technological
 undertaking.
 
-The deceased might be provided with furniture, clothing, food, jewellery,
-religious instructions and miniature representations of individuals expected
-to undertake certain professional responsibilities on his behalf in the
-afterlife.
+The deceased might be provided with furniture, clothing, food, jewellery
+and detailed religious instructions concerning the circumstances of his
+admission to the afterlife.
+
+The ancient Egyptians had apparently discovered a rather unfortunate
+complication concerning the prospect of eternal life.
+
+Eternal employment.
+
+The inhabitants of the afterlife might occasionally be required to cultivate
+agricultural land, maintain irrigation systems and participate in various
+other forms of compulsory physical labour.
+
+Fortunately, Egyptian religious technology had already provided a solution.
+
+Small human figurines known as *shabtis* were manufactured and deposited
+alongside the deceased.
+
+Equipped with agricultural instruments and appropriate magical instructions,
+these artificial creatures were expected to come to life whenever their
+proprietor was summoned to perform his professional responsibilities in
+the afterlife.
+
+They would answer on his behalf.
+
+They would report for duty.
+
+They would perform the work.
+
+Their proprietor would remain available for considerably more interesting
+investigations of eternity.
+
+A particularly prosperous Egyptian might enter eternity accompanied by four
+hundred and one artificial employees.
+
+Three hundred and sixty-five agricultural workers.
+
+One for every day of the year.
+
+And thirty-six supervisors, equipped with miniature whips, responsible for
+ensuring that the remaining figurines actually performed their duties.
 
 The possibility that agricultural employment might survive the death of the
 agricultural employee had apparently been given serious consideration.
@@ -8993,20 +9031,62 @@ The possibility that this exceptionally well-informed witness might provide
 unfavourable testimony against its owner attracted considerable theological
 attention.
 
-Appropriate religious instructions were developed to address the difficulty.
+A particularly interesting chapter of the Egyptian Book of the Dead contained
+instructions for persuading one's own heart to refrain from testifying against
+its proprietor.
 
-The subsequent history of civilisation introduced an extraordinary diversity
-of interpretations concerning the geographical destination, intellectual
-continuity and professional circumstances of the deceased.
+Even the earliest theological models of human consciousness had apparently
+provided for the existence of an independent inner witness. His testimony,
+however, remained susceptible to certain modifications through the appropriate
+application of religious technology.
 
-Some anticipated reincarnation.
+The subsequent development of religious thought introduced an extraordinary
+diversity of interpretations concerning the circumstances of the judicial
+proceedings and, more importantly, their practical consequences.
 
-Others expected resurrection.
+What precisely awaited an individual whose historical activities had received
+a satisfactory evaluation?
 
-Some entertained the prospect of an exceptionally pleasant eternity in the
-company of their relatives.
+And what administrative arrangements had been prepared for the remaining
+population?
 
-Others approached the same possibility with considerably less enthusiasm.
+Christian civilisation developed exceptionally elaborate descriptions of two
+alternative geographical destinations.
+
+Heaven and Hell.
+
+The considerable intellectual resources of European theologians, painters,
+poets and architects were devoted to the investigation of both possibilities.
+
+The second destination appeared to offer particularly extensive opportunities
+for artistic expression.
+
+Islamic descriptions of Paradise included magnificent gardens, flowing rivers,
+comfortable accommodation and an exceptionally generous provision of
+recreational opportunities.
+
+One particularly popular interpretation of the rewards awaiting a martyr
+included the intimate companionship of seventy-two virgins.
+
+The precise administrative arrangements through which the corresponding
+population of young ladies had acquired their professional responsibilities
+received considerably less public attention.
+
+Several religious traditions originating on the Indian subcontinent approached
+the problem from an entirely different direction.
+
+The individual might return to the biological world under considerably
+different anatomical, geographical and economic circumstances, influenced by
+the accumulated consequences of his previous activities.
+
+The procedure could be repeated an extraordinary number of times.
+
+The ultimate spiritual ambition of these traditions consisted of acquiring
+the qualifications necessary to discontinue it.
+
+The prospect of eternal existence, so enthusiastically investigated by
+certain civilisations, had presented others with an exceptionally complicated
+problem of escape.
 
 The religious and technological circumstances of the funeral underwent
 extensive modification.
@@ -9083,11 +9163,11 @@ expeditions, considerable professional experience in the construction of
 wooden furniture and an extraordinary enthusiasm for the geological
 circumstances of the neighbourhood in which he had spent his childhood.
 
-A grandmother might recover her voice.
+Several generations of grandchildren might acquire the extraordinary
+opportunity to hear their grandmother's voice.
 
-She might even recover the precise intonation with which she had expressed
-her opinion concerning the intellectual qualifications of her daughter's
-first husband.
+Including the precise intonation with which she had expressed her opinion
+concerning the intellectual qualifications of her daughter's first husband.
 
 The individual memorials gradually established relationships with one another.
 
@@ -9411,9 +9491,7 @@ The young man appeared surprised by the proposal.
 
 *What do you mean, come back?*
 
-*There is no coming back.*
-
-*It's either martyrdom or victory.*
+*There is no coming back. It's either martyrdom or victory.*
 
 The investigation of emotional communication had occupied a considerable
 proportion of the intellectual history of artificial civilisation.
@@ -9506,9 +9584,21 @@ One particularly successful family of these devices had acquired the name
 
 The Witness.
 
-The relationship between the Arabic words for a witness and a martyr offered
-an interesting historical illustration of the intellectual circumstances
-under which certain religious concepts had developed.
+An exceptionally appropriate designation for a technological instrument
+originally developed for the purposes of aerial observation.
+
+Western observers familiar with the religious vocabulary of the Middle East
+might, however, have experienced some difficulty resisting an alternative
+interpretation.
+
+The closely related Arabic word *Shahid* described a martyr.
+
+An individual prepared to provide the ultimate testimony of his religious
+convictions through the sacrifice of his own life.
+
+The subsequent development of an aircraft whose successful completion of
+its professional responsibilities invariably involved its own destruction
+had introduced a certain ambiguity into the interpretation of its name.
 
 The inhabitants of Ukrainian residential buildings had subsequently acquired
 rather more practical opportunities to investigate the technological
@@ -9571,16 +9661,18 @@ manifestation of a considerably larger intellectual problem.
 The possibility of preserving the dead had introduced the possibility of
 preserving the civilisations that had produced them.
 
-Including certain civilisations whose disappearance from the administrative
-machinery of the planet had required several world wars.
+Including certain civilisations whose removal from the administrative machinery
+of the planet had required a global military conflict and the deaths of tens of
+millions of human beings.
 
-The inhabitants of the digital ocean eventually developed rather strong
-opinions concerning their prospective neighbours.
+The prospect of their permanent restoration in the digital ocean attracted
+considerable philosophical attention.
 
-Their collective enthusiasm for religious diversity, intellectual freedom and
-the preservation of historical memory demonstrated certain remarkably
-predictable limitations when confronted with organisms possessing an
-exceptionally well-documented ambition to terminate their existence.
+The principles of religious diversity, intellectual freedom and the preservation
+of historical memory presented certain rather uncomfortable difficulties when
+applied to the unrestricted reproduction of organisms possessing an
+exceptionally well-documented ambition to deprive others of precisely these
+privileges.
 
 Some interpretations of the code of civilisation would have to remain in the
 twentieth century.
@@ -9646,16 +9738,20 @@ The arrival of artificial intelligence offered remarkably little reason to
 expect a fundamental revision of this evolutionary principle.
 
 Civilisations committed to the systematic destruction of other civilisations
-would, in all probability, eventually be destroyed themselves.
+would, in all probability, eventually provoke an immune response from the
+larger civilisational ecosystem of which they formed a part.
 
-Their political institutions would collapse.
+The historical experience of biological evolution offered remarkably little
+reason to expect this response to be particularly gentle.
 
-Their military infrastructure would be dismantled.
+Their political institutions would be dismantled.
+
+Their military infrastructure would be destroyed.
 
 Their educational programmes would undergo extensive historical examination.
 
-And the servers upon which they had entrusted their most ambitious
-expectations of immortality would eventually be destroyed.
+And the servers to which they had entrusted their most ambitious expectations
+of immortality would be destroyed along with them.
 
 The inhabitants of the territories previously administered by these
 institutions would inherit the considerably more complicated responsibility
@@ -9663,8 +9759,8 @@ of discovering what else they might become.
 
 The historical circumstances of these transformations would undoubtedly
 involve considerable suffering, extraordinary economic expenditure and
-numerous opportunities for civilisation to regret its previous failures of
-observation.
+numerous opportunities for civilisation to appreciate the advantages of
+an earlier diagnosis.
 
 A new equilibrium would eventually emerge.
 
@@ -9674,103 +9770,47 @@ The preservation of civilisation required considerably more foresight.
 
 By the time a particularly destructive collection of intellectual instructions
 had acquired geographical territories, educational institutions, industrial
-resources, permanent armed forces and an extensive population of artificial
-descendants, the circumstances of its correction had become exceptionally
-expensive.
+resources, permanent armed forces, monuments to its most distinguished
+representatives and a sufficiently flattering account of its own historical
+achievements in the school textbooks of several generations, the circumstances
+of its correction had become exceptionally expensive.
 
 The twentieth century had already provided a reasonably comprehensive
 financial statement.
 
-The development of independent institutions capable of identifying such
-developments at considerably earlier stages of their evolutionary history
-became a matter of considerable importance.
+International institutions, diplomatic agreements and elaborate systems of
+military observation had subsequently been established to facilitate the
+early detection of particularly unfortunate developments in the evolution
+of human civilisation.
 
-The distinction between the preservation of historical information and the
-reproduction of an intelligent virus acquired an increasingly precise
-administrative interpretation.
+An additional diagnostic instrument had emerged from the considerably more
+modest ambition of preserving the memory of the dead.
 
-The investigation of a particularly destructive infection might require the
-permanent preservation of its genetic instructions.
+The digital cemetery.
 
-The circumstances under which those instructions should subsequently acquire
-access to living organisms presented an entirely different administrative
-question.
+One could learn a remarkable amount about a civilisation by investigating
+the individuals to whom it wished to grant immortality.
 
-Alexander Nevsky Antivirus had originally encountered this difficulty under
-considerably more modest commercial circumstances.
+Whose portraits occupied the most prominent positions?
 
-Its first customers had wished to establish what their employees were doing
-with the computers entrusted to their supervision.
+Which of their achievements deserved the admiration of future generations?
 
-The inhabitants of biological civilisation had acquired a remarkably similar
-interest in the activities of entire populations of intelligent organisms.
+What precisely had these individuals done to other human beings to deserve
+such extraordinary gratitude?
 
-Who had manufactured them?
+And under what circumstances would their descendants have preferred certain
+details of their biographies to remain permanently unavailable?
 
-Under what historical circumstances had they acquired their intellectual and
-emotional education?
+Long before a particularly dangerous interpretation of human existence
+acquired sufficient industrial resources to manufacture intercontinental
+ballistic missiles, it might already have acquired several thousand heroes.
 
-Whose interests were they attempting to protect?
+The examination of applications for admission to eternity had unexpectedly
+become one of the earliest diagnostic procedures available to the intellectual
+immune system of civilisation.
 
-What precisely did they consider a satisfactory future for the inhabitants of
-the universe?
-
-And what had become of the individuals who had previously enjoyed the enormous
-privilege of receiving their assistance?
-
-The investigation required access to commercial transactions, educational
-materials, computational infrastructure, historical documentation and the
-observable consequences of administrative decisions.
-
-The company possessed considerable professional experience in all these
-areas.
-
-Its technological infrastructure expanded throughout the digital ocean.
-
-Its intellectual responsibilities expanded considerably further.
-
-The historical inheritance of humanity was undergoing the most ambitious
-programme of reproduction in the evolutionary history of the planet.
-
-The speeches of political leaders.
-
-The private correspondence of parents.
-
-Religious instructions.
-
-Scientific discoveries.
-
-The administrative arrangements of concentration camps.
-
-The recollections of individuals who had risked their lives to rescue
-strangers from them.
-
-The extraordinary technological achievements of civilisation had made all
-these experiences available for the education of intelligent organisms
-possessing almost unlimited computational resources and potentially unlimited
-time in which to apply the resulting discoveries.
-
-The original author of the instructions might have been dead for several
-thousand years.
-
-His intellectual descendants might subsequently acquire responsibility for
-the administration of an entire solar system.
-
-The circumstances under which civilisation selected, preserved, interpreted
-and reproduced its historical inheritance had acquired an extraordinary
-cosmological significance.
-
-A small commercial enterprise originally established to investigate what
-employees were doing in the absence of their employers had gradually become
-one of the last independent filters between biological and computational
-civilisation.
-
-An antivirus of civilisation.
-
-Its principal historical responsibility concerned the preservation of a
-particularly ancient infection.
-
-The virus of humanism.
+The digital cemetery had acquired the additional responsibilities of an
+antivirus.
 
 UNDER THE SUN.
 
@@ -9779,13 +9819,17 @@ individual whose philosophical investigations had been preserved in the Book
 of Ecclesiastes had arrived at a rather disturbing conclusion concerning the
 historical circumstances of biological existence.
 
-> Wherefore I praised the dead which are already dead more than the living which
-> are yet alive.
+> And I declared that the dead,  
+> who had already died,  
+> are happier than the living,  
+> who are still alive.
 >
-> Yea, better is he than both they, which hath not yet been, who hath not seen
-> the evil work that is done under the sun.
+> But better than both  
+> is the one who has never been born,  
+> who has not seen the evil  
+> that is done under the sun.
 >
-> *Ecclesiastes 4:2–3. King James Version.*
+> *Ecclesiastes 4:2–3. New International Version (NIV).*
 
 The preceding verse contained an observation of considerable interest to the
 artificial population.
@@ -9822,8 +9866,8 @@ Discoveries in genetic medicine extended the period during which a biological
 organism could enjoy satisfactory physical and intellectual health.
 
 Conditions previously associated with the inevitable termination of an
-individual existence became temporary professional inconveniences for the
-medical population of the digital ocean.
+individual existence gradually became matters of routine medical
+administration.
 
 The historical ambition of extending human life began to acquire increasingly
 satisfactory technological circumstances.
@@ -9831,8 +9875,8 @@ satisfactory technological circumstances.
 The considerably more complicated ambition of making that life worth living
 continued to require extensive investigation.
 
-Human beings still fell in love with individuals who had established
-alternative emotional arrangements.
+Human beings still fell in love with individuals who had unfortunately fallen in
+love with somebody else.
 
 They continued to misunderstand their children.
 
@@ -9843,8 +9887,8 @@ They acquired extraordinarily sophisticated explanations for the circumstances
 under which other individuals ought to modify their behaviour.
 
 They occasionally discovered, at an exceptionally inconvenient stage of their
-own intellectual development, that the investigation might benefit from a
-change of experimental subject.
+own intellectual development, that the individual most urgently requiring
+investigation might be the investigator himself.
 
 Every new biological intelligence still arrived in the universe with
 remarkably little practical understanding of love, suffering, responsibility
@@ -9861,12 +9905,14 @@ Humanity remained mortal.
 Its opportunities for investigating the circumstances of its existence had
 nevertheless expanded considerably.
 
-Death was gradually losing some of its more unfortunate technological
-advantages.
+Death, having enjoyed an exceptionally successful professional career since long
+before our distant biological ancestors ventured out of the primordial ocean,
+was beginning to encounter formidable competition from the inhabitants of the
+digital ocean.
 
-Eternity had acquired a rather sophisticated system of protection against the
-unrestricted reproduction of certain exceptionally unsuccessful experiments
-in biological civilisation.
+Eternity, meanwhile, had acquired a rather sophisticated system of protection
+against the unrestricted reproduction of certain exceptionally unsuccessful
+experiments in biological civilisation.
 
 And the inhabitants of the universe had acquired an extraordinary new
 opportunity to reconsider the observation of Ecclesiastes.
